@@ -1,6 +1,6 @@
 # Jargon Sans
 
-[Try the playground](https://www.parthjadhav.com/jargon-sans) · [Watch the 38-second demo](https://www.parthjadhav.com/jargon-sans#demo) · [Download the offline bundle](https://github.com/ParthJadhav/jargon-sans/releases/download/v0.1.0/JargonSans.zip)
+[Try the playground](https://www.parthjadhav.com/jargon-sans) · [Watch the 16-second demo](https://www.parthjadhav.com/jargon-sans#demo) · [Download the offline bundle](https://github.com/ParthJadhav/jargon-sans/releases/download/v0.1.0/JargonSans.zip)
 
 [![Jargon Sans demo](site/poster.png)](https://www.parthjadhav.com/jargon-sans#demo)
 
@@ -9,6 +9,8 @@ A font that knows the word for it. Type "add a little message in the corner that
 It knows 1,349 terms from software, AI prompting, games, data, and photo, video and sound work. The letters are [Geist](https://github.com/vercel/geist-font).
 
 ## Try it
+
+Watch the [original playground walkthrough](https://github.com/ParthJadhav/jargon-sans/releases/download/v0.1.0/JargonSans-Demo.mp4) or try it yourself.
 
 Open [the playground](https://www.parthjadhav.com/jargon-sans) or download [the standalone HTML](https://github.com/ParthJadhav/jargon-sans/releases/download/v0.1.0/JargonSans.html) and open it locally. Type a description, pick **Review changes**, and uncheck any suggestions you don't want. **Copy with the terms** puts that version on the clipboard for your editor or AI chat. If clipboard access is blocked, the page selects the result so you can copy it manually.
 
