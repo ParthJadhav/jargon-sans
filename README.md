@@ -1,6 +1,6 @@
 # Jargon Sans
 
-[Try the playground](https://www.parthjadhav.com/jargon-sans) · [Watch the 16-second demo](https://www.parthjadhav.com/jargon-sans#demo) · [Download the offline bundle](https://github.com/ParthJadhav/jargon-sans/releases/download/v0.1.0/JargonSans.zip)
+[Try the playground](https://www.parthjadhav.com/jargon-sans) · [Watch six examples in 32 seconds](https://www.parthjadhav.com/jargon-sans#demo) · [Download the offline bundle](https://github.com/ParthJadhav/jargon-sans/releases/download/v0.1.0/JargonSans.zip)
 
 [![Jargon Sans demo](site/poster.png)](https://www.parthjadhav.com/jargon-sans#demo)
 
