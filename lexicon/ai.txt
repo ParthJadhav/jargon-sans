@@ -4,7 +4,7 @@ system prompt | n | write ___ | the hidden instructions at the start that tell t
 context window | n | fit ___ | how much text the ai can keep in its head at one time
 context rot | m | avoid ___ | the ai getting dumber and forgetting things the longer the chat gets
 compaction | m | use ___ | summarizing the old conversation so there is room to keep going
-hallucination | n | avoid ___ | the ai confidently making up facts or things that don't exist
+hallucination | n | avoid ___ | A false claim presented as fact by an AI model.
 grounding | m | add ___ | making the ai base its answer only on the real documents we give it
 retrieval-augmented generation | m | use ___ | looking up relevant documents first and pasting them in so the ai can answer from them
 embedding | n | use ___ | turning text into a list of numbers so you can compare meaning

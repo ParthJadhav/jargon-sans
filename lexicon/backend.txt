@@ -3,7 +3,7 @@ cache | n | add ___ | keeping a copy of the result so you don't have to fetch or
 cache invalidation | m | fix ___ | old saved data still showing after it changed, needing to clear the saved copy
 memoization | m | use ___ | a function remembering its past answers so it doesn't recalculate them
 rate limiting | m | add ___ | stopping one person from sending too many requests in a short time
-exponential backoff | m | use ___ | waiting longer and longer between each retry when something fails
+exponential backoff | m | use ___ | Increase the wait between retries by a fixed factor.
 retry logic | m | add ___ | trying again automatically a few times if the request fails
 circuit breaker | n | add ___ | stop calling a service that keeps failing for a while and let it recover
 load balancer | n | add ___ | something that spreads the traffic evenly across several servers
@@ -48,7 +48,7 @@ least privilege | m | apply ___ | giving each person or program only the permiss
 input sanitization | m | add ___ | cleaning what users type so they can't sneak in code or bad characters
 SQL injection | m | prevent ___ | hackers typing database commands into a form field to steal data
 cross-site scripting | m | prevent ___ | someone posting a comment with javascript in it that runs in other people's browsers
-feature flag | n | add ___ | a switch to turn a new feature on or off without deploying again
+feature flag | n | add ___ | A switch for enabling a feature without a new deployment.
 canary release | n | do ___ | giving the new version to a few percent of users first to see if it breaks
 blue-green deployment | n | use ___ | running the old and the new version side by side and switching the traffic over
 A/B test | n | run ___ | showing half the people one version and half another to see which does better

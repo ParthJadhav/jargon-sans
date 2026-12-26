@@ -47,8 +47,6 @@ button:hover{border-color:currentColor}
 .chips{display:flex;gap:8px;overflow-x:auto;padding:3px;margin-top:14px;scrollbar-width:thin}
 .chips button{flex:none;color:var(--soft)}
 
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:clamp(24px,4vw,56px);margin-top:28px}
-.steps h3{margin:0 0 6px;font-size:21px;letter-spacing:-.01em;line-height:1.2}
 .sum{display:grid;gap:5px;margin-block:20px 0}
 .sum div{display:grid;grid-template-columns:6.6em 2.2em 1fr;gap:10px;align-items:center}
 .sum b{text-align:right;font-weight:600;font-variant-numeric:tabular-nums}
@@ -59,14 +57,12 @@ button:hover{border-color:currentColor}
 .find{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-block:22px 8px}
 .find input{font:inherit;color:inherit;background:none;border:1px solid var(--line);border-radius:10px;min-height:48px;padding:0 14px;flex:1 1 260px;max-width:440px}
 .scroll{overflow-x:auto}
-#words{list-style:none;margin:18px auto 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,350px),1fr));column-gap:clamp(24px,3.5vw,52px)}
+#words{list-style:none;margin:18px auto 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));column-gap:clamp(24px,3.5vw,52px)}
 #words button{display:flex;flex-direction:column;justify-content:flex-start;align-items:flex-start;width:100%;height:100%;text-align:left;border:0;border-top:1px solid var(--line);border-radius:0;padding:14px 0 18px}
 #words b{display:block;font-size:22px;line-height:1.2;letter-spacing:-.015em;font-weight:600}
 #words button:hover b{color:var(--blue)}
 #words span{display:block;color:var(--soft);margin-top:3px}
-#words em{display:block;font-style:normal;margin-top:7px}
-#words em::before{content:"“"}#words em::after{content:"”"}
-#more{margin-top:18px}
+#more{display:block;margin:18px auto 0}
 
 .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,430px),1fr));gap:clamp(28px,4vw,64px);align-items:start}
 pre{overflow-x:auto;margin:0 0 12px;padding:16px;border-radius:10px;background:light-dark(#f1f3f8,#171b26);font:14px/1.6 ui-monospace,"SF Mono",Menlo,Consolas,monospace}
@@ -103,8 +99,8 @@ svg:not(.brand svg,h1 svg){width:18px;height:18px;fill:none;stroke:currentColor;
 h1{font-size:clamp(48px,6.1vw,86px);text-align:center;letter-spacing:-.075em;font-weight:550;line-height:1.08;text-wrap:balance}
 h1 em{font:italic 1.09em/1 Georgia,"Times New Roman",serif;letter-spacing:-.065em;color:var(--blue);position:relative;white-space:nowrap}
 h1 svg{position:absolute;width:100%;height:.18em;bottom:-.035em;left:0;transform:rotate(-1deg)}
-.lead{text-align:center;font-size:clamp(16px,1.45vw,20px);letter-spacing:-.025em;margin-block:24px 42px;color:var(--soft);text-wrap:balance}
-.sheet{background:var(--bg);border:1px solid var(--line);border-radius:20px;box-shadow:0 16px 42px #1a244009,0 3px 6px #1a244006;overflow:clip;display:grid;grid-template-columns:1fr auto;grid-template-areas:"panes panes" "tools action";align-items:start}
+
+.sheet{margin-top:clamp(28px,4vw,56px);background:var(--bg);border:1px solid var(--line);border-radius:20px;box-shadow:0 16px 42px #1a244009,0 3px 6px #1a244006;overflow:clip;display:grid;grid-template-columns:1fr auto;grid-template-areas:"panes panes" "tools action";align-items:start}
 .panes{display:grid;grid-template-columns:1fr 1fr;grid-area:panes;border-bottom:1px solid var(--line)}
 .pane{padding:22px 30px 32px;min-height:242px}
 .output{background:var(--wash);position:relative;border-left:1px solid var(--line)}
@@ -160,10 +156,16 @@ h2{font-weight:550;letter-spacing:-.055em}
 #demo video{border-radius:18px;background:#105dff}
 #demo p,#dictionary p,#use p,#limits p,ul.plain{color:var(--soft)}
 small{font:500 16px "Jargon Sans";letter-spacing:0;vertical-align:middle;color:var(--blue)}
-#words em{font-size:14px;color:var(--soft)}
 #words b{font-weight:550}
+#words b::after{content:" ↗";color:var(--soft);font-size:.72em}
+#words button:hover b::after{color:inherit}
 #how{background:#191d27}
-#how p{color:#d4d9e5}
+#how p{color:#d4d9e5;max-width:var(--width)}
+#how summary{color:white;text-decoration:underline;text-underline-offset:4px}
+#sum{max-width:470px}
+#use{padding-block:24px}
+#use summary{color:var(--ink);font-size:21px;font-weight:550;letter-spacing:-.025em}
+#use summary:hover,#how summary:hover{opacity:.8}
 #use pre{white-space:pre-wrap;overflow-wrap:anywhere}
 #download{background:#0d55eb}
 #limits .bar div{border-radius:8px;overflow:hidden}
@@ -171,8 +173,8 @@ footer a{color:var(--ink)}
 @media(max-width:1220px){.weight{display:none}.pane{padding:18px 24px 28px}.tools,.action{padding:14px}.tools{padding-right:0;gap:10px}}
 @media(max-width:1060px){.sensitivity{font-size:0;gap:0}.sensitivity select{font-size:14px}.action{gap:12px}.tools fieldset label{padding-inline:9px}.tools,.action{font-size:13px}.pane{min-height:216px}}
 @media(max-width:900px){.sheet,.sheet:has(#review[open]){grid-template-areas:"panes panes" "tools tools" "action action"}.tools,.action{min-height:auto;padding:10px 16px;justify-content:space-between}.tools{border-bottom:1px solid var(--line)}.weight{display:flex}.action:has([open]){border:0}.sensitivity{font-size:13px;gap:6px}nav{gap:16px}.play{padding-top:28px}}
-@media(max-width:760px){nav a:nth-last-child(-n+2){display:none}h1{font-size:clamp(43px,8vw,58px);max-width:10em}.weight{display:none}.pane{padding:16px 18px}.label{margin-bottom:8px}.lead{margin-block:16px 26px}.examples{margin-block:18px;gap:8px}}
-@media(max-width:620px){header{padding:16px 0;gap:8px}nav{display:none}.brand{font-size:19px;gap:7px}.brand svg{width:27px}.get{min-height:37px;font-size:13px;padding:0 10px;gap:6px}.play{padding-top:20px;padding-bottom:36px}h1{max-width:8em}.panes{grid-template-columns:1fr}.output{border:0;border-top:1px solid var(--line)}.pane{padding:10px 17px 15px;min-height:122px}.input:focus-within{border-radius:19px 19px 0 0}#text,#typed{font-size:22px;line-height:1.25}#text{min-height:2.55em}.lead{font-size:15px}.label{margin-bottom:5px;font-size:13px}.tools,.action{padding:10px;gap:6px}.tools fieldset label{padding-inline:8px;min-height:32px}.sensitivity{font-size:0;gap:0}.sensitivity select{font-size:13px;min-height:36px}.solid{padding-inline:10px}.chips{gap:5px}.chips button{min-height:32px;padding:0 11px}.privacy{align-items:flex-start;text-align:left;font-size:12px}.privacy svg{margin-top:3px}#found li{display:block}#found span{display:block;margin-top:4px}#packs label{padding:0 12px}#demo video{border-radius:9px}}
+@media(max-width:760px){nav a:nth-last-child(-n+2){display:none}h1{font-size:clamp(43px,8vw,58px);max-width:10em}.weight{display:none}.pane{padding:16px 18px}.label{margin-bottom:8px}.examples{margin-block:18px;gap:8px}}
+@media(max-width:620px){header{padding:16px 0;gap:8px}nav{display:none}.brand{font-size:19px;gap:7px}.brand svg{width:27px}.get{min-height:37px;font-size:13px;padding:0 10px;gap:6px}.play{padding-top:20px;padding-bottom:36px}h1{max-width:8em}.panes{grid-template-columns:1fr}.output{border:0;border-top:1px solid var(--line)}.pane{padding:10px 17px 15px;min-height:122px}.input:focus-within{border-radius:19px 19px 0 0}#text,#typed{font-size:22px;line-height:1.25}#text{min-height:2.55em}.label{margin-bottom:5px;font-size:13px}.tools,.action{padding:10px;gap:6px}.tools fieldset label{padding-inline:8px;min-height:32px}.sensitivity{font-size:0;gap:0}.sensitivity select{font-size:13px;min-height:36px}.solid{padding-inline:10px}.chips{gap:5px}.chips button{min-height:32px;padding:0 11px}.privacy{align-items:flex-start;text-align:left;font-size:12px}.privacy svg{margin-top:3px}#found li{display:block}#found span{display:block;margin-top:4px}#packs label{padding:0 12px}#demo video{border-radius:9px}}
 @media(max-width:405px){.tools fieldset label{font-size:12px;padding-inline:5px}.sensitivity select{max-width:92px;padding:0;font-size:12px}.action{font-size:12px}.get svg{display:none}}
 #copy:disabled{opacity:.55;cursor:default}
 #found li+li{border-top:0}
@@ -190,12 +192,11 @@ footer a{color:var(--ink)}
 <main>
 <section class="band play" aria-label="Playground">
   <h1>A font that finds the <em>right word.<svg aria-hidden="true" viewBox="0 0 300 20" preserveAspectRatio="none"><path fill="currentColor" d="M1 17Q120 -9 299 11Q301 14 294 14Q138 1 8 20Z"/></svg></em></h1>
-  <p class="lead">Describe it in plain English. Jargon Sans turns it into the technical term as you type.</p>
   <div class="sheet">
     <div class="panes">
       <div class="pane input">
         <div class="label"><label for="text"><svg viewBox="0 0 24 24"><path d="m4 15 12-12 5 5-12 12-6 1zM14 5l5 5"/></svg>Your words</label><button id="clear">Clear</button></div>
-        <textarea id="text" spellcheck="false" placeholder="Describe a feature or a problem…" autocomplete="off" autocapitalize="off" aria-label="Type a description" rows="2">Add a little message in the corner that goes away when the file saves.</textarea>
+        <textarea id="text" spellcheck="false" placeholder="Describe what you need…" autocomplete="off" autocapitalize="off" aria-label="Type a description" rows="2">When someone copies the invite link, show a confirmation that fades away.</textarea>
       </div>
       <div class="pane output">
         <div class="label"><b><svg viewBox="0 0 24 24"><path d="M4 9V4h16v5M12 4v16m-4 0h8"/></svg>Jargon Sans</b><span id="count"></span></div>
@@ -226,55 +227,55 @@ footer a{color:var(--ink)}
       <button id="copy" class="solid" hidden>Copy with the terms</button>
     </div>
   </div>
-  <div class="examples"><span>Try an example</span><div class="chips" id="chips" aria-label="Examples"></div></div>
-  <div class="meaning"><ul id="found"><li>Loading the local dictionary…</li></ul></div>
-  <p class="privacy"><svg viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>Runs on your device. Your last draft stays in this browser until you clear it.</p>
+  <div class="examples"><span>Examples</span><div class="chips" id="chips" aria-label="Examples"></div></div>
+  <div class="meaning"><ul id="found"><li>Loading…</li></ul></div>
+  <p class="privacy"><svg viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>Draft saved only in this browser.</p>
 </section>
 
 <section class="band online" id="demo">
-  <h2>See it in action</h2>
+  <h2>Demo <small>38 seconds</small></h2>
   <video style="display:block;width:100%;height:auto" controls playsinline preload="none" width="1920" height="1080" poster="poster.png" aria-label="How to use Jargon Sans" src="demo.mp4"></video>
-  <p style="margin-top:16px">Type a description, switch to Notes to compare it with the suggested term, then review each change. Use <b>Copy with the terms</b> to paste the edited version into a prompt.</p>
 </section>
 
 <section class="band" id="dictionary">
   <h2>Dictionary <small>1,349 terms</small></h2>
-  <p>Choose a term to load a working example in the playground.</p>
+  <p>Select a term to try it.</p>
   <div class="find">
-    <input id="search" type="search" placeholder="Search terms and meanings" aria-label="Search the dictionary" autocomplete="off">
+    <input id="search" type="search" placeholder="Search the dictionary" aria-label="Search the dictionary" autocomplete="off">
     <div class="scroll"><fieldset id="packs" aria-label="Topic"></fieldset></div>
   </div>
   <ul id="words"></ul>
-  <button id="more" hidden>Show all</button>
+  <button id="more" hidden>Show all terms</button>
 </section>
 
 <section class="band blue" id="how">
-  <h2>How the font reads a sentence</h2>
-  <p>The font reads your words locally using OpenType substitutions, the same feature that can join “f” and “i”. Your original text stays intact. The playground uses JavaScript to show definitions and copy the terms you choose.</p>
-  <div class="steps">
-    <div><h3>It finds where you describe something</h3><p>An invisible glyph in front of every word holds a row of small memories. They run along the sentence in both directions, and each word changes them. Together they decide where a description starts and ends.</p></div>
-    <div><h3>Every word votes on what it is</h3><p>Each word of the description adds points to the terms it speaks for and takes points from others. Here’s how the font scores “toast”.</p><div class="sum" id="sum"></div></div>
-    <div><h3>The best term replaces the words</h3><p>If no term gets enough points, your words stay. If one does, the font uses the surrounding words to choose an article, a plural or a verb. Sometimes it gets the grammar wrong.</p></div>
-  </div>
+  <h2>How it works</h2>
+  <p>A neural network in the font suggests terms based on context. It runs on your device.</p>
+  <p>The font changes what you see. Use <b>Copy with the terms</b> to keep the edits.</p>
+  <details>
+    <summary>How “toast” is scored</summary>
+    <p>The font suggests “toast” when the score for “show a confirmation that fades away” reaches the threshold.</p>
+    <div class="sum" id="sum"></div>
+  </details>
 </section>
 
 <section class="band" id="use">
-  <div class="two">
-    <div>
-      <h2>Use it</h2>
-      <p>Put the file next to your page and set the family. It is a variable font, so every weight from 100 to 900 is included.</p>
-      <pre><code id="css">@font-face {
+  <details>
+    <summary>Use on your website</summary>
+    <div class="two">
+      <div>
+        <h3>Webfont</h3>
+        <pre><code id="css">@font-face {
   font-family: "Jargon Sans";
   src: url("JargonSans.woff2") format("woff2");
   font-weight: 100 900;
 }
 textarea { font-family: "Jargon Sans"; }</code></pre>
-      <button data-copy="css">Copy CSS</button>
-    </div>
-    <div>
-      <h2>Tune it</h2>
-      <p>Choose More for rough drafts or Fewer for precise writing. You can combine either setting with Notes or Same ink.</p>
-      <pre><code id="css2">.same-ink { font-feature-settings: "ss12"; }
+        <button data-copy="css">Copy CSS</button>
+      </div>
+      <div>
+        <h3>Display options</h3>
+        <pre><code id="css2">.same-ink { font-feature-settings: "ss12"; }
 .notes    { font-feature-settings: "ss13"; line-height: 1.75; }
 .more     { font-feature-settings: "ss14"; }
 .fewer    { font-feature-settings: "ss15"; }
@@ -285,17 +286,18 @@ textarea { font-family: "Jargon Sans"; }</code></pre>
   base-palette: 1;
 }
 .dark { font-palette: --night; }</code></pre>
-      <button data-copy="css2">Copy CSS</button>
+        <button data-copy="css2">Copy CSS</button>
+      </div>
     </div>
-  </div>
+  </details>
 </section>
 
 <section class="band blue" id="download">
   <h2>Download</h2>
-  <p>Free to use, change and share under the SIL Open Font License. The letters are Geist by Vercel. The dictionary and the network are new.</p>
+  <p>Free under the SIL Open Font License.</p>
   <div class="gets">
-    <a href="JargonSans.woff2" download data-file="JargonSans.woff2">For the web, WOFF2, 3.8 MB</a>
-    <a href="JargonSans.ttf" download data-file="JargonSans.ttf">For your computer, TTF, 21.9 MB</a>
+    <a href="JargonSans.woff2" download data-file="JargonSans.woff2">Web · WOFF2, 3.8 MB</a>
+    <a href="JargonSans.ttf" download data-file="JargonSans.ttf">Desktop · TTF, 21.9 MB</a>
     <a href="OFL.txt" download data-file="OFL.txt">License</a>
     <a href="https://github.com/ParthJadhav/jargon-sans/releases/latest/download/JargonSans.zip">Offline bundle ↗</a>
   </div>
@@ -304,25 +306,23 @@ textarea { font-family: "Jargon Sans"; }</code></pre>
 <section class="band" id="limits">
   <div class="two">
     <div>
-      <h2>How often it is right</h2>
-      <p id="sample">The font can miss a description or suggest a related term. Review the wording before you send a prompt.</p>
+      <h2>Accuracy</h2>
+      <p id="sample">Review suggestions before copying.</p>
       <div id="accuracy" hidden>
-        <div class="bar"><h3>Intended concepts it found</h3><div><i></i><i></i></div></div>
-        <div class="bar"><h3>Matching suggestions on requests that needed edits</h3><div><i></i><i></i></div></div>
+        <div class="bar"><h3>Terms found</h3><div><i></i><i></i></div></div>
+        <div class="bar"><h3>Correct suggestions on prompts needing edits</h3><div><i></i><i></i></div></div>
         <div class="key"><span style="--c:var(--blue)">matched</span><span style="--c:var(--sun)">unmatched</span></div>
         <p id="ordinary"></p>
-        <p>Try More to catch less obvious wording, or Fewer to reduce unwanted changes. The test checks term choice. It doesn’t grade sentence grammar.</p>
+        <a href="https://github.com/ParthJadhav/jargon-sans#results-and-limits">Full results ↗</a>
       </div>
     </div>
     <div>
-      <h2>Good to know</h2>
+      <h2>Limits</h2>
       <ul class="plain">
-        <li><b>Copying gives you your own words.</b> The font only changes what you see. Use “Review changes” to choose which terms to keep, then “Copy with the terms” to paste the result into a prompt.</li>
-        <li><b>Say it like you would to a person.</b> “The search fires on every letter, make it wait till they stop typing” is enough.</li>
-        <li><b>Neighbours can be mixed up.</b> A staging environment and a preview deployment are described in much the same words.</li>
-        <li><b>Tested in Chrome and Firefox.</b> Safari is untested. In Chrome, a line now and then sticks out of a narrow box when a term sits at its end.</li>
-        <li><b>Leave letter-spacing at zero.</b> Browsers switch the substitutions off as soon as it is set.</li>
-        <li><b>English only.</b> It covers software, AI prompting, games, data, and photo, video and sound work.</li>
+        <li>English only. Check for missing details or changes in meaning.</li>
+        <li>Choose Fewer for stricter matches or More for broader suggestions.</li>
+        <li>Tested in Chromium and Firefox. Narrow lines can overflow in Chromium.</li>
+        <li>Keep letter spacing at zero.</li>
       </ul>
     </div>
   </div>
@@ -330,8 +330,8 @@ textarea { font-family: "Jargon Sans"; }</code></pre>
 </main>
 
 <footer class="band">
-  <p><a href="https://github.com/ParthJadhav/jargon-sans">Source on GitHub</a> · <a href="https://github.com/ParthJadhav/jargon-sans/releases/latest/download/JargonSans.zip">Offline bundle</a> · <a href="https://www.parthjadhav.com/">Parth Jadhav</a></p>
-  <p>Based on Geist, copyright 2026 The Geist Project Authors. The copy button reads the font with HarfBuzz, MIT license.</p>
+  <p><a href="https://github.com/ParthJadhav/jargon-sans">GitHub</a> · <a href="https://www.parthjadhav.com/">Parth Jadhav</a></p>
+  <p>Geist © 2026 The Geist Project Authors · HarfBuzz (MIT)</p>
 </footer>
 
 <script type="module">
@@ -340,14 +340,17 @@ const $ = id => document.getElementById(id), box = $("text");
 const output = $("typed");
 const calm = typeof matchMedia === "function" && matchMedia("(prefers-reduced-motion: reduce)").matches;
 const PACKS = {ui: "Interface", backend: "Backend", craft: "Code", ai: "AI", game: "Games", data: "Data", media: "Media"};
+// Each shortcut uses the same checked sentence as its dictionary entry.
 const EXAMPLES = [
-  ["Interface", "Add a little message in the corner that goes away when the file saves."],
-  ["Code", "Make the search wait until I stop typing."],
-  ["AI prompts", "The AI keeps making up sources that don’t exist."],
-  ["Backend", "Let me turn features on and off without redeploying."],
-  ["Games", "Let the player jump even if they press it a little late after walking off the ledge."],
-  ["Data", "Put a teeny line graph without any axis next to each stock."],
+  ["Invite links", "toast"],
+  ["Search", "debounce"],
+  ["AI citations", "hallucination"],
+  ["Payments", "exponential backoff"],
+  ["Platformers", "coyote time"],
+  ["Stock prices", "sparkline"],
 ];
+const FEATURED = [...EXAMPLES.map(([, term]) => term), "skeleton loader", "feature flag", "autocomplete"];
+let featured;
 let data, reader, timer, known = new Map;
 
 // ---- reading what the font drew
@@ -446,14 +449,13 @@ function explain() {
   const active = !output.classList.contains("off");
   $("a11y").textContent = active ? selected() : box.value;
   $("copy").disabled = !box.value;
-  $("count").textContent = !active ? "Off" : edits.length === 1 ? "1 suggestion" : edits.length + " suggestions";
+  $("count").textContent = !active || !box.value ? "" : edits.length === 1 ? "1 suggestion" : edits.length + " suggestions";
   if (!data) return;
   const off = output.classList.contains("off"), seen = new Map;
   if (!off) for (const {term} of edits) { const m = meaning(term.trim()); if (m) seen.set(m.name, m.meaning); }
-  const items = seen.size ? [...seen] : [[off ? "Switched off" : "No term yet", off ? "Choose Swap to see the terms again." : "Describe a thing, for example: a window that blocks everything until you close it"]];
-  $("found").replaceChildren(...items.map(([name, text]) => {
+  $("found").replaceChildren(...[...seen].map(([name, text]) => {
     const li = document.createElement("li"), b = document.createElement("b"), s = document.createElement("span");
-    li.className = seen.size ? "" : "none"; b.textContent = name; s.textContent = text; li.append(b, s); return li;
+    b.textContent = name; s.textContent = text; li.append(b, s); return li;
   }));
 }
 const fit = () => { if (CSS.supports("field-sizing", "content")) return; box.style.height = "auto"; box.style.height = box.scrollHeight + "px"; };
@@ -470,12 +472,23 @@ function type(text) {                  // type it out, so the moment of the swap
 }
 
 // ---- controls
-$("chips").append(...EXAMPLES.map(([name,text]) => {
-  const b = document.createElement("button");
-  b.textContent = name; b.title = text;
-  b.onclick = () => { $("mode-swap").checked = true; $("sensitivity").value = ""; source = undefined; modes(); if(data) score(); type(text); };
-  return b;
-}));
+function tryExample(text) {
+  $("mode-swap").checked = true;
+  $("sensitivity").value = "";
+  source = undefined;
+  modes(); score(); type(text);
+}
+function examples() {
+  const terms = new Map(data.terms.map(t => [t.name, t]));
+  featured = FEATURED.map(name => terms.get(name));
+  $("chips").replaceChildren(...EXAMPLES.map(([name, term]) => {
+    const b = document.createElement("button");
+    b.textContent = name;
+    b.title = terms.get(term).say;
+    b.onclick = () => tryExample(b.title);
+    return b;
+  }));
+}
 function modes() {
   const mode = document.querySelector("[name=mode]:checked").value;
   const tag = $("sensitivity").value;
@@ -517,14 +530,14 @@ let pack = "", open = false;
 function list() {
   const q = $("search").value.trim().toLowerCase(), few = !q && !pack && !open;
   const hits = data.terms.filter(t => (!pack || t.pack === pack) && (!q || (t.name + " " + t.meaning + " " + t.say).toLowerCase().includes(q)));
-  $("words").replaceChildren(...(few ? hits.filter((_, i) => i % 11 === 0).slice(0, 9) : hits).map(t => {
+  $("words").replaceChildren(...(few ? featured : hits).map(t => {
     const li = document.createElement("li"), b = document.createElement("button");
-    for (const [tag, text] of [["b", t.name], ["span", t.meaning], ["em", t.say]]) { const e = document.createElement(tag); e.textContent = text; b.append(e); }
-    b.onclick = () => { source = undefined; $("sensitivity").value = ""; $("mode-swap").checked = true; modes(); score(); type(t.say); scrollTo({top: 0, behavior: calm ? "auto" : "smooth"}); };
-    li.append(b); return li;
+    for (const [tag, text] of [["b", t.name], ["span", t.meaning]]) { const e = document.createElement(tag); e.textContent = text; b.append(e); }
+    b.onclick = () => { tryExample(t.say); scrollTo({top: 0, behavior: calm ? "auto" : "smooth"}); };
+    b.title = t.say; li.append(b); return li;
   }));
   if (!hits.length) { const li = document.createElement("li"); li.textContent = "No term matches that."; $("words").append(li); }
-  $("more").hidden = !few; $("more").textContent = `Show all ${(data.terms.length).toLocaleString("en-US")} terms`;
+  $("more").hidden = !few;
 }
 $("search").addEventListener("input", () => data && list());
 $("more").onclick = () => { open = true; list(); };
@@ -532,19 +545,23 @@ $("packs").innerHTML = Object.entries({"": "All", ...PACKS}).map(([k, v]) => `<l
 $("packs").addEventListener("change", e => { pack = e.target.value; if (data) list(); });
 
 // ---- start
-try { if (localStorage.jargon) box.value = localStorage.jargon; } catch {}
-output.style.fontWeight = $("weight").value; modes(); changed(); document.fonts.ready.then(fit);
+// The previous page saved its initial sample even when nobody typed.
+try {
+  const draft = localStorage.jargon;
+  if (draft && draft !== "Add a little message in the corner that goes away when the file saves.") box.value = draft;
+} catch {}
+output.style.fontWeight = $("weight").value; modes(); document.fonts.ready.then(fit);
 asset("data.json").then(r => r.json()).then(d => {
   data = d; for (const t of d.terms) { known.set(t.name.toLowerCase(), t); known.set(t.plural.toLowerCase(), t); known.set(t.action.toLowerCase(), t); known.set(t.ongoing.toLowerCase(), t); }
-  score(); list(); explain();
-}).catch(() => { $("words").textContent = "The dictionary could not load. Reload the page to try again."; });
+  examples(); score(); list(); explain();
+}).catch(() => { $("words").textContent = "Dictionary unavailable. Reload to retry."; });
 function score() {
   const setting = $("sensitivity").selectedOptions[0].textContent;
   const metrics = data.accuracy?.[setting];
   if (metrics) {
     const {caught, concepts, plain, requests} = metrics;
     const suggested = caught + metrics["wrong term"];
-    $("sample").textContent = `${setting} on ${requests} English requests written by two AI writers and kept separate until the font was final.`;
+    $("sample").textContent = `${setting} · Tested on ${requests} AI-written prompts`;
     const totals = [concepts, suggested];
     $("accuracy").querySelectorAll(".bar").forEach((bar, i) => {
       const total = totals[i], percent = Math.round(100 * caught / total);
@@ -553,13 +570,13 @@ function score() {
       yes.textContent = percent + "%"; no.textContent = (100 - percent) + "%";
       bar.title = `${caught} of ${total}`;
     });
-    $("ordinary").textContent = `Across ${requests - plain} requests that needed edits, it found ${caught} of ${concepts} intended concepts and suggested ${metrics["wrong term"]} other terms. Separately, it changed ${metrics["plain changed"]} of ${plain} ordinary requests that needed no edits.`;
+    $("ordinary").textContent = `Changed ${metrics["plain changed"]} of ${plain} ordinary prompts that needed no edits.`;
     $("accuracy").hidden = false;
   }
   const {words, start, need, sensitivity} = data.score, row = (a, n, c = "") => `<div class="${c}"><span>${a}</span><b>${n > 0 && !c ? "+" : ""}${n}</b><i style="width:${Math.max(n, 0) / sum * 100}%"></i></div>`, sum = words.reduce((s, w) => s + w[1], start);
-  $("sum").innerHTML = row("to begin with", start) + words.filter(w => w[1]).map(([w, n]) => row(w, n)).join("") + row("Together", sum, "all") + row("Needed", need + 1 + (sensitivity[$("sensitivity").value] || 0), "need");
+  $("sum").innerHTML = row("Base score", start) + words.filter(w => w[1]).map(([w, n]) => row(w, n)).join("") + row("Total", sum, "all") + row("Needed", need + 1 + (sensitivity[$("sensitivity").value] || 0), "need");
 }
-openReader().then(r => { reader = r; modes(); }).catch(e => ($("found").textContent = "Copy and review are unavailable. Try the latest Chromium or Firefox.", console.warn(e)));
+openReader().then(r => { reader = r; modes(); }).catch(e => ($("found").textContent = "Copy unavailable. Try Chromium or Firefox.", console.warn(e)));
 }
 </script>
 </body>

@@ -116,7 +116,7 @@ cd npm && npm pack         # CSS and WOFF2 for bundlers
 | `python -m tools.trace "sentence"` | What does each lookup do? |
 | `python -m tools.alarms prompts` | What does it change in ordinary text? |
 
-The public test run skips timings and checks requiring external corpora. Browser tests use generated examples when the external prompts are absent. The site builder uses the verified dictionary examples in `data/dictionary.json` when there is no generation corpus.
+The public test run skips timings and checks requiring external corpora. Browser tests use generated examples when the external prompts are absent. The site builder checks the sentences in `data/dictionary.json` against the font. It searches the local generation corpus only for terms missing from that file.
 
 ## Contributing
 

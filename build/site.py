@@ -29,21 +29,34 @@ def pick(jobs):
         # The words remaining outside a term only add to the score.
         for cost, said in sorted(candidates, key=lambda item: item[0]):
             if best and cost >= best[0]: break
-            rendered = R.read(said)
+            # Check the exact sentence visitors will load, including punctuation.
+            sentence = re.sub(r"\bi\b", "I", said[:1].upper() + said[1:])
+            sentence = re.sub(r"\b(ai|api|sql|css|html|gps|url|pdf|json|csv|ui|ux|ram|http|https)\b",
+                              lambda m: m.group().upper(), sentence, flags=re.I)
+            if not sentence.endswith("?"):
+                sentence += "?" if re.match(r"^(Who|Why|How|Where|What|Can|Could|Would|Is|Are|Do (?:we|you|I)|Does)\b", sentence) else "."
+            rendered = R.read(sentence)
             got = spans(rendered.lower())
+            if len(got) != 1 or got[0] not in forms:
+                sentence = said
+                rendered = R.read(sentence)
+                got = spans(rendered.lower())
             if len(got) != 1 or got[0] not in forms: continue
             rest = len(re.sub(r"\[.*?\]", "", rendered).split())                    # better if little is left around the term
             score = cost + rest
-            if best is None or score < best[0]: best = (score, said)
+            if best is None or score < best[0]: best = (score, sentence)
         out[name] = best and best[1]
     return out
 
 
 def main():
     terms, vocab, net = model(); says = defaultdict(list)
-    for t, text, *_ in corpus.read(sorted(f for f in (ROOT / "data/written").glob("*.tsv") if f.name[:5] == "gemma")): says[t].append(text)
-    if not says:
-        says.update({n: [s] for n, s in json.loads((ROOT / "data/dictionary.json").read_text()).items()})
+    # Keep the public examples consistent on machines with the training corpus.
+    says.update({n: [s] for n, s in json.loads((ROOT / "data/dictionary.json").read_text()).items()})
+    missing = {t.name for t in terms} - says.keys()
+    if missing:
+        for t, text, *_ in corpus.read(sorted((ROOT / "data/written").glob("gemma*.tsv"))):
+            if t in missing: says[t].append(text)
     jobs = [(t.name, {form(t, k).lower() for k in KINDS}, says[t.name]) for t in terms]; say = {}
     with ProcessPoolExecutor(4) as ex:
         for part in ex.map(pick, [jobs[i::12] for i in range(12)]): say |= part
@@ -64,7 +77,7 @@ def main():
     font.flavor = "woff"; font.save(SITE / "reader.woff")
 
     # One real score, for "how it works".
-    said, at = "a little message in the corner that goes away", [t.name for t in terms].index("toast")
+    said, at = "show a confirmation that fades away", [t.name for t in terms].index("toast")
     ids = [w for w, *_ in vocab.read(said)]; (_, _, _, best, total), sure = net.read(ids)[0], net.spans(ids)[0][3]; start = int(net.n["bias"][at] + net.n["sure"][sure])
     points = [[said[i:j], int(net.n["weight"][w, at])] for w, i, j in vocab.read(said)]; assert best == at and total == min(TOP, start + sum(p for _, p in points)), "the sum on the page has to be true"
     # Never show scores for a different model after a rebuild.

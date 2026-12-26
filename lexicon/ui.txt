@@ -1,12 +1,12 @@
 # term | kind (n count, m mass, a adjective) | carrier sentence | what it means
-toast | n | add ___ | a brief message that appears in a corner and then disappears by itself
+toast | n | add ___ | A brief message that disappears on its own.
 modal | n | add ___ | a window that opens on top of the page and blocks everything behind it until you close it
 backdrop | n | add ___ | the dark see-through layer behind a popup that dims the rest of the page
-skeleton loader | n | add ___ | grey placeholder shapes shown where content will be while it loads
+skeleton loader | n | add ___ | A placeholder that matches the layout of loading content.
 spinner | n | add ___ | a little circle that goes round and round while something is loading
 progress bar | n | add ___ | a bar that fills up to show how far along something is
 optimistic update | n | use ___ | showing the change on screen instantly before the server has confirmed it
-debounce | n | add ___ | waiting until the user stops typing or clicking before doing the thing once
+debounce | n | add ___ | Wait for a pause in input before running an action.
 throttle | n | add ___ | limiting something so it runs at most once every so often even if triggered constantly
 lazy loading | m | add ___ | only loading images or content when the user scrolls near them
 infinite scroll | m | add ___ | more items load automatically as you reach the bottom of the page
@@ -21,7 +21,7 @@ accordion | n | add ___ | a list of headings that expand to show their content w
 tooltip | n | add ___ | a small text hint that appears when you hover the mouse over something
 popover | n | add ___ | a small floating panel that opens next to the button you clicked
 dropdown | n | add ___ | a list of options that opens underneath when you click it so you can pick one
-autocomplete | m | add ___ | suggestions that appear under the text box while you are typing
+autocomplete | m | add ___ | Suggestions that appear as you type.
 command palette | n | add ___ | a search box you open with a keyboard shortcut to jump to any action or page
 context menu | n | add ___ | the menu that shows up when you right click on something
 hover state | n | add ___ | how a button changes its look when the mouse is over it
@@ -164,7 +164,7 @@ QR code | n | add ___ | a square pattern you point a phone camera at to open a l
 relative timestamps | m | use ___ | saying 5 minutes ago or yesterday instead of the full date
 syntax highlighting | m | add ___ | code shown with different colors for different parts
 diff view | n | add ___ | what was removed in red and what was added in green, side by side
-sparkline | n | add ___ | a tiny line graph with no axes that fits next to a number
+sparkline | n | add ___ | A tiny line chart that shows a trend.
 bar chart | n | add ___ | columns of different heights to compare amounts
 pie chart | n | add ___ | a circle cut in slices to show what share each part has
 donut chart | n | add ___ | a ring cut in slices with a number in the middle

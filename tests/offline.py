@@ -37,6 +37,28 @@ def check(browser, output):
                 assert bar.get_attribute("title") == f'{stats["caught"]} of {total}'
             assert f'{stats["plain changed"]} of {stats["plain"]} ordinary' in page.inner_text("#ordinary")
     assert page.evaluate("async () => (await document.fonts.load('500 44px \"Jargon Sans\"')).length") == 1
+    # Compare both paths into the playground, including the context around a match.
+    examples = [
+        ("toast", "When someone copies the invite link, add a toast."),
+        ("debounce", "The search box sends a request on every keystroke. Debounce it."),
+        ("hallucination", "Our support bot keeps hallucinating. Link to the help article in each answer."),
+        ("exponential backoff", "If the payment API times out, use exponential backoff."),
+        ("coyote time", "Players keep missing jumps. Add coyote time."),
+        ("sparkline", "Add a sparkline next to each stock price."),
+        ("skeleton loader", "On the billing page, add a skeleton loader."),
+        ("feature flag", "For the new checkout, add a feature flag."),
+        ("autocomplete", "When I type a city name, add autocomplete."),
+    ]
+    assert page.text_content("#result") == examples[0][1]
+    for selector, count in (("#chips button", 6), ("#words button", 9)):
+        buttons = page.locator(selector)
+        assert buttons.count() == count
+        for i, (term, expected) in enumerate(examples[:count]):
+            button = buttons.nth(i)
+            button.click()
+            assert page.input_value("#text") == button.get_attribute("title")
+            assert page.text_content("#found b") == term
+            assert page.text_content("#result") == expected
     plain = "👩‍💻\tBug #42 — café e\u0301, 中文, नमस्ते, العربية\n\n"
     first = "add a little message in the corner that goes away"
     phrase = first + ". " + first + "."
