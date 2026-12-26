@@ -1,7 +1,7 @@
 {
   "name": "jargon-sans",
-  "version": "0.1.0",
-  "description": "A variable OpenType font that renders plain English as software and AI terms.",
+  "version": "0.2.0",
+  "description": "A variable OpenType font that annotates plain English with software and AI terms.",
   "license": "OFL-1.1",
   "author": "Parth Jadhav",
   "repository": {"type":"git","url":"git+https://github.com/ParthJadhav/jargon-sans.git","directory":"npm"},

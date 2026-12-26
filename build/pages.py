@@ -5,7 +5,7 @@ from .site import DIST, SITE
 
 ASSETS = (
     "index.html", "poster.png", "demo.mp4", "OFL.txt", "JargonSans.ttf",
-    "JargonSans.woff2", "reader.woff", "data.json", "letters.json",
+    "JargonSans.woff2", "Geist.woff2", "reader.woff", "data.json", "letters.json",
     "hb/LICENSE.txt", "hb/index.mjs", "hb/harfbuzz.js", "hb/harfbuzz.wasm",
 )
 

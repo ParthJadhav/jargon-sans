@@ -10,7 +10,7 @@ from tests import real
 from tools import negatives
 from tools.shape import Reader
 
-FONT = ROOT / "dist/JargonSans-Variable.ttf"
+FONT = ROOT / "dist/reader.ttf"
 NAMES = json.loads((ROOT / "dist/glyphs.json").read_text())
 
 
@@ -24,6 +24,19 @@ def written(terms):
 def said(n, seed=0):
     """Descriptions in whole sentences, from the messages the network learned from."""
     lines = (ROOT / "data/examples.tsv").read_text().splitlines(); return [l.split("\t")[1] for l in random.Random(seed).sample(lines, min(n, len(lines)))]
+
+
+def notes():
+    """The public font annotates the phrase while leaving all its letters in place."""
+    font = Reader(ROOT / "dist/JargonSans-Variable.ttf", NAMES)
+    ref, bad = reader(), []
+    cases = list(json.loads((ROOT / "data/dictionary.json").read_text()).values())
+    cases += ["Wait until I stop typing.", "Let me jump just after leaving a ledge."]
+    for text in cases:
+        drawn = font.read(text)
+        if drawn != ref.read(text, ss13=True) or re.sub(r"<(?:ul|note)\.[^>]+>", "", drawn) != text:
+            bad.append(f"{text!r} lost letters or changed the annotation")
+    return not bad, f"{len(cases)} phrases compared to the reference notes", bad
 
 
 def sentences():
@@ -166,7 +179,7 @@ def speed():
     return out[1][1] < 16, "; ".join(f"{n} words {ms:.1f} ms" for n, ms in out), []
 
 
-CHECKS = {f.__name__: (f, ()) for f in (sentences, off, untouched, sensitivity, phrases, exam)} | {f"{f.__name__}_{i}": (f, (i,)) for f in (clean, parity) for i in range(3)} | \
+CHECKS = {f.__name__: (f, ()) for f in (notes, sentences, off, untouched, sensitivity, phrases, exam)} | {f"{f.__name__}_{i}": (f, (i,)) for f in (clean, parity) for i in range(3)} | \
          {f"alarms_{n}": (alarms, (n,)) for n in ("prompts", "web", "brown")} | {f"people_{f.stem}": (people, (f.stem,)) for f in sorted((ROOT / "data/real").glob("*.tsv")) if f.stem != "alias"} | {f"sealed_{f.stem}": (sealed, (f.stem,)) for f in sorted((ROOT / "data/sealed").glob("*.tsv"))}
 
 if __name__ == "__main__":

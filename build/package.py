@@ -11,19 +11,15 @@ INTRO = """Jargon Sans
 Extract this folder and open JargonSans.html in Chromium or Firefox.
 Everything runs offline. No installation is needed to try it.
 
-Try typing "add a little message in the corner that goes away".
-With Balanced suggestions, you should see "add a toast".
-Use Notes to see both versions. Select Review changes before copying
-to choose which terms to keep. Then use Copy with the terms.
-The page remembers your last draft locally. Use Clear to remove it.
+Try typing "Wait until I stop typing." The word "debounce" should
+appear above your words. Search the dictionary or shuffle a topic,
+then select a term to try its example.
 
-The font works on English descriptions. It can guess wrong or drop
-details, so check the result before sending it. Fewer makes it more
-selective. More will suggest terms even when the match is weaker.
-
-Install JargonSans-Variable.ttf for apps with contextual alternates.
-Use JargonSans-Variable.woff2 for websites. Keep letter spacing at zero.
-The font alone changes the display. Normal copy preserves your input.
+The font works on English descriptions. It can guess wrong.
+Install JargonSans-Variable.ttf in apps with contextual alternates.
+Use JargonSans-Variable.woff2 for websites. Keep letter spacing at zero
+and set line height to about twice the type size for the notes.
+Normal copy preserves your input.
 
 See terms.json for the dictionary, OFL.txt for the font license and
 harfbuzzjs-LICENSE.txt for the embedded HarfBuzz bindings.
@@ -45,10 +41,10 @@ def main():
     if metrics:
         report = DIST / "accuracy.json"
         data = json.loads(report.read_text())
-        if data["font_sha256"] != sha256(fonts[0].read_bytes()).hexdigest() or data["scores"] != metrics:
+        if data["font_sha256"] != sha256((DIST / "reader.ttf").read_bytes()).hexdigest() or data["scores"] != metrics:
             raise ValueError("The evaluation report does not match this build")
         files[report.name] = report
-        intro += "\nSee accuracy.json for the term matching results on held-out AI-written requests.\n"
+        intro += "\nThe internal reader's accuracy.json covers held-out AI-written requests.\n"
     target = DIST / "JargonSans.zip"
     with ZipFile(target, "w", ZIP_DEFLATED, compresslevel=5) as archive:
         archive.writestr("JargonSans/START HERE.txt", intro)

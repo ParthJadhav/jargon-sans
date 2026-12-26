@@ -85,7 +85,7 @@ class Compiler(Face):
         return [self.H[STEP], self.S[zero + b[0]], self.G[zero + b[1]], self.K[zero + b[2]], t]
 
     # ------------------------------------------------------------- build
-    def compile(self):
+    def compile(self, *, notes=True):
         self.prepare_terms()
         self.order = {g: i for i, g in enumerate(self.base_order + self.new)}
         self.covs, self.classdefs = {}, {}
@@ -93,6 +93,11 @@ class Compiler(Face):
         self.stage = {}
         for name in ("seed", "words", "finder", "spans", "namer", "draw"): self.stage[name] = len(self.lookups); getattr(self, "lookup_" + name)()
 
+        if notes:
+            # Apply the annotation lookups in their original order alongside calt.
+            # Only the internal reader needs replacement glyphs for span detection.
+            self.features["calt"] = sorted(self.features["calt"] + self.features.pop("ss13"))
+            self.features.pop("ss12")
         self.finish(); return self.font
 
     def prepare_terms(self):

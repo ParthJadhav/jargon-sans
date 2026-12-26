@@ -20,10 +20,10 @@ def encoded(path, compress=False):
 
 def main():
     html = (SITE / "index.html").read_text()
-    html = re.sub(r'<section class="band online"[^>]*>.*?</section>', "", html, flags=re.S)
-    html = html.replace('<a href="#demo" class="online">Demo</a>', '')
+    html = re.sub(r'<dialog id="demo".*?</dialog>', "", html, flags=re.S)
+    html = html.replace('<a href="#demo">Watch demo</a>', '')
     html = re.sub(r'<link rel="preload"[^>]+>', "", html)
-    html = html.replace("url(JargonSans.woff2)", f"url(data:font/woff2;base64,{encoded('JargonSans.woff2')})")
+    html = html.replace("url(Geist.woff2)", f"url(data:font/woff2;base64,{encoded('Geist.woff2')})")
     # Load the bundled ES module without a file:// import or a WASM request.
     loader = (SITE / "hb/harfbuzz.js").read_text().removesuffix("\n").removesuffix("export default createHarfBuzz;")
     hb = (SITE / "hb/index.mjs").read_text().replace('import createHarfBuzz from "./harfbuzz.js";', loader)
@@ -43,7 +43,7 @@ async function fonts() {
   const stream = new Blob([bytes("%s")]).stream().pipeThrough(new DecompressionStream("gzip"));
   const files = {
     "JargonSans.ttf": await new Response(stream).blob(),
-    "JargonSans.woff2": new Blob([bytes(document.querySelector("style").textContent.match(/data:font\/woff2;base64,([^)]+)/)[1])], {type:"font/woff2"}),
+    "JargonSans.woff2": new Blob([bytes("%s")], {type:"font/woff2"}),
     "OFL.txt": new Blob([bytes("%s")], {type:"text/plain"})
   };
   for (const link of document.querySelectorAll("[data-file]")) {
@@ -52,7 +52,7 @@ async function fonts() {
   }
 }
 fonts();
-""" % (json.dumps(data, separators=(",", ":")).replace("<", r"\u003c"), hb, encoded("JargonSans.ttf", True), encoded("OFL.txt"))
+""" % (json.dumps(data, separators=(",", ":")).replace("<", r"\u003c"), hb, encoded("JargonSans.ttf", True), encoded("JargonSans.woff2"), encoded("OFL.txt"))
     html = html.replace('import("./hb/index.mjs")', "loadHB()")
     for name in data:
         html = html.replace(f'asset("{name}").then(r => r.json())', f'readJSON("{name}")')

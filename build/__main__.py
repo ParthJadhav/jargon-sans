@@ -20,8 +20,19 @@ def model():
 
 def main():
     start = time.time(); say = lambda *a: print(f"{time.time() - start:5.1f}s", *a, flush=True)
-    terms, vocab, net = model(); c = Compiler(ROOT / "sources/Geist-Variable.ttf", vocab, net, terms, FAMILY); c.compile(); say(len(c.lookups), "lookups")
-    DIST.mkdir(exist_ok=True); ttf = DIST / "JargonSans-Variable.ttf"; c.save(ttf); say(ttf.name, ttf.stat().st_size // 1024, "KB")
+    terms, vocab, net = model()
+    args = (ROOT / "sources/Geist-Variable.ttf", vocab, net, terms, FAMILY)
+    DIST.mkdir(exist_ok=True)
+    reader = Compiler(*args)
+    reader.compile(notes=False)
+    reader.save(DIST / "reader.ttf")
+    order = reader.base_order + reader.new
+    del reader
+    c = Compiler(*args)
+    c.compile()
+    assert order == c.base_order + c.new
+    say(len(c.lookups), "lookups")
+    ttf = DIST / "JargonSans-Variable.ttf"; c.save(ttf); say(ttf.name, ttf.stat().st_size // 1024, "KB")
     (DIST / "glyphs.json").write_text(json.dumps(c.base_order + c.new))
     (DIST / "terms.json").write_text(json.dumps([{"name": t.name, "meaning": t.meaning, "pack": t.pack} for t in terms], indent=0))
     f = TTFont(ttf, lazy=True, recalcTimestamp=False); f.flavor = "woff2"; web = ttf.with_suffix(".woff2"); f.save(web); say(web.name, web.stat().st_size // 1024, "KB")

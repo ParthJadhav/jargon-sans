@@ -64,14 +64,12 @@ def main():
 
     if not all(say.values()): raise ValueError("Every dictionary term needs a working example")
 
+    # Keep glyph IDs identical to the download. Note glyphs identify terms
+    # directly, and underline glyphs mark the source clusters they cover.
     font = TTFont(DIST / "JargonSans-Variable.ttf", recalcTimestamp=False)
-    names = json.loads((DIST / "glyphs.json").read_text()); ids = {n: i for i, n in enumerate(names)}; letters = {}    # glyph number -> letter, drawn by us or not
-    for code, name in sorted(font.getBestCmap().items(), reverse=True):
-        gid = font.getGlyphID(name); letters[gid] = [chr(code), 0]
-        if names[gid] + ".hl" in ids: letters[ids[names[gid] + ".hl"]] = [chr(code), 1]
-    # Keep the offsets of the letters replaced by a term, even when the
-    # surrounding text uses a fallback font or has combining characters.
-    for name in ("x.first", "x.run"): letters[ids[name]] = ["", 2]
+    names = json.loads((DIST / "glyphs.json").read_text())
+    letters = {i: int(name[5:]) if name.startswith("note.") else -1
+               for i, name in enumerate(names) if name.startswith(("note.", "ul.")) and not name.endswith(".ink")}
     for tag in list(font.keys()):
         if tag not in READER and tag != "GlyphOrder": del font[tag]
     font.flavor = "woff"; font.save(SITE / "reader.woff")
@@ -83,12 +81,17 @@ def main():
     # Never show scores for a different model after a rebuild.
     report = DIST / "accuracy.json"
     results = json.loads(report.read_text()) if report.exists() else {}
-    digest = sha256((DIST / "JargonSans-Variable.ttf").read_bytes()).hexdigest()
+    digest = sha256((DIST / "reader.ttf").read_bytes()).hexdigest()
     (SITE / "data.json").write_text(json.dumps({
         "accuracy": results.get("scores") if results.get("font_sha256") == digest else None,
         "terms": [{"name": t.name, "plural": t.plural, "action": form(t, "do"), "ongoing": form(t, "ongoing"), "meaning": t.meaning, "pack": t.pack, "say": say[t.name]} for t in terms],
         "score": {"sensitivity": SENSITIVITY, "said": said, "words": points, "start": start, "need": int(net.n["need"])}}, separators=(",", ":")))
     (SITE / "letters.json").write_text(json.dumps(letters, separators=(",", ":"), ensure_ascii=False))
+    # The interface needs only Geist outlines. Avoid loading all the GSUB
+    # tables twice before the visitor can type.
+    ui = TTFont(ROOT / "sources/Geist-Variable.ttf", recalcTimestamp=False)
+    ui.flavor = "woff2"
+    ui.save(SITE / "Geist.woff2")
     page = SITE / "index.html"
     html = page.read_text()
     for kind in ("woff2", "ttf"):
