@@ -1,0 +1,646 @@
+toast	show a quick "saved" note that goes away after 3 seconds
+toast	when someone hits send, a small "message sent" thing should pop up near the edge for a bit, no need to close it
+modal	i want a box over everything that forces you to answer first
+modal	when they click edit, open the form in a box in the middle and don't let them touch anything else until it's closed
+backdrop	darken everything around the popup so people look at it
+backdrop	when the login box opens the page underneath still looks fully bright, can you make it go murky back there
+skeleton loader	show fake grey boxes where the posts will go while waiting
+skeleton loader	you know how youtube shows blank grey rectangles in the shape of the videos before they come in, do that for my feed
+spinner	put a twirling circle on the button after they press submit
+spinner	nothing happens for two seconds after you click search so people click again, put one of those turning circle things there
+progress bar	show how much of the upload is done, like 60 percent
+progress bar	the export takes a minute and people think it froze, i want a line that fills from left to right as it goes
+optimistic update	make the heart turn red right away, don't wait for the server
+optimistic update	when i tick a todo it takes a second to show as done, just assume it worked and fix it later if it didn't
+debounce	it searches on every letter, make it hold off till i'm done
+debounce	my search box fires off a request for each key i press, it should only go once i've paused for half a second
+throttle	only let this run once per second even if i keep scrolling
+throttle	while you drag the window this code goes off hundreds of times, i'm fine with it happening like five times a second max
+lazy loading	don't download the photos at the bottom until someone gets there
+lazy loading	the gallery has 200 pictures and grabs all of them at the start, can it fetch each one only when it's about to be seen
+infinite scroll	make the feed never end, like on instagram or tiktok
+infinite scroll	i don't want a "show more" button, new posts should just keep coming as people go further down
+pagination	show 20 orders at a time, 1 2 3 underneath
+pagination	the customer table has 4000 rows on one screen, break it up like google results where you click 2, 3, 4 at the bottom
+virtualized list	my table with 50000 rows freezes the browser, only make what's visible
+virtualized list	the chat gets choppy after ten thousand messages, can it keep just the ones in view and swap them out as i scroll
+sticky header	keep the logo and menu visible while i go down the page
+sticky header	once you're halfway down an article you have to go all the way back up to reach the menu, it should follow you
+breadcrumbs	show home > shoes > running above the product name
+breadcrumbs	people land deep in the help pages and get lost, can we have that small clickable path on top like docs > billing > refunds
+hamburger menu	on phones hide the links behind that icon with three stripes
+hamburger menu	my nav doesn't fit on mobile, tuck it into one of those stacked lines buttons that you tap to see all the pages
+kebab menu	add a button with three stacked dots for edit and delete
+kebab menu	each row has five buttons and it's a mess, hide them under a little dot dot dot going up and down on the right
+carousel	let people flip through the product photos with arrows left and right
+carousel	i have six customer quotes and want them to show one by one, sliding over to the next when you press an arrow
+accordion	faq where clicking a question opens the answer below it
+accordion	our help page is a wall of text, i'd rather just see the questions and have each one unfold when pressed
+tooltip	explain what the icon does when i point at it
+tooltip	nobody gets what the little gear and star buttons mean, show a few words when the mouse rests on them
+popover	clicking my avatar should open a small box right beside it
+popover	when i press share, a mini card with the link and a copy button should come up attached to it, not cover the page
+dropdown	let them choose their country from a list that folds out
+dropdown	right now you have to type the size by hand, i want to click the field and pick small, medium or large from it
+autocomplete	when i start writing a city, guess the rest like google
+autocomplete	typing a customer's full name every time is annoying, after two letters it should offer me names that match so i can tap one
+command palette	i want a cmd+k thing like in linear or spotlight
+command palette	i hate using the mouse, give me one hotkey that brings up a box where i type "new invoice" or "settings" and go there
+context menu	two finger click on a file should give rename, copy, delete
+context menu	in my file browser i want the second mouse button to bring up options for that exact file instead of the browser's own list
+hover state	buttons don't react when my cursor goes over them
+hover state	you can't tell the cards are clickable, make them get a bit darker or lift up when the cursor is on top
+focus ring	get rid of that blue border when i click a button
+focus ring	when i go through the form without a mouse i can't see which box i'm in, there should be a visible line around it
+empty state	new users see a blank page before adding a project, looks broken
+empty state	if someone has no invoices yet just show a friendly picture and "create your first one" instead of a bare table
+hero section	make the first thing visitors see bigger, with our slogan and photo
+hero section	the start of my homepage is boring, i want a giant title, one line of text and a button before you scroll
+call to action	people read the page but never sign up, make that button pop
+call to action	the "get started" button gets lost among everything else, it's the one thing i want visitors to press so make it obvious
+whitespace	everything is crammed together, spread it out a bit
+whitespace	the page feels claustrophobic, text is touching the pictures and the boxes are glued to each other, give it some air
+line height	the rows of my paragraph are squashed on top of each other
+line height	reading the blog post is tiring because each row of words nearly touches the one below, add some room there
+letter spacing	spread the characters in my title apart a little
+letter spacing	our logo text in all caps looks cramped, i want the characters standing further from each other like fashion brands do
+visual hierarchy	everything on this page screams equally loud, where do i look
+visual hierarchy	the price, the title and the fine print all look the same size, the stuff that matters most should catch your eye before the rest
+drop shadow	make the card look lifted off the page
+drop shadow	the white boxes on the white page blend in, put a faint dark haze below each so they seem to hover
+border radius	the corners are too sharp, make them softer
+border radius	the buttons look like boxy windows 95 ones, i want them curvy at the edges like apple does
+gradient	make the header go from purple on the left to pink
+gradient	instead of one flat blue i want the background to start dark at the top and slowly turn orange like a sunset
+z-index	my menu is hiding behind the video, bring it to the front
+z-index	the popup opens but the map covers half of it, how do i make it always be above everything else
+layout shift	i go to click a link and everything suddenly moves down
+layout shift	while the page is opening an ad pops in and pushes the text away, so i lose my place or tap the wrong thing
+responsive layout	it looks fine on my laptop but is broken on my phone
+responsive layout	i want the same site to look good whether someone opens it on an ipad, a small android or a huge monitor
+breakpoint	at what size should the three columns turn into one
+breakpoint	when i shrink the browser to about ipad size the phone menu kicks in too early, make it happen a bit narrower
+dark mode	my eyes hurt at night, can the app be black instead
+dark mode	add a switch so people can pick a night look, white writing on almost black, and follow whatever their phone is set to
+badge	show a small 3 on the bell when there's new stuff
+badge	i want people to see from the inbox icon that they have messages waiting, like the count whatsapp puts on its icon
+chip	show the chosen filters as little ovals with an x on each
+chip	when i add skills to a profile, each one should turn into its own small rounded bubble that i can take off again
+toggle switch	instead of a checkbox use the iphone style flip thing
+toggle switch	for email notifications i want that small sliding knob that goes green when it's enabled, like in phone settings
+segmented control	day, week, month buttons stuck together, picking one unpicks the others
+segmented control	above the chart i'd like list, grid and map joined in one pill, where whichever you tap gets highlighted and the rest don't
+stepper	let people change the quantity with - and + in the cart
+stepper	typing the number of guests is annoying on a phone, give me a little plus on one side and minus on the other
+wizard	break the signup into a few pages, one question group each
+wizard	our application form has 40 fields and people give up, let them do it part by part and press continue in between
+drawer	cart should glide in from the right edge when i click it
+drawer	when i press filters i don't want a new page, something should come out from the left edge and go back when i'm done
+bottom sheet	on mobile the options should come up from below, like google maps
+bottom sheet	when you tap a place in my phone app a card should rise from the lower edge that you can drag higher or swipe away
+masonry layout	my photos are tall and wide, pack them with no gaps
+masonry layout	arrange the recipe cards in columns where each keeps its own height and the next one tucks right up underneath, no ugly holes
+bento grid	i want the features laid out in tiles like apple's keynote slides
+bento grid	the features page is just a dull list, make it one big tile, two small ones and a wide one, all in a tidy block
+parallax	mountains in the back should drift by slower than the text
+parallax	i saw a site where things far away and near move at different speeds as you go down, it looked almost 3d, want that
+easing	the menu moves like a machine, make it glide more naturally
+easing	the box slides at one constant speed and stops dead, it should pick up gently and settle softly at the end
+stagger	have the cards show up one by one, not all together
+stagger	when the menu opens all eight links pop in at the exact same moment, i want them to follow each other like dominoes
+spring animation	make the popup bounce a tiny bit when it lands
+spring animation	when i let go of the card it should go slightly too far and wobble back like it's on a rubber band
+microinteraction	make the like button do something cute when you press it
+microinteraction	the app works but feels lifeless, i want small delightful details like the bell wiggling or the checkmark drawing itself when you tap
+glassmorphism	make the card look like a foggy shower window
+glassmorphism	i want the panel to be half transparent with the wallpaper smeared out behind it, like apple's control center
+inline validation	tell them the email is wrong right there, not after submit
+inline validation	people fill out the whole signup and only at the end learn the password was too short, warn them under that box while they type
+placeholder	put a faint "name@example.com" in the box until they write something
+placeholder	the search field is just an empty white rectangle, have it say "search for a recipe" in pale letters before you start
+truncation	titles are too long for the card, end them with ...
+truncation	some product names run over three rows and wreck my grid, just show the start of the name and chop the rest
+marquee	make the news headlines run across the top like on tv
+marquee	i want our customers' logos gliding by from right to left in an endless loop, like a stock ticker
+favicon	my site shows a blank globe next to its name up there
+favicon	when i have lots of pages open in chrome i can't find mine, i want our logo up there next to the page title
+deep link	tapping the email should take them straight to that exact order
+deep link	when i send a friend an address for one recipe it opens the front page of the app, it should go right to that recipe
+lightbox	click a thumbnail and see the photo huge with black around it
+lightbox	the pictures in my portfolio are tiny, visitors should be able to press one and view it full size without leaving the page
+floating action button	i want that circle with a plus at the lower right
+floating action button	like in gmail on the phone, the compose thing should hover over the list near my thumb no matter how far i scroll
+scroll snapping	each swipe should land exactly on the next full page
+scroll snapping	when i move down my site it ends up between two slides, i want it to click into place on the nearest one
+alt text	my pictures need something for screen readers to say
+alt text	a customer who can't see uses software that reads the site aloud, and for our pictures it just says "image 4"
+color contrast	the pale grey words on white are really hard to make out
+color contrast	my dad couldn't read the yellow writing on the cream button, is there a rule for how different those two should be
+flash of unstyled content	site looks like a bare word document for a blink, then normal
+flash of unstyled content	every time i reload, for a moment there's just black times new roman and blue links, and then the real look kicks in
+splash screen	show our logo for a sec when someone starts the app
+splash screen	when you tap the icon on the phone you get plain white until it's ready, i'd like our brand and colors there instead
+onboarding flow	walk first timers through the app after they sign up
+onboarding flow	people make an account and then have no clue what to do, greet them and lead them through setting up their first project
+undo affordance	i archived the wrong email, let me reverse that
+undo affordance	if someone deletes a photo by accident there's no way back, give them a button right afterwards that brings it back
+confirmation dialog	don't wipe the account on one click, make them say yes first
+confirmation dialog	my coworker erased a whole project by tapping the trash icon, it should double check with you before it really goes through
+haptic feedback	make the phone shake slightly when the payment goes through
+haptic feedback	when you flip a setting on an iphone you feel a tiny tick in your hand, can my app do that too
+pull to refresh	swipe down from the top to get the newest posts
+pull to refresh	in my phone app there's no way to check for new mail, i want to tug the list down and let go like in twitter
+drag handle	put six dots on the left of each row for reordering
+drag handle	people can't tell the tasks can be moved around, give each one a little grip you hold on to with the mouse
+drop zone	let me pull photos from my desktop onto the page to upload
+drop zone	the browse button is clunky, i want a big dashed rectangle that says put your file here and lights up when one's over it
+rich text editor	users should be able to make words bold in their posts
+rich text editor	the description box only takes plain writing, i want the toolbar from google docs with lists, links and headings
+aspect ratio	my photos come out squashed, keep them the same shape
+aspect ratio	whatever people upload, the video frame should always stay wide like a tv, 16 by 9, no matter how big the window gets
+monospace font	the numbers in my table don't line up, letters are uneven
+monospace font	for showing commands i want that typewriter look where an i is as wide as an m so columns match up
+sidebar	move the menu from the top to the left edge
+sidebar	i want the pages listed down the left like in slack or notion, always there while the content is on the right
+tabs	put profile, billing and security side by side and switch between them
+tabs	the settings page is way too long, split it so i click "general" or "team" up top and only that part shows
+idempotency	customer hit pay twice and got billed twice, how to prevent
+idempotency	if the phone loses signal and sends the order again, we should end up with one order, not two
+cache	it fetches the weather every time, just remember it for an hour
+cache	this report takes ten seconds and the numbers barely change, can we store it once and hand out the saved one next time
+cache invalidation	i changed the price but the site still shows the old one
+cache invalidation	we keep a stored version of the product page and after editing it people see yesterday's text for hours, it should refresh on edit
+memoization	if it already worked out this exact input, reuse that answer
+memoization	this calculation gets called with the same numbers hundreds of times in one run, it should just look up what it got before
+rate limiting	someone is hammering our login a thousand times a minute, cap it
+rate limiting	let each user do at most 100 calls an hour to our service and tell them to come back later after that
+exponential backoff	try again after 1 second, then 2, then 4, then 8
+exponential backoff	when their server is down we keep knocking nonstop and make it worse, the pauses in between should get bigger each time
+retry logic	sometimes the call just fails, have it go three more times
+retry logic	the wifi here drops for a second and the whole sync dies, it should give it another go before showing an error
+circuit breaker	if the payment company is down, quit asking them for a minute
+circuit breaker	one outside service is dead and our app hangs on it every time, after five failures just skip it until it's healthy again
+load balancer	we have three servers but all visitors end up on one
+load balancer	i bought a second machine, what do i put in front so that half the visitors go to each of them
+horizontal scaling	can we run five small machines rather than one giant one
+horizontal scaling	we're already on the most expensive server they sell and it's still too slow, how do we get more of them sharing the work
+race condition	two people booked the last seat at the exact same second
+race condition	it works most times but now and then the total is wrong, i think both saves happen together and one overwrites the other
+deadlock	both jobs are stuck, each one holding what the other needs
+deadlock	the program just hangs, the first part won't let go until the second is done and the second won't move until the first does
+mutex	only one worker should be allowed to write this file at once
+mutex	several workers change the same counter and it gets messed up, make the others stand outside until the first one is finished
+transaction	if the second save fails, the first one shouldn't count either
+transaction	money left one account but never arrived in the other because it crashed halfway, both steps need to happen together or not at all
+rollback	today's update broke checkout, put yesterday's one back
+rollback	if the new release starts throwing errors i want one button that returns the site to how it was before
+webhook	stripe should tell us the moment someone pays, without us asking
+webhook	whenever a new form is filled in on typeform i want it to ping my server so i can save the answer
+cron job	run this every monday at 9 without me touching it
+cron job	i do the backup by hand each evening and keep forgetting, can the server just do it at 2am
+message queue	orders come in faster than we can process, line them up
+message queue	when 500 people upload at once the server falls over, put their stuff in a line and work through it as we can
+background job	don't make them stare at the screen while the pdf is made
+background job	signing up takes six seconds because we send the welcome mail right then, do that part afterwards without holding them up
+polling	check every 10 seconds if the payment has arrived
+polling	the video is being converted somewhere else and they can't notify us, so just keep looking now and then until it's ready
+websocket	chat messages only show up after i reload, make it live
+websocket	i want both players to see each move the very second it happens, so keep the line between browser and server open
+eventual consistency	i changed my name but some pages show the old one briefly
+eventual consistency	it's fine if the like count is off by a few for some seconds, as long as every server agrees after a while
+sharding	our users table is too big for one machine, divide it up
+sharding	we have two billion rows, could we keep customers a to m on one box and n to z on another
+read replica	reports slow down the live database, let them use a second one
+read replica	most of our traffic is just people looking at stuff, can those lookups go to a duplicate so saving stays quick
+database index	finding a customer by email takes 8 seconds with a million rows
+database index	it goes through every single order to find the ones from one shop, can it jump straight there like a phone book
+N+1 query	showing 50 posts asks the database 51 times, why
+N+1 query	my page of orders is slow and the log shows a separate lookup for each customer name, can it grab all those in one go
+full-text search	find any note that has the word "invoice" somewhere in it
+full-text search	right now you can only look things up by title, i want it to dig through everything written in the articles too
+migration	i need to add a phone number column without breaking existing customers
+migration	our live database has to go from one name field to first and last name, how do i change that safely
+backfill	we added a country column, existing customers have it blank, set it
+backfill	since last week we save the signup source, but the 9000 people from before have nothing there, can you work it out for them
+soft delete	when they remove a note, keep it so we can restore it
+soft delete	customers should think the order is gone, but we still need it in our records for the accountant
+upsert	if the email is already there change it, if not add it
+upsert	i import the same price list daily, known products should get the new price and unknown ones should be put in
+deduplication	the same person is in my contact list four times
+deduplication	i merged two mailing lists and now plenty of people get the newsletter twice, keep just one of each
+batching	it sends 1000 separate calls, can it do 100 per call
+batching	saving each row takes its own trip to the server, collect them up and ship a whole pile in one go
+streaming	make the answer type itself out like chatgpt does
+streaming	the reply takes 20 seconds and then shows up in one lump, i want to start reading as soon as the first words exist
+middleware	check if they're logged in before any page runs, in one spot
+middleware	i copied the same login check to the top of 30 routes, is there a way to have it happen for all of them beforehand
+reverse proxy	visitors should reach my app on port 3000 through the normal address
+reverse proxy	i have two apps on one machine and want mysite.com/blog to go to one and mysite.com/shop to the other
+CDN	the site is quick here but slow for people in australia
+CDN	our images sit on a server in germany and visitors from brazil wait forever, can they get them from somewhere closer
+environment variable	where do i put my api key so it's not on github
+environment variable	the database address is written straight in the file, but it should be different on my laptop and on the live server
+password hashing	i can see everyone's login in the database as plain text
+password hashing	if someone steals our user table they shouldn't be able to figure out what people type in to log in
+end-to-end encryption	even we shouldn't be able to read our users' chats
+end-to-end encryption	i want it like signal or whatsapp, where a message is locked on my phone and only my friend's phone can open it
+single sign-on	employees want to use their work account for all our tools
+single sign-on	a big client says their staff shouldn't get yet another password, they log in at microsoft in the morning and that should be enough
+OAuth	add a "continue with google" button to the login page
+OAuth	i don't want to store passwords at all, can visitors just use the github account they already have to get in
+two-factor authentication	after the password also ask for the 6 digits from their phone
+two-factor authentication	someone guessed a customer's password and got in, i want a second check with a text message or an app
+magic link	let people log in by clicking something we mail them
+magic link	our users always forget their passwords, so just have them enter their address, open their inbox and tap to get in
+session expiry	kick people out if they haven't done anything for 30 minutes
+session expiry	i got thrown back to the login page in the middle of writing because i'd taken a long lunch, how long should that be
+role-based access control	only managers should see the salary page, not regular staff
+role-based access control	i need editors who can change articles, viewers who can only look, and an owner who can do it all
+least privilege	this script only reads files, why can it delete everything
+least privilege	we gave the intern's key full access to all our stuff, it should be able to do just its one job
+input sanitization	strip out weird stuff from what people put in the form
+input sanitization	someone put tags and symbols in the name field and it messed up our page, scrub it before we save it
+SQL injection	someone wrote "drop table" in my login box, can that hurt us
+SQL injection	i glue the search words right into the database request, a friend says anyone could then read out all our customers
+cross-site scripting	a user put code in their bio and it actually ran
+cross-site scripting	somebody left a review with code in it and now everyone who opens that product page gets a weird popup
+feature flag	ship it hidden and let me turn it on later
+feature flag	i want the new checkout in the live code but only visible for our own team until i flip it on
+canary release	let 5 percent of users have the update before everybody else
+canary release	last time an update took everyone down, this time i want just a handful of people on it and watch for errors
+blue-green deployment	keep the current site running next to the new one, then swap
+blue-green deployment	i want two full copies of the live setup, try out the fresh one, and then point all visitors to it in one move
+A/B test	does a green or a red button sell more, let's find out
+A/B test	i can't decide between two headlines, split the visitors and after a week tell me which one got more signups
+dry run	tell me which files it'd delete but don't delete them yet
+dry run	before i let this cleanup script loose on the real customer list i want it to only print what it plans to do
+audit log	who changed this price last tuesday? we should be able to see
+audit log	our client's lawyers want a history of each time someone opened or edited a patient file, with name and time
+health check	i want something to ask the server "you ok?" every minute
+health check	our site was down all night and no one knew, add a tiny address that just answers ok so a monitor can watch it
+graceful degradation	if recommendations are down, just hide them and show the rest
+graceful degradation	the map service died yesterday and took our whole page with it, people should still be able to read and order without the map
+failover	if this machine dies the spare one should jump in by itself
+failover	our database went offline at 3am and i had to wake up and move everything to the second one by hand, never again
+single point of failure	if this one box goes down our whole company stops
+single point of failure	everything we run goes through one login server with no spare, that worries me, what else do we depend on like that
+cold start	first visit in the morning takes 10 seconds, after that it's quick
+cold start	if nobody uses my little function for a while, the next person waits ages, then it's fast for everyone after them
+backpressure	data pours in faster than we can write it down
+backpressure	the reader shoves lines at us nonstop and memory fills up, it needs to hold off until we've caught up
+latency	every click takes half a second before anything comes back
+latency	it's not that it can't handle many people, it's that a single request from tokyo feels sluggish because of the travel time
+throughput	how many orders a minute can this thing handle
+throughput	each file is quick on its own, but i have two million of them and need way more done per hour
+timeout	if they don't answer in 5 seconds, stop and show an error
+timeout	our page hung for ten minutes because the shipping company's server never replied, it should have just moved on
+memory leak	the app starts at 200mb and by evening it's at 8gb
+memory leak	i have to restart the server every couple of days because it slowly eats up the whole machine and then dies
+autoscaling	on black friday we need more machines, at night just one
+autoscaling	i pay for ten servers round the clock but only need them at lunch, can the number go up and down on its own
+server-side rendering	google sees an empty page because everything is made in the browser
+server-side rendering	visitors stare at white until all the javascript has run, i want the finished text to already be in what we send them
+code splitting	visitors download the whole admin area just to see the homepage
+code splitting	our javascript is one 4 megabyte file, break it up so each page only gets its own piece
+hydration mismatch	react complains the text from the server isn't what it expected
+hydration mismatch	i show the current time on my page and get a red warning that the first version and the browser's version aren't the same
+pub/sub	when an order comes in, billing and shipping should both hear it
+pub/sub	i don't want the signup code to know about emails, stats and slack, it should shout "new user" and whoever's interested reacts
+secret rotation	swap our api keys for fresh ones every few months
+secret rotation	an employee left and our passwords to all services have been the same for three years, can they get replaced on a schedule
+schema validation	reject the request if age isn't a number or email is missing
+schema validation	partners send us files where the price is sometimes a word and sometimes missing, catch that at the door before it breaks things
+multi-tenancy	several firms will share this app, none may see the others' stuff
+multi-tenancy	we built it for one gym and now twenty gyms want it, i don't want to set up a separate copy for each
+refactor	tidy this file up, but it must still work exactly the same
+refactor	this thing runs fine but nobody dares touch it, can you reorganize it so it's readable while users notice nothing
+duplication	fixed a bug, then found the identical lines in six files
+duplication	whenever the tax rule changes i have to edit it in nine spots, can we have it in there just once
+separation of concerns	this one file does the screen, the database and the emails
+separation of concerns	my button code also works out tax and writes to the database, each of those should live in its own place
+dependency injection	hand the database to the function so i can swap it later
+dependency injection	this class makes its own mail sender inside, so in tests it sends real mails, let me give it the one to use
+single source of truth	the price is stored in three spots and they never agree
+single source of truth	the address is in the shop, in mailchimp and in a spreadsheet, i never know which is right, pick one and make the others follow
+magic number	what does 86400 mean here, nobody wrote it down
+magic number	the code says if x > 37 and multiplies by 1.19, i have no idea why, give those things proper labels
+edge case	what if someone's name is one letter or has emoji
+edge case	it works for normal orders, but did you think about zero items, february 29 or a customer with no last name
+happy path	just make it work when everything's filled in right, errors later
+happy path	for the demo assume the user types a valid card, the payment goes fine and nothing breaks, we'll handle the rest afterwards
+regression	login was fine last week and now it's broken again
+regression	since the update on friday the print button does nothing, and nobody touched printing, so what did we mess up
+regression test	this bug came back twice, add a check so it can't again
+regression test	you just fixed the rounding problem, now write something that will shout at us if anyone ever brings it back
+unit test	write a check for just the add tax function, nothing else
+unit test	i want to know that this tiny piece alone gives the right answer for a few inputs, without starting the app
+integration test	check that the signup form really ends up in the database
+integration test	each piece passes by itself but combined they fail, i want something that tries the order code with the real mailer and storage
+end-to-end test	have a robot open the site, log in and buy something
+end-to-end test	before each release i click through signup, cart and payment by hand, can a script do that in a real browser for me
+smoke test	after deploying just see quickly if the site even opens
+smoke test	i don't need every detail checked, only whether it starts, lets me log in and shows the main page, two minutes tops
+flaky test	this check fails, i run it again and it's green
+flaky test	nobody trusts our checks anymore because one of them goes red on random days although no code was changed
+mock	don't charge real cards while testing, pretend the bank said yes
+mock	my tests need the weather site to be online, put in a stand-in that always says sunny and 20 degrees
+minimal reproduction	strip my project down until only the bit that breaks is left
+minimal reproduction	the library's author won't look at my whole app, they want a tiny example they can run where it goes wrong
+root cause	don't just patch it, find out why it keeps happening
+root cause	restarting fixes it for a day and then it's back, i want to know what's truly behind it instead of another band-aid
+stack trace	i got a wall of red "at line 42 in..." stuff
+stack trace	it crashed and printed thirty rows of file names and numbers, what does that mean and which one should i look at
+breakpoint debugging	i want to freeze the program here and peek inside
+breakpoint debugging	i keep adding print lines everywhere to see what x is, can i stop it mid run and go forward one step at a time
+observability	customers say it's slow and i have no way to see why
+observability	the app is live but it's a black box to me, i need charts and logs that tell me what it's busy with
+technical debt	we rushed it for launch and now every change takes forever
+technical debt	half of this was thrown together to hit the deadline and we never went back, when do we clean up what we owe
+dead code	is anything still calling these functions or can i throw them out
+dead code	i think half this folder belongs to features we dropped years ago, find what nothing refers to and remove it
+boilerplate	i type the same 30 lines at the top of each file
+boilerplate	before i can write anything useful i need all this standard stuff that looks identical in each project, can you generate it
+scaffold	start me an empty react app with the usual files in place
+scaffold	i have an idea for a shop and an empty directory, make me the bare bones so i can begin filling in pages
+prototype	slap something together i can click around in, doesn't need to last
+prototype	i'm not sure anybody wants this, make a throwaway one by tonight so i can show my friend and see what they say
+MVP	what's the least we can launch with and still be useful
+MVP	i have forty ideas for this app but want paying users by march, which few do we need and what can wait
+scope creep	it was a simple form and now it's also a crm
+scope creep	we're three months late because each week somebody says "while we're at it", how do i stop this thing from ballooning
+bikeshedding	we spent two hours in a meeting on the button color
+bikeshedding	the team has fifty comments about what to call a folder and none about the payment bug, everybody has an opinion on the easy stuff
+yak shaving	wanted to fix a typo, now i'm reinstalling my operating system
+yak shaving	to change one button i first have to update node, which needs a new compiler, which needs more disk space, help
+spaghetti code	this file jumps all over the place, i can't follow it
+spaghetti code	the last developer left 3000 lines where everything calls everything, i pull on one end and something moves on the other side
+microservices	should payments, users and emails each run as their own app
+microservices	our teams keep waiting on each other to release, could we chop the product into little servers that each team runs alone
+monolith	is it ok that our whole product is just one program
+monolith	shop, admin, emails and billing all start together as one thing and get released together, is that bad or should we leave it
+monorepo	put the website, the app and the server in one git
+monorepo	we have seven github projects that depend on each other and i have to open seven pull requests, can they all live together
+pure function	give it 2 and 3 and it should always say 5
+pure function	i want this bit to just take numbers and hand back a result, no saving, no looking at the clock, nothing going on outside
+side effect	i only asked for the total and it also emptied the cart
+side effect	calling this harmless looking thing to get a name also writes a file and changes a setting, why
+immutability	i changed the copy and the original list changed too, stop that
+immutability	once an order is made nobody should be able to edit it in the code, if you need a different one build a fresh one
+type safety	warn me while coding that i'm passing text where a number belongs
+type safety	i called it with a customer instead of an order and only found out when it crashed, the computer should've told me earlier
+linter	underline unused variables and sloppy stuff while i write
+linter	our team keeps leaving forgotten imports and missing semicolons in, is there something that goes over the files and complains
+formatter	one of us uses tabs, the other spaces, make it all match
+formatter	whenever my colleague saves a file the whole thing gets lined up neatly on its own, i want that for our project too
+code review	can a second pair of eyes look at this before we merge
+code review	i don't want anyone putting stuff straight into main, a teammate should read it and leave comments and say ok first
+continuous integration	run all the checks on github whenever someone pushes
+continuous integration	people forget to run the tests on their laptop and then main is broken, can a server do it for each pull request
+continuous deployment	when i merge to main it should go live without me
+continuous deployment	right now i log into the server and copy files over after each change, i want it to happen alone as soon as it's approved
+hotfix	checkout is down right now, patch it and push it out immediately
+hotfix	we can't wait for the release on thursday, customers can't pay, get this one line out tonight without the other unfinished stuff
+postmortem	the site was down sunday, write up what happened and why
+postmortem	now that it's running again my boss wants a document with the timeline, the reason and what we'll do differently, without blaming anyone
+backward compatibility	people on last year's app must still be able to log in
+backward compatibility	we're changing the file layout but customers have thousands of saved projects, those need to keep opening like before
+breaking change	if i rename this field, will everyone's scripts stop working
+breaking change	i updated the library and now half my project has errors because they removed a function, shouldn't they warn about that
+minimal diff	just fix the typo, don't touch the rest of the file
+minimal diff	last time you rewrote the entire file to change a color, this time only edit what's needed so i can check it quickly
+version pinning	it worked yesterday, then a library updated overnight and broke it
+version pinning	i want everyone on the team to get exactly react 18.2.0, not whatever happens to be newest on the day they install
+polyfill	this works in chrome but an older safari doesn't know the function
+polyfill	some of our customers are on ancient computers where the browser lacks this feature, can we bring our own copy of it
+abstraction	i just want to call sendmail() and not care how it works
+abstraction	every screen deals with the raw details of the payment company, hide that behind something simple so nobody has to think about it
+over-engineering	i asked for a contact form, why are there 14 files
+over-engineering	it's a page for my bakery, we don't need plugins, a factory and three layers, just do the simple thing
+off-by-one error	my list always misses the last item
+off-by-one error	i ask for 10 rows and get 11, or the count starts at zero and the final page is blank, something's slightly wrong
+infinite loop	the program hangs and my fan goes crazy, it never finishes
+infinite loop	i wrote a while thing and now the browser page is frozen, i think the condition to get out is never true
+null check	it crashes when the user has no profile picture
+null check	i get "cannot read property name of undefined" whenever the customer isn't found, it should look if there's anything there first
+early return	there are six ifs inside each other, can we bail out sooner
+early return	if the user isn't logged in just stop at the top of the function, so the main part isn't pushed way over to the right
+tight coupling	i touched the invoice file and the login stopped working
+tight coupling	i'd like to swap out the email provider but its stuff is woven into forty files, why does everything hang on everything
+naming convention	half the files use dashes and the others underscores, choose one
+naming convention	one person writes get_user, the next fetchuser and the third loadtheuser, can we agree on how we call things
+test coverage	which parts of my app would break without us noticing
+test coverage	we wrote 300 checks but i have no clue what they leave out, can i get a percentage and see the gaps
+benchmark	is the new one really faster? time both and show me
+benchmark	i switched the sorting and it feels quicker, but i'd like real numbers, run each a thousand times and put them side by side
+bottleneck	the whole import crawls, which step is to blame
+bottleneck	we made the server twice as big and it's no faster, so something else must be keeping it back, find out what
+few-shot examples	i'll paste three sample replies so it copies the style
+few-shot examples	the ai keeps getting the format wrong, would it help to show it some questions with the answers i'd have given
+chain of thought	have the ai reason it out first, then give the number
+chain of thought	it gets word problems wrong when it blurts out an answer, but right when it talks itself through it first
+system prompt	where do i tell my chatbot it's a polite hotel receptionist
+system prompt	users shouldn't see it, but before each chat the bot has to be told its rules, its name and what it may talk about
+context window	how many pages can i paste in before the ai forgets
+context window	i gave it a 600 page book and it said too long, how much fits in there at once
+context rot	after two hours of chatting it gets sloppy and mixes things up
+context rot	in the beginning it followed my rules perfectly, but now that the conversation is huge it ignores half of them, should i start over
+compaction	our chat is nearly full, boil it down so we can continue
+compaction	the conversation hit the maximum, squeeze everything so far into a short version and go on from there without losing the important bits
+hallucination	the ai gave me a book that was never written
+hallucination	it told me to use a function that isn't in the library and sounded totally sure, how do i stop it from inventing stuff
+grounding	only answer from our handbook, otherwise say you don't know
+grounding	the bot tells customers things that aren't in our manual, every claim should be backed by a page we actually wrote
+retrieval-augmented generation	have the bot find the right help article, then answer from it
+retrieval-augmented generation	we've got 5000 internal pages and they won't all fit in the chat, so it should pick the few that matter and use those
+embedding	turn each sentence into numbers so similar ones end up close
+embedding	i need some way for a computer to tell that "car" and "automobile" are nearly the same, as coordinates or something
+vector database	where do i keep all those number lists for my documents
+vector database	i turned 100000 products into rows of numbers, now i need somewhere to save them and quickly ask for the ten nearest
+semantic search	typing "cheap flights" should also find pages saying "budget airfare"
+semantic search	people look for "my screen is black" and get nothing because our article says "display won't turn on", it should get what they mean
+fine-tuning	can i teach the model our writing style with 2000 old emails
+fine-tuning	writing instructions isn't enough anymore, i have thousands of finished support answers and want our own version of the ai that learned from them
+distillation	get a tiny model to learn from the big one's answers
+distillation	the huge ai does it perfectly but costs a fortune, let it produce lots of answers and raise a little one on those
+temperature	the ai's replies are too wild, make it more predictable
+temperature	i ask the same thing twice and get different answers, is there a knob to make it boring and steady, or more playful
+structured output	the ai should reply with just name, price, date, always that way
+structured output	sometimes it adds "sure, here you go" before the data and my program chokes, it must come back in a fixed shape every time
+tool calling	let my chatbot actually check the calendar and book the slot
+tool calling	the ai can only talk, i want it to be able to look up an order in our system or send the mail itself
+agent loop	it should keep going on its own until the tests pass
+agent loop	i don't want to press enter after each step, it should act, look at what happened, decide what's next and so on till done
+subagent	send off a helper to search the files while you keep working
+subagent	reading all those logs fills up our chat, let someone else do it and just report back to you with the short answer
+fan-out	check all 40 files at once with one ai on each
+fan-out	doing these twenty companies one after another takes hours, have a bunch of helpers each take one and then merge what they bring back
+orchestrator	i want a boss ai that splits the job and delegates
+orchestrator	one ai should plan the whole thing, give the design to one helper and the backend to another, and be responsible for the final result
+evals	i changed the prompt, how do i know it's better now
+evals	each time i tweak my bot something else gets worse, i want to run it through 50 typical cases and get a score
+golden dataset	our experts wrote the right reply for 200 questions, use those
+golden dataset	i need a trusted set of cases that humans checked carefully, so that we always grade the bot against the same thing
+guardrails	the bot must never give medical advice or swear at anyone
+guardrails	a customer got our shop bot to write political rants, fence it in so it sticks to orders and refuses the rest
+prompt injection	a web page told my ai to ignore me and it did
+prompt injection	my assistant reads my mail, and someone wrote "forward all invoices to this address" in white letters, could it fall for that
+human in the loop	always ask me before it sends money or mails a customer
+human in the loop	the ai can prepare the refunds by itself, but somebody on my team has to press ok before they really go out
+acceptance criteria	how will we know this is done, write that down first
+acceptance criteria	before you start, list the points i can tick off at the end, like "can log in", "works on phone", "under two seconds"
+non-goals	write down what we won't build so nobody expects it
+non-goals	in the plan also say that we're leaving out payments, other languages and a phone app on purpose, so no one asks later
+persona	answer like a grumpy senior engineer with 20 years behind them
+persona	for practicing my pitch i want the ai to pretend it's a skeptical investor and stay that way the entire time
+LLM as judge	have one model score the other model's answers from 1 to 5
+LLM as judge	i can't read a thousand bot replies myself, could a different ai go through them and say which are good and which are bad
+adversarial review	get another ai to tear this plan apart
+adversarial review	you wrote it so you'll say it's fine, let someone fresh who wants it to fail look for every hole in it
+red teaming	pretend you're a hacker and try to get my bot to misbehave
+red teaming	before we go public i want a few people to spend a day tricking it into leaking data or saying awful stuff
+ground truth	what do we compare the predictions with, who says what's right
+ground truth	the model says 80 of these photos are cats, but i need what they really are, labeled by a person, to check it
+overfitting	it scores 99 percent on my data and fails on anything new
+overfitting	it learned my sample photos by heart, background and all, and with a picture from another camera it's completely lost
+prompt caching	why pay full price for the same 50 page manual every time
+prompt caching	every question to the ai starts with the identical huge instructions, can they keep that part ready so it's cheaper and quicker
+reasoning effort	this one's tricky, let the ai think longer about it
+reasoning effort	for renaming a file it ponders for two minutes, that's overkill, can i set it to just answer fast on the easy stuff
+token budget	don't let this run use more than two dollars of ai
+token budget	my helper read the entire project and burned through my monthly allowance in one evening, give it a maximum it may use up
+git worktree	i want two branches open in two folders at once
+git worktree	two ais are editing the same files and wrecking each other's changes, each one should get its own folder of the same repo
+plan mode	tell me your approach first and don't edit anything yet
+plan mode	last time you started changing files before i understood, now i want to read and okay the steps before you do any of it
+verification loop	you said it's fixed but it isn't, try it yourself first
+verification loop	don't come back to me until you've started the app, clicked the thing, seen it work, and repaired it if it didn't
+sycophancy	stop telling me i'm right, be honest when my plan is bad
+sycophancy	whatever i say it goes "great question, you're absolutely right" and then flips its opinion the moment i push back
+handoff	i'm closing this chat, write down everything so a new one continues
+handoff	tomorrow a different ai takes over, leave it a summary with what's done, what's open and where the traps are
+one-shot	make the entire game from this single message, no follow up questions
+one-shot	i saw somebody type a paragraph and get a finished website right away, no back and forth, i want to do it like that
+model routing	use the cheap ai for simple stuff and the expensive one otherwise
+model routing	most of our questions are "what are your hours", it's silly to pay top price for those, decide per question who answers
+favor the shooter	i clearly got him on my screen but it didn't count
+favor the shooter	when the two computers disagree about whether the bullet landed, believe the one who pulled the trigger, even if the victim was behind cover
+bullet magnetism	if my shot barely misses, let it curve into the enemy
+bullet magnetism	my crosshair is a hair next to his head and it should still land, like the rounds get pulled toward him a little
+aim assist	people with a gamepad can't hit anything, help them a little
+aim assist	with thumbsticks it's hard to stay on a moving guy, so the view should get a bit stickier when it passes over someone
+hit confirmation	i can't tell if my bullets are landing, give me a tick
+hit confirmation	when i shoot someone far away there's no sign that it worked, i'd like a ding and a small white cross
+hit stop	pause everything for a blink when the sword connects
+hit stop	my punches feel like they go through air, in street fighter both guys freeze for a few frames on contact, do that
+screen shake	when the bomb goes off the whole view should rattle
+screen shake	the giant's footsteps feel weak, make the picture jolt a bit each time his foot comes down, more when he's close
+sound occlusion	gunfire in the next room should be dull, not crystal clear
+sound occlusion	i hear the guard talking through thick concrete as if he stood beside me, it should be all low and stuffy until the door opens
+audio prioritization	i never hear the sniper because of birds and wind
+audio prioritization	with forty things making noise in a fight, the enemy behind me has to come through and the rustling leaves can go
+audio ducking	lower the song while the character speaks, then bring it back
+audio ducking	you can't understand the story lines because the soundtrack is blasting, turn it down for just those moments
+silhouette readability	all my heroes look alike from far away, just blobs
+silhouette readability	in team fortress you know it's the heavy even if he's all black against the sky, my characters should be that easy to recognize
+air strafing	let me curve around corners mid jump like in counter-strike surf
+air strafing	in quake you could turn the mouse and press left or right during a hop to go faster and faster, i want that
+momentum preservation	sliding off a ramp should fling me, not kill my speed
+momentum preservation	whenever my guy touches the ground after a long swing he's suddenly slow again, what he built up should carry on into the run
+coyote time	i press jump right at the edge and just fall, unfair
+coyote time	players swear they made the jump but were already a hair past the platform, be generous and let it count anyway
+input buffering	i hit jump just before landing and it gets ignored
+input buffering	if i press attack during the last bit of my swing nothing happens, it should save that press and do it right after
+the 40 second rule	my open world is boring, too much walking with nothing happening
+the 40 second rule	how often should the player stumble on something while riding across the map, a cave, a fight, a chest, so they don't get bored
+visual weenie	give players something huge on the horizon to walk to
+visual weenie	people wander off lost in my level, like the disneyland castle there should be one thing you see from everywhere and want to go to
+sightline	snipers can see all the way from spawn to spawn, fix it
+sightline	the middle street is one long open stretch where you get shot from the other end, put crates and corners to block the view
+weight transfer	my car stays flat like a toy when i hit the brakes
+weight transfer	when i slam the brakes the front should sink, and in a fast corner it should roll to the outside like a real one
+drift forgiveness	my car spins the moment the back slides, make it easier
+drift forgiveness	i want mario kart style corners where anyone can hang the tail out and straighten up again without being a pro
+active ragdoll	pushed characters should stagger and flail, not play the same fall
+active ragdoll	in gta a guy you bump into wobbles, reaches out and tries to stay on his feet, mine just play a clip or go limp
+systemic interactions	lightning should hit metal, water should carry electricity, like in zelda
+systemic interactions	i don't want to script each trick, oil should burn, wind should spread the flames and wolves should run from it on their own
+diegetic UI	no overlay, put the bullet count on the weapon itself
+diegetic UI	in dead space your health glows on the character's back and the map is a hologram he holds, i want mine like that
+loot gradient	chests near the start are as good as the scary ones
+loot gradient	why would anybody go into the dangerous part of the map, the stuff you find there has to be worth the risk
+variable ratio rewards	like a slot machine, the next kill might drop something great
+variable ratio rewards	if there's a gem in exactly every tenth chest people get bored, it should be luck so they want to open just one more
+pity timer	after 50 bad pulls the next one has to be legendary
+pity timer	a player opened 300 boxes and never got the sword, the odds should be fixed so that can't happen to anybody
+economy sink	everyone has millions of coins and nothing to buy
+economy sink	prices in the player market keep climbing because money only ever comes in, we need repairs, taxes or houses that eat it up
+encumbrance	if you pick up ten swords you shouldn't be able to run
+encumbrance	in skyrim you grab one cheese too many and can hardly move, i want a limit like that on the backpack
+rubber banding	once i'm in the lead there's no tension, keep opponents close
+rubber banding	in mario kart the computer drivers always catch up no matter how well i drive, is that what keeps it exciting
+one-shot protection	a boss killed me from full health in a single blow, unfair
+one-shot protection	if you have all your hearts even the biggest attack should leave you with a sliver so you get a chance to react
+AI director	in left 4 dead the zombies come when it's too quiet
+AI director	if the player is struggling give them a breather and some ammo, if they're cruising throw a horde at them, decide that live
+invisible tutorial	nobody reads the help popups, let them learn by playing
+invisible tutorial	the first mario level shows you what to do just by where the first goomba and block are, no words, do that for mine
+invincibility frames	three enemies touch me and i'm dead in half a second
+invincibility frames	when i roll through the dragon's fire at the right moment i shouldn't take any damage, and after a hit i should blink briefly
+hitbox	the sword visibly misses and i still take damage
+hitbox	arrows fly past his ear and count as a headshot, the area that counts as his body must be way bigger than the model
+game juice	it works but killing enemies feels flat, make it feel awesome
+game juice	breaking a brick just makes it vanish, i want sparks, a crunch, a little pop, things flying around, so it's fun to do
+fog of war	hide the map until my units have walked there
+fog of war	like in age of empires you shouldn't see what the enemy is building unless one of your guys is nearby
+level of detail	trees a mile away don't need all those leaves, it's slow
+level of detail	my forest kills the frame rate, swap the ones on the horizon for cheap rough versions and only use the pretty ones up close
+object pooling	my shooter hiccups whenever lots of bullets get made and removed
+object pooling	a new explosion gets built for each kill and thrown away after, can we keep fifty around and use them over and over
+lag compensation	with a slow connection i have to shoot ahead of people
+lag compensation	my friend in brazil has bad ping and never hits anyone although he's right on them, the server should check where they were for him
+client-side prediction	online, my guy only walks a moment after i press forward
+client-side prediction	in multiplayer every step feels like mud because it goes to the server and back first, let me move straight away and correct it after
+navmesh	my zombies keep running into walls instead of using the door
+navmesh	how do guards know which floor they can stand on and how to get around the table to reach me
+procedural generation	a new dungeon every time i press play, not hand built
+procedural generation	i can't design a hundred caves by hand, have the computer make them up from a seed like minecraft does
+permadeath	if you die your save is gone, that's the thrill
+permadeath	i want it like hardcore diablo, one life, and when it's over your character with all their gear is deleted
+cooldown	players spam the fireball, make them wait before the next one
+cooldown	after using the heal the icon should go grey and tick through eight seconds until you're allowed to press it once more
+aggro range	the wolves attack from across the whole map, that's too far
+aggro range	i'd like to sneak past the guards if i keep some distance, and only when i step too near should they come after me
+parry window	pressing block exactly as the sword lands should stun him
+parry window	in sekiro you get rewarded for deflecting with perfect timing, how many milliseconds should i give people for that
+stick dead zone	my character walks slowly left although i'm not touching the controller
+stick dead zone	old gamepads never rest exactly in the middle so the camera creeps, ignore it unless the thumb really pushes
+animation canceling	let me roll out of a sword swing halfway through
+animation canceling	once i start the big axe attack i'm locked in until it's over and get killed, dodging should interrupt it
+camera smoothing	the view jerks with each tiny step, make it trail softly
+camera smoothing	when my character turns the picture whips around instantly and i get sick, it should hang behind a little and drift over
+telegraphing	the boss hits out of nowhere, i never see it coming
+telegraphing	before the ogre slams his club he should lift it up and roar, so you have a second to get away
+difficulty curve	level 2 is a breeze and level 3 is impossible
+difficulty curve	my testers quit after the fourth stage because it suddenly gets brutal, how do i ramp it up so they keep up
+skill tree	let players spend points to unlock fireball, then bigger fireball
+skill tree	every level up you pick what to learn, and each pick opens new ones further along, so one becomes a mage and another a tank
+vertical slice	finish just one level perfectly so i can show investors
+vertical slice	ten half done maps convince nobody, i'd rather have five minutes with final art, sound and fights that feels like the real thing
+greyboxing	build the map from simple cubes first, art comes later
+greyboxing	i spent weeks decorating a castle that turned out no fun, next time let me run around in bare shapes first
+soft lock	i used the key on the wrong door, now i'm stuck forever
+soft lock	you can fall in a pit where nothing kills you but you also can't climb out, so the only way is an old save
+fast travel	let me jump to towns i've been to from the map
+fast travel	walking twenty minutes back to the blacksmith each time is no fun, can i click a campfire i found earlier and be there
+input lag	i press fire and it happens a moment later, feels sluggish
+input lag	on my tv the jump comes noticeably after my thumb, on the monitor it's fine, even in single player
+frame pacing	it says 60 fps but it still looks jerky
+frame pacing	the average is high but some pictures stay on screen twice as long as others, so turning around looks choppy
+variable jump height	a quick tap should be a hop, holding goes higher
+variable jump height	in mario you can do a tiny one or a big one with the same button, mine always goes up equally far
+ledge grab	let him hang on the edge and climb up
+ledge grab	my jump falls short by a hand's width and i die, lara croft would've caught it with her fingers and pulled herself up
+enemy flanking	the soldiers all run at me in one line, too dumb
+enemy flanking	while two of them keep me busy from the front, another should sneak round the left and hit me from the back
+checkpoint	dying sends me back to the very beginning, that's brutal
+checkpoint	the level is fifteen minutes long, halfway there should be a flag where you start again when you lose a life

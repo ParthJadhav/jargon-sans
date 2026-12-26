@@ -1,0 +1,295 @@
+idempotency | m | add ___ | doing the same request twice has the same result as doing it once, so no double charges
+cache | n | add ___ | keeping a copy of the result so you don't have to fetch or compute it again
+cache invalidation | m | fix ___ | old saved data still showing after it changed, needing to clear the saved copy
+memoization | m | use ___ | a function remembering its past answers so it doesn't recalculate them
+rate limiting | m | add ___ | stopping one person from sending too many requests in a short time
+exponential backoff | m | use ___ | waiting longer and longer between each retry when something fails
+retry logic | m | add ___ | trying again automatically a few times if the request fails
+circuit breaker | n | add ___ | stop calling a service that keeps failing for a while and let it recover
+load balancer | n | add ___ | something that spreads the traffic evenly across several servers
+horizontal scaling | m | use ___ | adding more servers instead of a bigger one to handle more users
+race condition | n | fix ___ | two things happening at the same time and stepping on each other so the result is random
+deadlock | n | fix ___ | two processes each waiting for the other so everything freezes forever
+mutex | n | add ___ | a lock so only one thing at a time can touch the data
+transaction | n | use ___ | a group of database changes that all go through or none of them do
+rollback | n | do ___ | going back to the previous version when something breaks
+webhook | n | add ___ | the other service sending a message to our url automatically when something happens
+cron job | n | add ___ | a script that runs by itself on a schedule, like every night at midnight
+message queue | n | use ___ | a waiting line where tasks are put and handled one by one later
+background job | n | use ___ | slow work done behind the scenes so the user doesn't have to wait for it
+polling | m | use ___ | asking the server again and again every few seconds if there is anything new
+websocket | n | use ___ | an always open connection so the server can push live updates instantly without refreshing
+eventual consistency | m | accept ___ | data that may be out of date for a moment but all copies match in the end
+sharding | m | use ___ | splitting a huge database into pieces across several machines
+read replica | n | add ___ | a copy of the database only used for reading so the main one isn't overloaded
+database index | n | add ___ | something that makes looking up rows fast instead of scanning the whole table
+N+1 query | n | fix ___ | the code asking the database once for every single item in a list instead of all at once
+full-text search | m | add ___ | searching for words inside all the documents, not just titles
+migration | n | write ___ | a script that changes the structure of the database without losing data
+backfill | n | run ___ | going through all the old records and filling in the new field that is missing
+soft delete | n | use ___ | marking something as deleted and hiding it but not actually removing it from the database
+upsert | n | use ___ | update the row if it exists already, otherwise create it
+deduplication | m | add ___ | removing repeated copies of the same entry
+batching | m | use ___ | sending many items together in one request instead of one at a time
+streaming | m | use ___ | showing the response bit by bit as it arrives instead of waiting for all of it
+middleware | m | add ___ | code that runs on every request before it reaches the page
+reverse proxy | n | add ___ | a server that sits in front of the app and passes requests to it
+CDN | n | use ___ | copies of our files on servers all over the world so they load fast everywhere
+environment variable | n | use ___ | keeping passwords and settings outside of the code so they aren't hardcoded
+password hashing | m | add ___ | scrambling passwords before saving them so nobody can read them even if stolen
+end-to-end encryption | m | add ___ | scrambling messages so only the sender and receiver can read them, not even us
+single sign-on | m | add ___ | logging in once with the company account and getting into every app
+OAuth | m | add ___ | letting people log in with their Google or GitHub account instead of a new password
+two-factor authentication | m | add ___ | a code sent to your phone in addition to the password when logging in
+magic link | n | add ___ | an email with a link that logs you in without a password
+session expiry | m | add ___ | logging people out automatically after they have been away for a while
+role-based access control | m | add ___ | admins can do everything but normal users can only see some things
+least privilege | m | apply ___ | giving each person or program only the permissions it really needs and nothing more
+input sanitization | m | add ___ | cleaning what users type so they can't sneak in code or bad characters
+SQL injection | m | prevent ___ | hackers typing database commands into a form field to steal data
+cross-site scripting | m | prevent ___ | someone posting a comment with javascript in it that runs in other people's browsers
+feature flag | n | add ___ | a switch to turn a new feature on or off without deploying again
+canary release | n | do ___ | giving the new version to a few percent of users first to see if it breaks
+blue-green deployment | n | use ___ | running the old and the new version side by side and switching the traffic over
+A/B test | n | run ___ | showing half the people one version and half another to see which does better
+dry run | n | do ___ | showing what would happen without actually changing anything
+audit log | n | add ___ | a record of who changed what and when
+health check | n | add ___ | a page that gets pinged regularly to see if the server is still alive
+graceful degradation | m | add ___ | the app still mostly working when one part of it is broken instead of crashing completely
+failover | m | add ___ | automatically switching to a backup server when the main one dies
+single point of failure | n | remove ___ | the one part that takes everything down if it breaks
+cold start | n | fix ___ | the first request being really slow because the server was asleep
+backpressure | m | add ___ | telling the sender to slow down when we can't keep up with the data coming in
+latency | m | reduce ___ | the time it takes between clicking and getting an answer back from the server
+throughput | m | increase ___ | how many requests or items it can handle per second
+timeout | n | add ___ | giving up if it takes too long instead of waiting forever
+memory leak | n | fix ___ | the app using more and more ram the longer it stays open until it crashes
+autoscaling | m | add ___ | adding servers automatically when it gets busy and removing them when it is quiet
+server-side rendering | m | use ___ | building the page on the server so it arrives ready instead of blank
+code splitting | m | use ___ | only sending the javascript that this page needs instead of everything at once
+hydration mismatch | n | fix ___ | the html from the server being different from what react makes in the browser
+pub/sub | m | use ___ | one part announces something happened and any other part that cares gets told
+secret rotation | m | do ___ | changing the api keys regularly in case somebody got hold of them
+schema validation | m | add ___ | checking that the data coming in has the right shape and types before using it
+multi-tenancy | m | add ___ | many companies using the same app but each one only sees its own data
+social login | m | add ___ | signing in with a google, apple or facebook account
+password reset flow | n | add ___ | forgot it, get an email, and choose a new one
+email verification | m | add ___ | making people click a link to prove the address is really theirs
+CAPTCHA | n | add ___ | a small puzzle that proves you are a person and not a bot
+honeypot field | n | add ___ | an invisible box in the form that only bots fill in
+JSON web token | n | use ___ | a signed string that says who you are, sent along with each request
+refresh token | n | add ___ | quietly getting a new login pass so people are not signed out every hour
+API key | n | use ___ | a secret code other programs send to be allowed to use your service
+persistent session | n | add ___ | staying signed in after closing the browser
+CORS | m | fix ___ | the browser blocks my site from calling a server on another address
+HTTPS | m | enable ___ | the padlock in the address bar, a secure connection
+CSRF protection | m | add ___ | stopping another site from sending a form as if it were the signed in user
+DDoS protection | m | add ___ | staying up when thousands of fake visitors flood the site on purpose
+content security policy | n | add ___ | a list of the places the page may load scripts from
+row-level security | m | enable ___ | the database itself only gives each person their own records
+encryption at rest | m | add ___ | files and records are scrambled while they sit on the disk
+data masking | m | add ___ | showing only the last four digits and hiding the rest
+data retention policy | n | add ___ | automatically erasing old records after so many days
+user impersonation | m | add ___ | support staff can see the app exactly as a customer sees it
+admin panel | n | build ___ | a private page where we can manage users and content ourselves
+allowlist | n | add ___ | only the people or addresses on this list get in
+blocklist | n | add ___ | everyone on this list is kept out
+shadow ban | n | add ___ | trolls can still post but nobody else sees it
+content moderation | m | add ___ | checking what people post and taking down the bad stuff
+profanity filter | n | add ___ | swear words get starred out or refused
+spam filter | n | add ___ | junk messages are caught and put aside
+invite link | n | add ___ | a url you send to friends so they can join your group
+waitlist | n | add ___ | people leave their email and get let in later when there is room
+referral program | n | add ___ | you get a reward when a friend signs up through you
+promo code | n | add ___ | a word you type at checkout to get money off
+subscription billing | m | add ___ | charging people's cards automatically every month
+free trial | n | add ___ | using it for a couple of weeks before having to pay
+usage-based pricing | m | use ___ | people pay for how much they used instead of a flat fee
+usage limit | n | add ___ | free accounts can only do so many per month
+proration | m | add ___ | if someone upgrades in the middle of the month they only pay for the days left
+dunning | m | add ___ | when a card fails, try it again and email the customer before canceling
+paywall | n | add ___ | you can read a bit and then have to pay to see the rest
+abandoned cart email | n | send ___ | a reminder to people who put things in the basket but never paid
+transactional email | n | send ___ | the automatic receipt or confirmation message after someone does something
+drip campaign | n | set up ___ | a series of emails sent automatically over the days after signing up
+email digest | n | send ___ | one summary message a week instead of one for every little thing
+double opt-in | m | use ___ | after signing up for the newsletter you have to confirm in an email before you are on the list
+unsubscribe link | n | add ___ | one click at the bottom of the email to stop getting them
+database schema | n | design ___ | planning which tables there are and what goes in each
+foreign key | n | add ___ | a column that points to a row in another table so they stay connected
+unique constraint | n | add ___ | the database refuses a second row with the same email
+denormalization | m | use ___ | storing a copy of the same value in several tables so reading is faster
+materialized view | n | use ___ | keeping the result of a slow report saved and refreshing it now and then
+seed data | m | add ___ | made up users and products put in the database so there is something to look at
+staging environment | n | set up ___ | a private copy of the live site to try changes on first
+preview deployment | n | add ___ | every change gets its own temporary link so others can look before it goes live
+serverless function | n | use ___ | a bit of code that runs only when called, without a server to look after
+container | n | use ___ | packing the app with everything it needs so it runs the same on any computer
+infrastructure as code | m | use ___ | describing all the servers in files so they can be set up again automatically
+object storage | m | use ___ | keeping uploaded files and pictures in a cloud bucket and not in the database
+signed URL | n | use ___ | a download link that stops working after a few minutes
+image optimization | m | add ___ | shrinking photos and serving the right size so pages load faster
+compression | m | enable ___ | squeezing files before sending them so they download quicker
+minification | m | add ___ | stripping the spaces and long names out of the code so the file is smaller
+tree shaking | m | enable ___ | leaving out the parts of a library that you never use
+service worker | n | add ___ | a script in the background of the browser that keeps the site working without internet
+offline support | m | add ___ | it keeps working when the wifi drops and syncs when it is back
+progressive web app | n | make it ___ | a website you can put on your home screen and open like a real app
+local storage | m | use ___ | remembering things in the visitor's own browser between visits
+state management | m | add ___ | one place that holds the app's data so all the parts of the screen agree
+URL state | m | use ___ | the filters end up in the address so you can share or refresh and get the same view
+search engine optimization | m | improve ___ | getting found higher up on google
+sitemap | n | add ___ | a file that lists every page so google can find them
+structured data | m | add ___ | hidden labels so google can show stars, prices or recipes in the results
+Open Graph image | n | add ___ | the picture and title that show when someone shares the link in a chat
+301 redirect | n | add ___ | old links automatically send you to the new address
+slug | n | use ___ | a readable web address made from the title instead of a number
+404 page | n | design ___ | what people see when the link they followed does not exist
+RSS feed | n | add ___ | lets people follow new posts in a reader app
+REST API | n | build ___ | addresses other programs can call to read or change our data
+GraphQL | m | use ___ | the page asks for exactly the fields it needs in one request
+API documentation | m | write ___ | a page that explains to other developers every address they can call and what it returns
+API versioning | m | add ___ | keeping the old way working under v1 while new things go in v2
+bulk import | n | add ___ | upload a spreadsheet and all the rows are added in one go
+CSV export | n | add ___ | a button that downloads the table as a spreadsheet file
+ETL pipeline | n | build ___ | pulling data from several places, cleaning it and loading it into one database
+web scraping | m | use ___ | a script that visits other sites and copies the information off the pages
+data warehouse | n | use ___ | one big separate database only for reports
+real-time collaboration | m | add ___ | several people editing the same document and seeing each other type
+conflict resolution | m | add ___ | deciding what happens when two people changed the same thing
+optimistic locking | m | use ___ | noticing that someone else changed it since you opened it, before you overwrite theirs
+event sourcing | m | use ___ | keeping every change that ever happened instead of only the latest value
+event-driven architecture | n | use ___ | parts of the system react to things that happened instead of calling each other
+dead letter queue | n | add ___ | jobs that keep failing are put aside to look at later
+priority queue | n | use ___ | important jobs go before the others that were waiting longer
+heartbeat | n | add ___ | a small signal every few seconds that says I am still alive
+uptime monitoring | m | add ___ | something that pings the site every minute and tells me when it is down
+alerting | m | add ___ | getting a text or message as soon as something breaks
+error tracking | m | add ___ | collecting every crash users run into, with the details, in one place
+structured logging | m | add ___ | writing down what the server does in a tidy format you can search
+distributed tracing | m | add ___ | following one request through all the services to see where the time goes
+status page | n | add ___ | a public page that shows whether everything is working
+maintenance mode | m | add ___ | a we will be right back screen while we work on it
+kill switch | n | add ___ | one button that turns the feature off right away without a new release
+load testing | m | do ___ | pretending thousands of people use it at once to see if it holds up
+penetration test | n | run ___ | paying someone to try to break in so we find the holes first
+automated backups | m | add ___ | a copy of the database is kept every night in case we lose it
+disaster recovery plan | n | write ___ | what we do to get everything back if the whole server is gone
+zero-downtime deployment | n | use ___ | putting a new version live without anyone being kicked off
+API gateway | n | add ___ | one front door that all requests go through before they reach the services
+time to live | n | set ___ | how long something is kept before it expires and is fetched again
+fuzzy matching | m | add ___ | search still finds it when people spell it a little wrong
+geofencing | m | add ___ | something happens when a phone enters or leaves an area
+geolocation | m | use ___ | finding out where the visitor is to show things nearby
+time zone conversion | m | add ___ | everyone sees the time in their own local hours
+UUID | n | use ___ | a long random id so people can't guess the next one
+checksum | n | add ___ | a short fingerprint of a file to check it arrived undamaged
+event tracking | m | add ___ | recording which buttons people click
+conversion funnel | n | build ___ | seeing at which step people drop out between visiting and buying
+cohort analysis | n | do ___ | comparing people who joined in january with the ones who joined in february
+churn | m | reduce ___ | customers who cancel or stop coming back
+session replay | n | add ___ | watching a recording of what a visitor did on the page
+UTM parameters | m | add ___ | extra bits on the link that tell which ad or post someone came from
+exit-intent popup | n | add ___ | an offer that shows when the mouse moves away to close the page
+recommendation engine | n | build ___ | you liked this, so here are other things you may like
+job scheduler | n | use ___ | software that decides when each task runs
+bloat | m | reduce ___ | the app is huge and slow because of stuff it does not need
+account lockout | n | add ___ | nobody can try passwords for a while after getting it wrong five times
+cascading delete | n | use ___ | when a customer is deleted all of their orders and files go with them
+orphaned records | m | clean up ___ | entries that still point to something that was deleted long ago
+background sync | m | add ___ | what you did without internet is sent by itself once you are online again
+connection pooling | m | use ___ | keeping a few open lines to the database and sharing them instead of opening a new one every time
+query plan | n | read ___ | the database explaining step by step how it looks something up
+database trigger | n | add ___ | the database does something by itself every time a row is changed
+primary key | n | add ___ | the one column that tells every row apart from all others
+junction table | n | add ___ | an extra table in between so students can have many classes and classes many students
+normalization | m | apply ___ | storing every fact in the database only once, in its own table
+table partitioning | m | use ___ | cutting one gigantic table into pieces by month so searches only look at one
+cold storage | m | use ___ | moving old files that hardly anybody opens to a slow, cheap place
+change data capture | m | use ___ | passing on every single change in the database to the other systems right when it happens
+cache warming | m | add ___ | having the saved answers ready before the first visitor comes in the morning
+stale-while-revalidate | m | use ___ | showing the old version at once and getting the new one behind the scenes
+prefetching | m | add ___ | loading the next page already while somebody is still about to click on it
+request coalescing | m | add ___ | when a hundred people ask for the same thing in the same second, only one of them causes work
+thundering herd | n | prevent ___ | everything comes back at the very same moment and knocks the server over again
+jitter | m | add ___ | everyone waits a slightly different random time so they do not all try again at once
+distributed lock | n | use ___ | only one of our servers may do this job at a time
+sticky session | n | use ___ | a visitor always lands on the same server
+rolling deployment | n | use ___ | updating the servers one after the other so some are always up
+dark launch | n | do ___ | the new code already runs for real on the live site but nobody can see it yet
+secrets manager | n | use ___ | a locked place where all passwords and keys of the project are kept
+SSH key | n | add ___ | getting into the server with a file on my laptop instead of typing a password
+VPN | n | use ___ | a private tunnel into the office network from home
+firewall | n | set up ___ | a guard in front of the server that only lets certain connections in
+subdomain | n | set up ___ | an address like blog dot our name dot com for a separate part of the site
+custom domain | n | add ___ | our own web address instead of the free one with their name in it
+DNS record | n | add ___ | the setting that makes my web address point to the right server
+email deliverability | m | improve ___ | our mails land in the inbox instead of the junk folder
+bounce handling | m | add ___ | no longer writing to email addresses that turned out not to exist
+open tracking | m | add ___ | knowing who has actually looked at the email we sent
+mail merge | n | do ___ | sending everybody the same letter but with their own name in it
+signature verification | m | add ___ | making sure that a message really comes from stripe and nobody made it up
+partial refund | n | add ___ | giving back only some of the money
+invoice generation | m | add ___ | a bill as a pdf that is made by itself after every order
+split payment | n | add ___ | several friends each pay their part of the same bill
+installment plan | n | offer ___ | paying in four small parts over a few months instead of all at once
+authorization hold | n | use ___ | blocking the money on the card now and only taking it later
+escrow | m | use ___ | keeping the buyer's money in the middle until the seller has delivered
+tiered pricing | m | use ___ | the more you buy, the less each one costs
+seat-based pricing | m | use ___ | a team pays for every person who uses it
+freemium model | n | use ___ | the basics are free forever and the good extras cost money
+grace period | n | add ___ | a few extra days before somebody is cut off when their payment did not work
+credit system | n | add ___ | people buy a pack of points and every action uses some up
+loyalty program | n | add ___ | regular customers collect points and get something for them
+affiliate program | n | add ___ | bloggers get a share of every sale that comes through their link
+dynamic pricing | m | use ___ | the price goes up when many want it and down when it is quiet
+currency conversion | m | add ___ | visitors see what it costs in their own money
+stock reservation | n | add ___ | holding the last ticket for ten minutes while somebody is paying
+double booking | m | prevent ___ | two people getting the same table at the same time
+SDK | n | build ___ | a ready made package so other developers can use our service with a few lines
+cursor-based pagination | m | use ___ | asking for what comes after the last one I saw so nothing shows up twice when new ones arrive
+batch endpoint | n | add ___ | one call that takes a hundred items instead of a hundred calls
+log rotation | m | add ___ | old log files are thrown away so the disk does not fill up
+log level | n | set ___ | choosing whether every tiny thing is printed or only the errors
+service-level objective | n | define ___ | the number we aim for, like being up 99.9 percent of the month
+on-call rotation | n | set up ___ | taking turns every week who gets woken up when something breaks
+runbook | n | write ___ | step by step what to do at 3 in the morning when the site is down
+escalation policy | n | set up ___ | if the first person does not react in ten minutes the next one is called
+chaos engineering | m | do ___ | switching off parts on purpose to see if the rest survives
+budget alert | n | add ___ | warning me before the cloud bill gets higher than I planned
+vertical scaling | m | use ___ | simply getting one bigger, stronger machine
+static site generation | m | use ___ | making all pages ahead of time as plain files so nothing has to be computed for a visitor
+client-side navigation | m | use ___ | going to another page without the whole site loading again
+bundle size | n | reduce ___ | how much code the browser has to download before our page works
+cache busting | m | add ___ | visitors keep getting the old look after an update until they clear their browser
+canonical URL | n | add ___ | telling google which of several pages with the same text is the real one
+meta description | n | add ___ | the two grey lines under our name in the google results
+robots.txt | m | update ___ | telling search engines which pages they must not look at
+URL shortener | n | build ___ | turning a very long link into a tiny one
+link preview | n | add ___ | pasting a link shows a little card with its picture and title
+account deletion | m | add ___ | people can remove themselves and everything we know about them
+resumable upload | n | add ___ | a big file goes on where it stopped when the wifi drops, instead of starting over
+virus scanning | m | add ___ | checking every file people send us for something nasty
+file type validation | m | add ___ | only pictures and pdfs may be sent, nothing else
+file size limit | n | set ___ | nobody can send us anything bigger than 10 megabytes
+video transcoding | m | add ___ | turning whatever clip people send into a format that plays everywhere
+adaptive bitrate streaming | m | use ___ | the video gets a bit blurry on a bad connection instead of stopping
+relevance ranking | m | improve ___ | the best results come first when you search
+geoblocking | m | add ___ | only people in certain countries can open it
+ticketing system | n | build ___ | every complaint gets a number and somebody who takes care of it
+round-robin assignment | m | use ___ | every new request goes to the next person in the team, in turn
+automation rule | n | add ___ | when this happens in one app, do that in the other one without me
+auto-reply | n | add ___ | everybody who writes gets an answer right away that we are on holiday
+canned responses | m | add ___ | answers we send all the time, ready to be put in with one click
+CRM | n | build ___ | one place with all customers, their numbers and what we talked about last
+two-way sync | n | add ___ | a change in one app shows up in the other one, no matter where it was made
+calendar sync | n | add ___ | bookings appear in my google calendar by themselves
+appointment reminder | n | add ___ | a text message the day before so people do not forget to come
+geocoding | m | use ___ | turning a street address into a dot on the map
+route optimization | m | add ___ | finding the best order to visit all the stops
+status codes | m | return ___ | the numbers like 404 or 500 a server answers with so the other side knows what went wrong
+workflow engine | n | use ___ | a system that runs long jobs of many steps and goes on where it was after a crash
+bot detection | m | add ___ | noticing when a visitor is a script and not a person
+plugin system | n | build ___ | letting other people add their own extras to our app
+queue worker | n | add ___ | a separate program that takes one waiting job after the other and does it
+concurrency limit | n | set ___ | at most five of these may run at the same time

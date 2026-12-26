@@ -1,0 +1,163 @@
+few-shot examples | m | give it ___ | a couple of samples of what a good answer looks like inside the prompt
+chain of thought | m | ask for ___ | the model working through the problem step by step before it answers
+system prompt | n | write ___ | the hidden instructions at the start that tell the ai how to behave
+context window | n | fit ___ | how much text the ai can keep in its head at one time
+context rot | m | avoid ___ | the ai getting dumber and forgetting things the longer the chat gets
+compaction | m | use ___ | summarizing the old conversation so there is room to keep going
+hallucination | n | avoid ___ | the ai confidently making up facts or things that don't exist
+grounding | m | add ___ | making the ai base its answer only on the real documents we give it
+retrieval-augmented generation | m | use ___ | looking up relevant documents first and pasting them in so the ai can answer from them
+embedding | n | use ___ | turning text into a list of numbers so you can compare meaning
+vector database | n | use ___ | a place to store text as numbers so you can find similar things
+semantic search | m | add ___ | searching by meaning and not by exact words
+fine-tuning | m | do ___ | training the model more on our own examples so it gets good at our task
+distillation | m | use ___ | teaching a small cheap model to copy a big expensive one
+temperature | m | lower ___ | the setting for how random or creative the ai's answers are
+structured output | m | use ___ | making the ai always answer in the same json format so code can read it
+tool calling | m | add ___ | letting the ai run functions or use apps by itself
+agent loop | n | build ___ | the ai doing something, checking the result and trying again until it is finished
+subagent | n | use ___ | a second ai helper that the main ai gives a smaller job to
+fan-out | n | do ___ | many ai workers doing different parts at the same time and combining what they find
+orchestrator | n | use ___ | one main ai that hands out the work to the others and puts it all together
+evals | m | write ___ | a set of test questions to measure if the ai got better or worse
+golden dataset | n | build ___ | a hand checked list of questions with the correct answers to compare against
+guardrails | m | add ___ | rules that stop the ai from saying or doing things it shouldn't
+prompt injection | m | prevent ___ | text hidden in a website or email that tricks the ai into following someone else's orders
+human in the loop | m | add ___ | a person has to approve before the ai does something important
+acceptance criteria | m | write ___ | a checklist of what must be true before we call it finished
+non-goals | m | list ___ | the things we are deliberately not going to do in this project
+persona | n | give it ___ | telling the ai to act like a certain kind of person or expert
+LLM as judge | n | use ___ | using another ai to grade the answers
+adversarial review | n | do ___ | a second ai trying hard to find everything wrong with the work
+red teaming | m | do ___ | trying to break it or trick it on purpose before bad people do
+ground truth | m | check ___ | the real correct answers that you compare against
+overfitting | m | avoid ___ | the model memorizing the training examples and failing on new ones
+prompt caching | m | use ___ | not paying again for the same long beginning of the prompt every time
+reasoning effort | m | raise ___ | how long and hard the ai thinks before it answers
+token budget | n | set ___ | a limit on how much the ai can read and write so it doesn't cost too much
+git worktree | n | use ___ | separate copies of the project folder so several agents can work without stepping on each other
+plan mode | m | use ___ | making the ai write down what it is going to do before it touches any code
+verification loop | n | add ___ | making the ai check its own work by running it before saying it is done
+sycophancy | m | avoid ___ | the ai always agreeing with you and telling you your idea is great
+handoff | n | write ___ | a note with everything the next agent needs to know to carry on the work
+one-shot | n | try ___ | building the whole thing in a single prompt on the first try
+model routing | m | use ___ | sending easy questions to a cheap ai and hard ones to the smart one
+prompt template | n | write ___ | the same instructions with blanks you fill in each time
+prompt chaining | m | use ___ | splitting a big job into several smaller asks where each one uses the last answer
+zero-shot prompt | n | try ___ | just asking without showing any samples first
+negative prompt | n | add ___ | a list of things that must not appear in the picture
+XML tags | m | use ___ | wrapping the parts of your instructions in labels so the ai can tell them apart
+citations | m | add ___ | the ai shows which page or source each fact came from
+confidence score | n | add ___ | the ai says how sure it is about the answer
+self-critique | m | ask for ___ | the ai checks its own answer for mistakes and improves it
+clarifying questions | m | ask for ___ | the ai asks you what you mean before it starts instead of guessing
+interview prompt | n | use ___ | let the ai ask you things one at a time until it knows what you want
+long-term memory | m | add ___ | the ai remembers what you told it in earlier chats
+project instructions file | n | write ___ | a file with our rules that the ai reads at the start of every session
+reusable skill | n | write ___ | a saved recipe the ai can pick up whenever that kind of task comes up
+slash command | n | add ___ | a shortcut you type that runs a longer saved instruction
+MCP server | n | add ___ | a standard plug so the ai can use another app like your calendar or database
+sandbox | n | use ___ | a closed off place where the ai can run code without harming anything
+permission prompt | n | add ___ | the ai has to ask before it deletes or sends anything
+browser automation | m | use ___ | a script that clicks and types on websites for you
+multi-agent system | n | build ___ | several ais with different roles working together
+planner | n | use ___ | one ai that breaks the goal into steps before anything is done
+background agent | n | use ___ | an ai that keeps working on it while you do something else
+spec | n | write ___ | writing down exactly what it should do before any code is written
+vibe coding | m | try ___ | telling the ai what you want and not looking at the code at all
+knowledge base | n | build ___ | a folder of our documents that the bot looks things up in
+chunking | m | use ___ | cutting long documents into small pieces before searching them
+reranking | m | add ___ | sorting the search results a second time so the best ones come first
+hybrid search | m | use ___ | looking for both the exact words and the meaning
+knowledge graph | n | build ___ | storing who and what is connected to what
+document parsing | m | add ___ | getting the text and tables out of a pdf
+optical character recognition | m | use ___ | reading the text in a photo or scan
+speech-to-text | m | add ___ | you talk and it writes down what you say
+text-to-speech | m | add ___ | it reads the answer out loud
+voice cloning | m | use ___ | a computer voice that sounds just like me
+image generation | m | add ___ | making a picture from a description
+inpainting | m | use ___ | painting over one part of the photo and letting the ai fill in something else
+upscaling | m | use ___ | making a small blurry picture bigger and sharp
+background removal | m | add ___ | cutting the person out of the photo so only they are left
+style reference | n | give it ___ | showing the ai a picture and saying make it look like this
+seed | n | set ___ | a number that makes the ai give the same result every time
+stop sequence | n | add ___ | a word that makes the ai end its answer right there
+maximum output length | n | set ___ | keeping the ai's answers from getting too long
+quantization | m | use ___ | squeezing the model so it fits on a normal computer
+local model | n | use ___ | running the ai on your own computer so nothing leaves it
+synthetic data | m | use ___ | letting an ai make up examples to train or test with
+data labeling | m | do ___ | people marking what is in each example so the model can learn
+data leakage | m | avoid ___ | the answers to the test were in the training examples
+jailbreak | n | prevent ___ | users tricking the bot into ignoring its rules
+content filter | n | add ___ | blocking harmful or rude answers before people see them
+algorithmic bias | m | reduce ___ | the model treats some groups of people unfairly
+sentiment analysis | m | use ___ | telling whether a review is happy or angry
+text classification | m | use ___ | sorting messages into groups like bug, question or complaint
+entity extraction | m | use ___ | pulling the names, dates and amounts out of a text
+summarization | m | add ___ | turning a long text into a few short points
+anomaly detection | m | add ___ | noticing by itself when a number looks strange
+fallback model | n | add ___ | if one ai is down use another one instead
+cost tracking | m | add ___ | seeing how much every ai call costs us
+prompt versioning | m | use ___ | keeping the older wordings of your instructions so you can go back
+batch inference | m | use ___ | sending thousands of requests together overnight because it is cheaper
+progressive disclosure | m | use ___ | showing only the basics first and the rest when it is needed
+step-by-step instructions | m | ask for ___ | tell me exactly what to do first, second and third
+counterargument | n | ask for ___ | have the ai argue against your idea to find what is wrong with it
+speaker diarization | m | add ___ | marking in the transcript who is talking when
+response prefill | n | use ___ | writing the first words of the answer for the ai so it goes on from there
+majority vote | n | use ___ | asking the ai the same thing five times and taking the answer it gives most
+query rewriting | m | add ___ | turning a messy question into a better one before looking for documents
+semantic cache | n | add ___ | a question that means the same as an earlier one gets the saved answer without asking the ai
+metadata filtering | m | add ___ | only looking through documents of this customer or from this year
+iteration limit | n | set ___ | the ai has to stop after ten tries instead of going on forever
+restore point | n | create ___ | saving everything first so we can go back if the ai messes it up
+ELI5 explanation | n | write ___ | explaining it so simply that a small child would understand
+Socratic tutoring | m | use ___ | asking me questions until I find it myself instead of giving the answer
+brainstorming session | n | do ___ | as many wild ideas as possible, good or bad, and sorting them later
+variants | m | make ___ | five different versions of the same thing so I can choose one
+image-to-image | m | use ___ | giving the ai my rough sketch and letting it make the finished picture from it
+outpainting | m | use ___ | making the picture bigger by letting the ai invent what is outside the frame
+character consistency | m | improve ___ | the same person has to look the same in all of the generated pictures
+lip sync | m | add ___ | the mouth moves so that it fits the words
+image captioning | m | add ___ | the ai writes a sentence about what is on the photo
+object detection | m | add ___ | finding things on a photo and drawing a box around each one
+face recognition | m | add ___ | knowing which person is on the photo
+pose estimation | m | add ___ | following where someone's arms, legs and head are in the video
+image classification | m | add ___ | looking at a photo and saying whether it is a cat, a dog or a car
+video generation | m | use ___ | typing what should happen and getting a short clip
+music generation | m | use ___ | typing a mood and getting a finished song
+voice agent | n | build ___ | an ai that picks up the phone and talks with the caller
+wake word | n | add ___ | it only starts listening after you say hey and its name
+barge-in | m | support ___ | being able to talk over the voice and it stops and listens
+machine translation | m | add ___ | turning the text into another language by itself
+language detection | m | add ___ | noticing by itself if someone writes in spanish or german
+spell checker | n | add ___ | red wavy lines under words that are written wrong
+paraphrasing | m | use ___ | saying the same thing in other words
+proofreading | m | do ___ | only fixing the spelling and commas and leaving the rest of my text as it is
+AI slop | m | avoid ___ | that generic robot writing full of big empty words
+topic modeling | m | use ___ | finding out which subjects come up in thousands of messages, without giving a list
+intent detection | m | add ___ | finding out what the customer wants, like a refund or a question, to send them to the right place
+LoRA adapter | n | train ___ | a small add-on file that teaches the big model one style or character
+data augmentation | m | use ___ | getting more training pictures by turning, cropping and flipping the ones we have
+class imbalance | m | fix ___ | there are 10000 normal examples and only 50 of the kind we want to find
+early stopping | m | use ___ | ending the training as soon as it stops getting better
+hyperparameter tuning | m | do ___ | trying out many settings of the training until the best one is found
+train-test split | n | make ___ | keeping some of the data hidden from the model to check it at the end
+cross-validation | m | use ___ | training several times, each time checking on another fifth of the data
+confusion matrix | n | show ___ | a table that shows which kinds the model mixes up with which
+feature importance | m | show ___ | which columns matter most for what the model predicts
+feature engineering | m | do ___ | making new useful columns out of the ones we have before training
+reinforcement learning | m | use ___ | the ai learns by trying and gets points when it does well
+computer use | m | use ___ | the ai moves my mouse and types on my computer by itself
+deep research report | n | write ___ | going through dozens of websites about one question and writing it all up with sources
+web search | n | do ___ | looking it up on the internet first because the ai may not know the newest facts
+fact-checking | m | do ___ | going through every claim and making sure it is true
+knowledge cutoff | n | check ___ | the ai does not know anything that happened after a certain date
+prompt library | n | build ___ | one place for all my good instructions so I can use them again
+meta-prompting | m | use ___ | letting the ai write the instructions for the ai
+scratchpad | n | use ___ | a place where the ai writes down notes for itself while it works
+task list | n | keep ___ | the ai writes down all steps and ticks them off one after the other
+tone of voice | n | define ___ | every answer should sound friendly and a bit funny, like our brand
+decision tree | n | use ___ | a chain of yes and no questions that ends in an answer
+clustering | m | use ___ | putting similar customers into groups without telling it which groups there are
+forecasting | m | add ___ | guessing next month's sales from the last years

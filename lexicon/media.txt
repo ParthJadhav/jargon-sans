@@ -1,0 +1,25 @@
+# term | kind (n count, m mass, a adjective) | carrier sentence | what it means
+watermark | n | add ___ | my name or logo faintly over the picture so nobody steals it
+transparent background | n | use ___ | there is nothing behind the logo, you see whatever is under it
+color grading | m | add ___ | giving the whole video a mood, like warm orange or cold blue
+green screen | n | use ___ | filming in front of one bright colour and putting another place behind me later
+jump cut | n | use ___ | cutting out the pauses so the person hops a little between sentences
+B-roll | m | add ___ | extra shots of hands, places and things to show while somebody talks
+voice-over | n | add ___ | somebody explains what we see without being in the picture
+noise reduction | m | use ___ | taking the hiss and hum out of a recording
+loudness normalization | m | use ___ | all clips are equally loud so nobody has to reach for the volume
+audio fade | n | add ___ | the music gets quieter bit by bit at the end instead of stopping suddenly
+pitch correction | m | use ___ | making sung notes that are slightly off sound right
+reverb | m | add ___ | the voice sounds like it is in a big church
+echo cancellation | m | add ___ | people in the call do not hear themselves again a second later
+stem separation | m | use ___ | getting only the voice or only the drums out of a finished song
+time-lapse | n | make ___ | hours of clouds or building work shown in a few seconds
+slow motion | m | use ___ | the clip plays at a quarter of the speed so you see every detail
+image stabilization | m | use ___ | taking the wobble out of a video filmed by hand
+lower third | n | add ___ | a strip at the bottom of the video with the name and job of who is talking
+Ken Burns effect | n | add ___ | slowly zooming and moving over a still photo in a video
+letterboxing | m | use ___ | black bars above and below so it looks like a movie
+white balance | n | fix ___ | the photo is too yellow or too blue and white things should look white
+exposure correction | n | do ___ | a photo that is too dark or too bright is made right
+photo metadata | m | read ___ | when, where and with which camera a picture was taken
+image tracing | m | use ___ | turning a blurry logo picture into clean shapes that can be made any size

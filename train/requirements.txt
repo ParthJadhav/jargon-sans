@@ -1,0 +1,7 @@
+# for train/ (needs an NVIDIA GPU); tools/write.py also needs vllm, best in an environment of its own
+torch
+transformers
+sentence-transformers
+simplemma
+pyarrow
+numpy

@@ -1,0 +1,29 @@
+# term | kind (n count, m mass, a adjective) | carrier sentence | what it means
+pivot table | n | make ___ | a summary with months across the top and products down the side and the totals where they meet
+conditional formatting | m | use ___ | cells turn red or green by themselves depending on the number in them
+lookup formula | n | use ___ | finding the price of an item in another sheet by its name and putting it here
+frozen header row | n | use ___ | the first line of the sheet stays visible when you scroll down
+data validation | m | add ___ | a cell only accepts what is on the list or a number in the right range
+moving average | n | use ___ | smoothing a jumpy line by taking the mean of the last seven days
+outlier detection | m | add ___ | finding the few numbers that are far away from all the others
+correlation | n | check ___ | whether one number goes up when the other one does
+percentile rank | n | show ___ | how somebody did compared to everyone else, like better than 90 out of 100
+weighted average | n | use ___ | a mean where some grades count more than others
+running total | n | add ___ | a column that adds up everything so far, row after row
+year-over-year comparison | n | show ___ | this month next to the same month twelve months earlier
+seasonal adjustment | n | apply ___ | taking out that december is always higher so you see the real change
+confidence interval | n | show ___ | the range the real value is most likely in
+statistical significance | m | check ___ | whether the difference is real or could just be luck
+sample size calculation | n | do ___ | how many people we have to ask before we can trust the result
+control group | n | add ___ | some people who get nothing new so we can compare
+survivorship bias | m | avoid ___ | only looking at those who made it and forgetting all who failed
+confounding variable | n | check ___ | something else that is behind both numbers and fools us
+table join | n | do ___ | putting two lists together by matching the customer number
+aggregation | m | use ___ | adding up all single orders to one number for every month
+data cleaning | m | do ___ | fixing typos, empty cells and different ways to write the same thing before using the list
+missing-value imputation | m | use ___ | filling the empty cells with a sensible guess like the average
+what-if analysis | n | do ___ | changing the price or the costs in the sheet to see what would happen to the profit
+break-even analysis | n | do ___ | how many we have to sell before we stop losing money
+Monte Carlo simulation | n | run ___ | playing it through ten thousand times with random numbers to see what is likely
+linear regression | n | run ___ | working out a formula from the data that predicts one number from another
+data dictionary | n | write ___ | a list that explains what every column means

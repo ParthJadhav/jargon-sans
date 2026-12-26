@@ -1,0 +1,234 @@
+optimistic UI	optimistic update
+few-shot prompting	few-shot examples
+database transaction	transaction
+hover effect	hover state
+undo	undo affordance
+responsive design	responsive layout
+parallax scrolling	parallax
+loading spinner	spinner
+Open Graph tags	Open Graph image
+sticky navbar	sticky header
+jump buffering	input buffering
+response streaming	streaming
+streaming responses	streaming
+job queue	background job; message queue
+localStorage	local storage
+browser source overlay	stream overlay; transparent background
+environment variables (.env)	environment variable
+environment variables	environment variable
+error monitoring	error tracking
+health check endpoint	health check
+internationalization (i18n)	internationalization
+OAuth social login	social login; OAuth
+HUD	heads-up display
+level of detail (LOD)	level of detail
+image compression	image optimization
+offline-first	offline support
+calendar heatmap	heatmap
+click heatmap	heatmap
+server-authoritative architecture	server-authoritative netcode
+database migrations	migration
+database migration	migration
+ease-out easing	easing
+idle session timeout	session expiry
+dependency pinning	version pinning
+cross-site scripting (XSS)	cross-site scripting
+XSS	cross-site scripting
+staggered animation	stagger
+progressive web app (PWA)	progressive web app
+attack telegraphing	telegraphing
+context compaction	compaction
+text truncation (ellipsis)	truncation
+system dark mode (prefers-color-scheme)	system theme; dark mode
+URL slug	slug
+retrieval-augmented generation (RAG)	retrieval-augmented generation
+cumulative layout shift	layout shift
+right-to-left layout (RTL)	right-to-left layout
+usage-based billing	usage-based pricing
+entity interpolation	network interpolation
+sortable table columns	sortable columns
+skill-based matchmaking	matchmaking
+DRY refactor	refactor; duplication; helper function
+confirmation modal	confirmation dialog
+CI/CD pipeline	continuous integration; continuous deployment
+onboarding tour	product tour; onboarding flow
+screen reader	screen reader support
+ARIA labels	screen reader support
+WCAG contrast	color contrast
+honeypot	honeypot field
+presence	presence indicator
+logging	structured logging; debug logging
+Docker container	container
+containerization	container
+TypeScript	type safety
+URL query parameters	URL state
+SEO	search engine optimization
+placeholder text	placeholder
+table filtering	faceted search
+scroll reveal animation	scroll reveal
+micro-interactions	microinteraction
+tunneling	continuous collision detection
+dead zone	camera dead zone; stick dead zone
+save system	save slots
+funnel analysis	conversion funnel
+Swagger API docs	API documentation
+git commit	atomic commits
+gradual rollout	canary release; rollout plan; feature flag
+sub alerts	stream alert
+mocking	mock
+autotiling	tilemap
+A/B testing	A/B test
+caching	cache
+refactoring	refactor
+tileset	tilemap
+structured outputs	structured output
+list virtualization	virtualized list
+visual regression testing	visual regression test
+unit tests	unit test
+end-to-end tests	end-to-end test
+2FA	two-factor authentication
+CI	continuous integration
+CI/CD	continuous integration; continuous deployment
+CLAUDE.md	project instructions file
+CORS error	CORS
+DRY	duplication; refactor; helper function
+Docker containerization	container
+N+1 query problem	N+1 query
+OCR	optical character recognition
+PWA	progressive web app
+RAG	retrieval-augmented generation
+SQL injection protection	SQL injection
+authorization	role-based access control; row-level security
+authorization check	role-based access control; row-level security
+batches	batching
+cached fallback	fallback; cache; graceful degradation
+cached response	cache
+database seeding	seed data
+deduplicate	deduplication
+ease-out	easing
+eval set	evals; golden dataset
+filter chips	chip; faceted search
+flaky	flaky test
+focus states	focus ring
+form validation	inline validation; input validation
+frame-rate independence	delta time
+fuzzy search	fuzzy matching
+hash	password hashing
+hitstop	hit stop
+human-in-the-loop approval	human in the loop
+idempotent	idempotency
+index	database index
+lazy load	lazy loading
+lint	linter
+load test	load testing
+localize	internationalization
+multi-tenant	multi-tenancy
+offline queue	offline support; background sync
+parallax effect	parallax
+patrol behavior	patrol route
+procedurally generated	procedural generation
+queue	message queue; background job
+responsive	responsive layout
+scrapes	web scraping
+session timeout	session expiry
+smooth scroll	smooth scrolling
+state machine	finite state machine
+sticky scroll	sticky header
+stream	streaming
+system color scheme	system theme; dark mode
+truncate with an ellipsis	truncation
+virtualize	virtualized list
+weighted loot table	loot table
+system preference	system theme
+OTP input	one-time code input
+avatar group	avatar stack
+thumbnails	thumbnail
+cheat code	cheat codes
+time rewind mechanic	time rewind
+frozen panes	frozen header row
+freeze panes	frozen header row
+VLOOKUP	lookup formula
+green screen effect	green screen
+chroma key	green screen
+trendline	trend line
+navigation bar	navbar
+XP	experience points
+XP system	experience points
+leveling system	experience points
+ragdoll	ragdoll physics
+text-to-speech (TTS)	text-to-speech
+email authentication	email deliverability
+SPF/DKIM	email deliverability
+concurrency	parallelization
+parallel processing	parallelization
+read time estimate	reading time
+estimated reading time	reading time
+breadcrumb navigation	breadcrumbs
+sticky sidebar	sticky header
+stash	git stash
+breakpoint	breakpoint debugging; breakpoint
+multi-step form	multi-step form; wizard; stepper
+wizard	wizard; multi-step form; stepper
+product tour	product tour; onboarding flow
+big o time complexity	time complexity
+deduplicate with fuzzy matching	deduplication; fuzzy matching
+slack alerts	alerting
+stripe webhook	webhook
+barcode scanning	barcode scanner
+chain of thought prompting	chain of thought
+chunked resumable uploads	resumable upload
+confetti animation	confetti
+containerize it with docker	container
+context window limit	context window
+data validation with a dropdown	data validation
+debugger	breakpoint debugging
+step through debugging	breakpoint debugging
+disabled button state	disabled state
+ellipsis	truncation
+text truncation	truncation
+error logging	error tracking
+export to csv	CSV export
+faceted filtering	faceted search
+few shot prompt	few-shot examples
+follows the system theme	system theme
+hallucinating	hallucination
+hash the passwords	password hashing
+index on customer id	database index
+netcode interpolation	network interpolation
+one click rollback	rollback
+outliers	outlier detection
+outlier removal	outlier detection
+output guardrails	guardrails
+paginate	pagination
+parry	parry window
+remember me session	persistent session
+persistent login	persistent session
+sticky player	mini player
+procedural dungeon generation	procedural generation
+profile	profiling
+screen reader accessible	screen reader support
+skeleton screen	skeleton loader
+step indicator	stepper
+progress stepper	stepper
+streaks	streak counter
+stream the ai response	streaming
+subscription with recurring billing	subscription billing
+swipe to delete	swipe gesture
+transcript	speech-to-text
+web scraper	web scraping
+web scraping script	web scraping
+wave spawning	enemy waves
+wave system	enemy waves
+truncate	truncation
+text ellipsis	truncation
+before/after slider	before-and-after slider
+image comparison slider	before-and-after slider
+fine-tune	fine-tuning
+geofence	geofencing
+double booking prevention	double booking
+debugger with breakpoints	breakpoint debugging
+code coverage	test coverage
+containerize	container
+retention policy	data retention policy
+focus indicators	focus ring
+recurring billing	subscription billing

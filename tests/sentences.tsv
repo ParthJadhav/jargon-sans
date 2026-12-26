@@ -1,0 +1,33 @@
+# What people type, and what the finished font should draw.
+add a little message in the corner that goes away	add a toast
+add some little messages in the corner that go away	add toasts
+Add a little message in the corner that goes away.	Add a toast.
+show a grey fake version of the page while it loads	add a skeleton loader
+the ai keeps making things up, make it only use facts from the docs	the ai keeps making things up, ground the answers
+let me grab the edge and climb up when i almost miss a jump	add a ledge grab when i almost miss a jump
+let me turn features on and off without redeploying	add a feature flag
+fix the login and make the screen shake when something explodes	fix the login and add screen shake when something explodes
+make the search wait until i stop typing	debounce it
+the search fires on every single letter, make it wait till they stop typing	the search fires on every single letter, debounce it
+after enough bad pulls give them a guaranteed good item	after enough bad pulls add a pity timer
+i need a way for people to try the app before paying	i need a way for people to use a free trial
+let me use my phone's face scan to log in	add biometric login
+make a page that says sorry when the link is wrong	design a 404 page when the link is wrong
+let the player jump even if they press it a little late after walking off the ledge	add coyote time
+clean up the code without changing what it does	refactor it
+phone number box should put in the dashes and brackets for you as you type	add an input mask
+i want people to get in with the google account they already have	i want people to use social login
+put a teeny line graph without any axis next to each stock	add a sparkline
+only load the pictures when you scroll down to them	lazy-load it when you scroll down to them
+add a little message in the corner that goes away, and make the game freeze for a split second when you hit someone	add a toast, and add hit stop when you hit someone
+add a little message in the corner that goes away. add a little message in the corner that goes away.	add a toast. add a toast.
+it keeps making up sources that don't exist	it keeps hallucinating
+# People who know the word, and ordinary requests.
+add a login	add a login
+add a dropdown for countries	add a dropdown for countries
+add a toast when the form is saved	add a toast when the form is saved
+set up a cron job that cleans the temp folder every night	set up a cron job that cleans the temp folder every night
+fix the race condition in the checkout	fix the race condition in the checkout
+write unit tests for the cart	write unit tests for the cart
+change the header to dark blue and make the logo bigger	change the header to dark blue and make the logo bigger
+the quick brown fox jumps over the lazy dog	the quick brown fox jumps over the lazy dog

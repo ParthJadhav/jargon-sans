@@ -1,0 +1,13 @@
+@font-face {
+  font-family: "Jargon Sans";
+  src: url("./JargonSans.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+.jargon-sans {
+  font-family: "Jargon Sans", sans-serif;
+  font-variant-ligatures: contextual;
+  letter-spacing: 0;
+}

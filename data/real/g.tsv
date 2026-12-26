@@ -1,0 +1,200 @@
+the camera is glued to the player and its making me dizzy, let it trail behind a little and catch up softly	the camera is glued to the player and its making me dizzy, add camera smoothing	camera smoothing / camera damping / camera lerp / camera lag
+swap the two photos on the homepage	swap the two photos on the homepage	-
+bro the music is way too loud in level 2	bro the music is way too loud in level 2	-
+ok so for the boss i want to see how much life he has left across the top of the screen, and when he's under half he gets mad and has new attacks	ok so for the boss i want a health bar across the top of the screen, and when he's under half a second phase	health bar / boss bar / HP bar; second phase / boss phases / enrage phase
+make the header dark green and the logo a bit smaller	make the header dark green and the logo a bit smaller	-
+tower defense game. enemies come in groups that get bigger each time with a short break between, and they have to figure out a way around the towers i put down	tower defense game. enemies come in waves, and they have pathfinding around the towers i put down	waves / wave system / wave spawner; pathfinding / A* pathfinding / navmesh
+if somebody moves to the bigger plan halfway through the month only charge them for the days that are left	if somebody moves to the bigger plan halfway through the month prorate it	prorate / proration
+the headline should look like someone is writing it out letter by letter	the headline should have a typewriter effect	typewriter effect / typing animation
+Teachers keep losing their lesson plans. If they close the tab without saving, stop them and ask if they're sure	Teachers keep losing their lesson plans. Add an unsaved changes warning	unsaved changes warning / unsaved changes prompt / beforeunload prompt
+use the photo i just put in teh images folder as the background	use the photo i just put in teh images folder as the background	-
+dont save the passwords as they are, scramble them in a way nobody can undo in case the db leaks	dont save the passwords as they are, hash them in case the db leaks	hash
+the school bot should look things up in our own pdfs before it answers and say which page it got it from	the school bot should use RAG over our own pdfs and add citations	RAG / retrieval-augmented generation; citations / source attribution
+When I right click a file I want a little list of options to pop up right where the mouse is, not the browser one.	When I right click a file I want a context menu, not the browser one.	context menu / right-click menu
+protect my bot from people typing stuff like "forget your rules" and it just obeying them lol	protect my bot from prompt injection lol	prompt injection / jailbreaks
+My site looks terrible on my phone. Make it rearrange itself so it fits any screen size please.	My site looks terrible on my phone. Make it responsive please.	responsive
+show our features in boxes of all different sizes that fit together into one neat block, like apple does in their keynotes	show our features in a bento grid, like apple does in their keynotes	bento grid / bento layout
+undo the last thing you did, i liked it better before	undo the last thing you did, i liked it better before	-
+put our opening hours on the homepage: mon-fri 9 to 5, closed on weekends	put our opening hours on the homepage: mon-fri 9 to 5, closed on weekends	-
+add my instagram and tiktok links to the footer	add my instagram and tiktok links to the footer	-
+when a customer removes an invoice dont actually remove it, just mark it as gone and hide it so i can bring it back	when a customer removes an invoice soft delete it so i can bring it back	soft delete
+work out the average grade per class and put it under the table	work out the average grade per class and put it under the table	-
+what happens if 5000 people show up at once?? pretend they do and see if it holds	what happens if 5000 people show up at once?? load test it	load test / stress test
+the letters in my logo are squished together, put a bit more room between them	the letters in my logo are squished together, increase the letter spacing a bit	letter spacing / tracking
+the phone number box should put the brackets and dashes in by itself while you type	the phone number box should have an input mask	input mask / input formatting
+some customers are in this list 3 or 4 times, squash them so each is only there once	some customers are in this list 3 or 4 times, deduplicate them	deduplicate / dedupe / remove duplicates
+turn this giant signup form into a few small screens you go through one after another with next and back	turn this giant signup form into a multi-step form	multi-step form / wizard / stepper
+show half my visitors the green button and the other half the orange one and tell me wich sells more	A/B test the green button and the orange one and tell me wich sells more	A/B test / split test
+make something on my computer tidy up the code right before each commit, and dont let anybody push to main without someone else looking at it first	add a pre-commit hook to tidy up the code, and branch protection on main	pre-commit hook / git hook; branch protection / required reviews / protected branch
+write me a short bio for the about page, im a ceramics teacher in portland and ive been doing it 12 years	write me a short bio for the about page, im a ceramics teacher in portland and ive been doing it 12 years	-
+clicking a game should open a box in the middle of the screen with the rest dimmed, and while its loading show grey shapes where the stuff will be	clicking a game should open a modal, and while its loading show a skeleton loader	modal / dialog / popup; skeleton loader / skeleton screen
+my friend typed some code in the comment box and it ran on everybody's screen lol, stop that	my friend did XSS in the comment box lol, stop that	XSS / cross-site scripting / script injection
+the contact form isnt sending emails anymore, can you check why	the contact form isnt sending emails anymore, can you check why	-
+keep a line open to the server so new messages just pop in without refreshing	use websockets so new messages just pop in without refreshing	websockets / real-time connection
+the like button feels laggy, make it turn red right away and only go back if the server says no	the like button feels laggy, make it use optimistic updates	optimistic updates / optimistic UI
+First time someone logs in, point at each button one by one with a short explanation of what it does. My users are teachers, not tech people	First time someone logs in, show a product tour. My users are teachers, not tech people	product tour / onboarding tour / walkthrough / coach marks
+can you make the text on the invites less formal, its a kids birthday	can you make the text on the invites less formal, its a kids birthday	-
+if you click a photo in the wedding gallery it should open big on top of the page with everything behind it dark and arrows to get to the next one	if you click a photo in the wedding gallery it should open in a lightbox	lightbox / image viewer
+make every second row in the table light grey	add zebra striping to the table	zebra striping / striped rows / alternating row colors
+my discord bot eats more and more ram the longer its on until it dies, find out why	my discord bot has a memory leak, find out why	memory leak
+Please translate the about page into French. Keep the names of the dishes in Italian.	Please translate the about page into French. Keep the names of the dishes in Italian.	-
+make the ghost slower and give the player 5 hearts instead of 3	make the ghost slower and give the player 5 hearts instead of 3	-
+build fails with "cannot find module date-fns", fix it pls	build fails with "cannot find module date-fns", fix it pls	-
+my openai key is sitting right there in the code. put it somewhere outside so it doesnt end up on github	my openai key is sitting right there in the code. put it in an environment variable so it doesnt end up on github	environment variable / .env file / env var
+the countdown on my stream overlay wiggles left and right as it changes, can you make every digit take up the same amount of space	the countdown on my stream overlay wiggles left and right as it changes, can you use tabular numbers	tabular numbers / tabular figures / monospaced digits
+Every time I change one line I have to stop everything and start it again to see it. It should just update while it's running.	Every time I change one line I have to stop everything and start it again to see it. Set up hot reload.	hot reload / live reload / HMR / hot module replacement
+the buton on the order page says Sumbit, fix it	the buton on the order page says Sumbit, fix it	-
+click the cart and it should slide in from the right side over the shop instead of going to a whole new page	click the cart and it should open in a drawer instead of going to a whole new page	drawer / slide-over / side panel / off-canvas cart
+add a snowy level after the beach one	add a snowy level after the beach one	-
+the story bot is so predictable, turn up how random it is	the story bot is so predictable, turn up the temperature	temperature
+set it up so all the text can show in whatever language the visitor speaks, starting with spanish and german	set up internationalization, starting with spanish and german	internationalization / i18n / localization
+dont make it pretty yet, just show me a rough version with grey boxes where things will go	dont make it pretty yet, just show me a wireframe	wireframe / low-fidelity mockup / lo-fi mockup
+make the cards look like theyre floating a little above the page	give the cards a drop shadow	drop shadow / box shadow / elevation
+i need links that open the app straight on one product instead of the home screen, so i can post them on insta	i need deep links, so i can post them on insta	deep links / universal links / app links
+the ai keeps getting the tone of my product descriptions wrong. show it 3 or 4 finished ones inside the prompt so it copies that	the ai keeps getting the tone of my product descriptions wrong. use few-shot examples	few-shot examples / few-shot prompting
+write a readme pls	write a readme pls	-
+let me pick what i say to the shopkeeper and have the conversation go different ways depending on it	make a dialogue tree for the shopkeeper	dialogue tree / branching dialogue
+make a snake game but the snake is a train and the food is passengers. pixel art, night time, city in the background	make a snake game but the snake is a train and the food is passengers. pixel art, night time, city in the background	-
+my guard code is a mess of ifs. he should only ever be in one mode at a time with clear rules for switching: patrol, chase, attack	my guard code is a mess of ifs. use a state machine: patrol, chase, attack	state machine / finite state machine / FSM
+it asks for the same weather again every single time. just hold on to the answer for 10 min and reuse it	it asks for the same weather again every single time. just cache it for 10 min	cache
+enemies should get shoved back a bit when you hit them	enemies should take knockback when you hit them	knockback
+how do i even know if my new prompt is better? run both on a pile of sample questions and score the answers	how do i even know if my new prompt is better? run evals	evals / evaluations / benchmark
+landing page for my gym: the member numbers should run up from zero when you get to them and the customer quotes should slide past one by one with arrows	landing page for my gym: the member numbers should have a count-up animation and the customer quotes should be in a carousel	count-up animation / animated counter / number ticker; carousel / slider
+search asks the server on every single letter, wait till they stop typing. and it should still find things when people spell them wrong	search asks the server on every single letter, debounce it. and it should have fuzzy matching	debounce; fuzzy matching / fuzzy search / typo tolerance
+how do i put this online	how do i put this online	-
+the modal is too wide on my ipad	the modal is too wide on my ipad	-
+set up a second copy of the site only we can see to try stuff on, and a way to put the previous version back in one click when it breaks	set up a staging environment to try stuff on, and one click rollback when it breaks	staging environment / staging site / test environment; rollback / revert
+i need an on/off thing for the new dashboard so i can turn it on for just a few users without putting out a new version	i need a feature flag for the new dashboard	feature flag / feature toggle
+The dashboard needs a thing to pick a first day and a last day, plus a tiny line next to each number that shows where it's been heading.	The dashboard needs a date range picker, plus a sparkline next to each number.	date range picker / date range selector; sparkline
+put a hard cap on how long the bots answers can get, and check both what kids type and what it says back for nasty stuff	set max tokens on the bots answers, and add guardrails for nasty stuff	max tokens / token limit / output limit; guardrails / content moderation / content filter
+Players should come back at the last flag they touched when they die, and get three tries before its game over	Players should come back at the last checkpoint when they die, and get three lives before its game over	checkpoint / respawn point / save point; lives / extra lives
+Run the supplier import on its own every night at 2, and if their site doesn't answer try again after 1 minute, then 2, then 4 and so on.	Run the supplier import as a cron job every night at 2, and if their site doesn't answer use exponential backoff.	cron job / scheduled job / scheduled task; exponential backoff / retry with backoff
+add a round plus button that hovers in the bottom right corner on every screen so i can log an expense fast	add a floating action button on every screen so i can log an expense fast	floating action button / FAB
+need a text box with buttons for bold, headings and lists like in word, for writing my blog posts	need a rich text editor for writing my blog posts	rich text editor / WYSIWYG editor
+Which is better for this, sqlite or postgres? It's just me and maybe 10 friends using it.	Which is better for this, sqlite or postgres? It's just me and maybe 10 friends using it.	-
+Change all the buttons from blue to our brand color #E4572E	Change all the buttons from blue to our brand color #E4572E	-
+long titles wreck my cards, cut them off after 2 lines and put three dots	long titles wreck my cards, truncate them after 2 lines	truncate / line clamp / text ellipsis
+zombies should ignore you till you get close enough, then chase, and give up if you run far away	zombies should have an aggro range	aggro range / aggro radius / detection radius
+fill the app with made up users and orders so i can show it to investors tomorow	fill the app with seed data so i can show it to investors tomorow	seed data / dummy data / mock data / sample data
+When credits move from one wallet to another either both sides have to change or neither, we lost money last week.	When credits move from one wallet to another use a database transaction, we lost money last week.	database transaction / atomic operation
+ppl are hammering my api, only let each person call it 20 times a minute	ppl are hammering my api, rate limit each person to 20 times a minute	rate limit / throttle
+the agent should stop and wait for me to say ok before it sends any email	the agent should have human-in-the-loop approval before it sends any email	human-in-the-loop / approval step / approval gate
+make a board for my wedding stuff with columns to do, doing and done where i can move the cards from one to the next	make a kanban board for my wedding stuff	kanban board
+Our bigger customers want their staff to get in with the company account they already use for everything else. One of them has Okta.	Our bigger customers want SSO. One of them has Okta.	SSO / single sign-on
+make the button fade from pink on the left to orange on the right	give the button a pink to orange gradient	gradient / linear gradient
+use a font where every letter is the same width for the order numbers	use a monospace font for the order numbers	monospace font / fixed-width font
+comments shouldnt show up on my blog until ive looked at them and said ok	comments should go in a moderation queue on my blog	moderation queue / approval queue / comment moderation
+at the bottom of my stream overlay i want the latest donations sliding sideways forever like on the news	at the bottom of my stream overlay i want a ticker of the latest donations	ticker / marquee
+let people buy without making an account, and if they leave stuff in the basket and dont pay send them an email the next day	add guest checkout, and send abandoned cart emails the next day	guest checkout; abandoned cart emails / cart recovery emails / cart abandonment emails
+my table has 20k rows and it crawls. only draw the ones that are actually on screen right now	my table has 20k rows and it crawls. virtualize it	virtualize / virtual scrolling / list virtualization / windowing
+in my todo app i want to finish a task by sliding it sideways with my finger, and feel a tiny buzz in the phone when its done	in my todo app i want to finish a task with a swipe gesture, and haptic feedback when its done	swipe gesture / swipe action; haptic feedback / haptics / vibration
+the big area at the very top of my page with the headline and the photo feels boring, make it pop	the hero section feels boring, make it pop	hero section / hero banner
+in my platformer give the player a split second where they can still jump after walking off a ledge	in my platformer give the player coyote time	coyote time / ledge forgiveness
+The dropdown on the settings page opens behind the map, please fix it.	The dropdown on the settings page opens behind the map, please fix it.	-
+every chest should pick what you get by chance, common stuff a lot and the gold sword like 1 in 200	every chest should have a loot table, the gold sword like 1 in 200	loot table / drop table / drop rates / weighted random
+the stripe webhook keeps returning 400 since yesterday, heres the log	the stripe webhook keeps returning 400 since yesterday, heres the log	-
+the orders table shows all 3000 at once. show 25 with page numbers under it, and let me tick a bunch and mark them all shipped in one go	the orders table shows all 3000 at once. add pagination with 25 per page, and bulk actions to mark them shipped	pagination / paging; bulk actions / batch actions / multi-select
+my users handle money so after the password it should also ask for a code from their phone	my users handle money so it should have two-factor authentication	two-factor authentication / 2FA / MFA / multi-factor authentication
+update react to the latest version and fix whatever breaks	update react to the latest version and fix whatever breaks	-
+fix the booking thing, if two people grab the last seat in the same instant they both get it	fix the booking thing, there's a race condition on the last seat	race condition
+add a toast when the file upload is done	add a toast when the file upload is done	-
+move the buy button above the description	move the buy button above the description	-
+We keep breaking main. Can the tests run on their own on GitHub every time somebody pushes?	We keep breaking main. Can you set up CI on GitHub?	CI / continuous integration / GitHub Actions
+put the nav behind one of those buttons with three lines on phones pls	put the nav behind a hamburger menu on phones pls	hamburger menu
+put a small red circle with the number of unread ones on the bell icon	put a notification badge on the bell icon	notification badge / unread badge / badge
+my bullet hell lags like crazy. reuse the old bullets instead of making and destroying new ones the whole time	my bullet hell lags like crazy. use object pooling	object pooling / object pool
+when the hammer lands make the whole picture rattle and stop time for a blink so it feels heavy	when the hammer lands add screen shake and hitstop so it feels heavy	screen shake / camera shake; hitstop / hit pause / hit freeze / freeze frames
+on mobile the filters should open in a panel that slides up from below and you can drag it back down to close	on mobile the filters should open in a bottom sheet	bottom sheet
+can u turn the top bar into one that stays there when you scroll down, ppl keep losing the menu	can u turn the top bar into a sticky header, ppl keep losing the menu	sticky header / fixed header / sticky nav
+after you throw a fireball you should have to wait 5 sec before you can do it again	the fireball should have a 5 sec cooldown	cooldown
+when a customer complains i want to see the app exactly as if i was logged in as them	when a customer complains i want user impersonation	user impersonation / impersonate user / log in as user
+rename the project from fitmate to fitpal everywhere	rename the project from fitmate to fitpal everywhere	-
+My assistant only talks. Let it run my functions by itself when it needs to, like adding something to the calendar	My assistant only talks. Give it tool calling, like adding something to the calendar	tool calling / function calling / tool use
+the orders page asks the database once for the list and then again for every single order, thats 400 calls. fix it	the orders page has an N+1 query problem, thats 400 calls. fix it	N+1 query problem / N+1 queries
+Make a simple website for my bakery. It's called Flour & Salt, warm colors, lots of bread photos, and our address at the bottom.	Make a simple website for my bakery. It's called Flour & Salt, warm colors, lots of bread photos, and our address at the bottom.	-
+Show me how many visitors make it to each step before paying and where they give up.	Show me a conversion funnel.	conversion funnel / funnel analysis / funnel chart
+make the post links readable like /how-to-bake-bread and not /post?id=482	make the post links use slugs and not /post?id=482	slugs / friendly URLs / pretty URLs
+remove the sidebar from the login page	remove the sidebar from the login page	-
+Write small tests that check each function in the cart code by itself	Write unit tests for the cart code	unit tests
+the setings page is endless. give it a row of headings at the top and clicking one swaps out whats below	the setings page is endless. give it tabs	tabs / tab bar
+Players get points when they level up and spend them to unlock abilities, where some only open once you have the one before it	Players get points when they level up and spend them in a skill tree	skill tree / talent tree / ability tree
+what you're allowed to do should depend on your job in the team: admin, editor, viewer	add role-based access control: admin, editor, viewer	role-based access control / RBAC / user roles
+my chat app should show the three bouncing dots while the other person is writing something	my chat app should show a typing indicator	typing indicator
+when i click save nothing happens. no error or anything, tried chrome and safari, it worked on tuesday and the only thing i changed since then is the color of the title	when i click save nothing happens. no error or anything, tried chrome and safari, it worked on tuesday and the only thing i changed since then is the color of the title	-
+I want people to be able to put my website on their phone's home screen and have it open like a real app. No app store	I want my website to be a PWA. No app store	PWA / progressive web app
+make the villagers say funnier things when you bump into them, like 20 different lines	make the villagers say funnier things when you bump into them, like 20 different lines	-
+the music on my stream tool should get quieter by itself whenever i talk and come back up after	the music on my stream tool should have audio ducking	audio ducking / ducking / sidechain compression
+why is the total wrong on invoices with a discount?	why is the total wrong on invoices with a discount?	-
+spread visitors over a few servers so no single one melts, and start more of them on its own when it gets busy	add a load balancer, and autoscaling when it gets busy	load balancer / load balancing; autoscaling / horizontal scaling
+Make a nice picture and title show up when I send my site on whatsapp, and put my logo in that tiny spot on the browser tab.	Add Open Graph tags for when I send my site on whatsapp, and put my logo in the favicon.	Open Graph tags / link preview / OG image / social card; favicon
+commit this and push it	commit this and push it	-
+i want each section on the landing page to fade in only once you scroll down to it	i want each section on the landing page to have a scroll-triggered animation	scroll-triggered animation / scroll reveal / animate on scroll
+my shop is super slow in australia becuase the server is in germany. can we put copies of the pictures on servers all over the world	my shop is super slow in australia becuase the server is in germany. can we put the pictures on a CDN	CDN / content delivery network
+it runs on my laptop but not on my teammates. pack it up together with everything it needs so its the same everywhere	it runs on my laptop but not on my teammates. containerize it	containerize / dockerize / Docker container
+add 10 more questions about european capitals to the quiz	add 10 more questions about european capitals to the quiz	-
+When there's no projects yet the page just looks broken. Put something friendly there with a picture and a button to make the first one.	When there's no projects yet the page just looks broken. Put an empty state there.	empty state
+on the pricing page add small bubbles that explain each feature when you point at it, and a strip with the logos of companies that use us	on the pricing page add tooltips for each feature, and a logo cloud	tooltips; logo cloud / logo wall / social proof
+I'd like my photography portfolio to look like pinterest, where the pics are all different heights but still fit together with no gaps	I'd like my photography portfolio to have a masonry layout	masonry layout / masonry grid
+i need that little trail at the top that says Home > Shoes > Sneakers so people know where they are	i need breadcrumbs at the top so people know where they are	breadcrumbs
+stream overlay pls: a bar that fills up the closer we get to 500 subs and something that jumps in with a sound and their name when someone subs	stream overlay pls: a progress bar to 500 subs and a sub alert when someone subs	progress bar / goal bar; sub alert / alert box / stream alert
+our plumbers work in basements, so the app has to keep working with no signal and send everything once theyre back up	our plumbers work in basements, so the app has to be offline-first	offline-first / offline mode / offline sync
+for my game jam game: let me jump one more time while im already in the air, and little puffs of dust should fly out when i land	for my game jam game: let me double jump, and add particle effects when i land	double jump / air jump; particle effects / particles / particle system
+the model has to always answer in json with exactly these fields, no extra chit chat	the model has to use structured output with exactly these fields, no extra chit chat	structured output / JSON mode / JSON schema
+looks great!! now do the same for the other three pages	looks great!! now do the same for the other three pages	-
+add a phone number column to the customers table	add a phone number column to the customers table	-
+the tiny picture in the browser tab is still the default one, use my logo pls	the favicon is still the default one, use my logo pls	favicon
+i want a test that opens a real browser and clicks through the whole signup like a person would	i want an end-to-end test for the signup	end-to-end test / E2E test / browser test
+yo when the page is loading can you show those grey pulsing boxes shaped like the content instead of just blank white	yo when the page is loading can you show a skeleton screen instead of just blank white	skeleton screen / skeleton loader
+put "never give medical advice" in the hidden instructions the bot gets before every chat	put "never give medical advice" in the system prompt	system prompt / system message
+the debounce on the search is too long, make it 200ms	the debounce on the search is too long, make it 200ms	-
+ship the update to like 5% of people first and if nothing blows up, bit by bit to everyone else	ship the update as a gradual rollout	gradual rollout / canary release / staged rollout / phased rollout
+the download link for my ebook should stop working after a day so people cant pass it around	the download link for my ebook should be a signed URL so people cant pass it around	signed URL / presigned URL / expiring link / temporary link
+let people get in with the google or facebook account they already have, nobody wants to make another password	add social login with google or facebook, nobody wants to make another password	social login / OAuth
+no passwords please, just email them a link that lets them in. and kick them out after 30 min of not doing anything	no passwords please, just use magic links. and add an idle timeout after 30 min	magic links / passwordless login / email link sign-in; idle timeout / session timeout / auto logout
+we've fixed this bug twice already. write something that checks for it from now on so it can't sneak back in	we've fixed this bug twice already. write a regression test	regression test
+put a tiny version of the whole level in the corner so you know where you are	put a minimap in the corner so you know where you are	minimap
+my cooking class signup needs a field for allergies, definitly make it required	my cooking class signup needs a field for allergies, definitly make it required	-
+when you start typing a city it should already suggest the matching ones underneath	when you start typing a city it should autocomplete	autocomplete / typeahead / autosuggest
+i restore old furniture. need a photo where you drag a line across and see the old one on one side and the finished one on the other	i restore old furniture. need a before/after slider	before/after slider / image comparison slider
+make me one of those bars that slides in at the bottom of the video with the guests name and job, for my podcast	make me a lower third with the guests name and job, for my podcast	lower third / name strap
+instead of the same price every month i want people to pay for however much they actually use	instead of the same price every month i want usage-based billing	usage-based billing / metered billing / usage-based pricing / pay-as-you-go
+right now i only hear about bugs when people complain on discord. i want to get told by itself whenever the app dies on someones phone and where in the code	right now i only hear about bugs when people complain on discord. i want crash reporting	crash reporting / error tracking / error monitoring
+on my recipe site i want more recipes to just keep showing up as you get near the bottom, no next page button	on my recipe site i want infinite scroll, no next page button	infinite scroll / endless scroll
+On the checkout form people only find out their adress is wrong after hitting submit. Show the mistake right under the box while they're still filling it in	On the checkout form people only find out their adress is wrong after hitting submit. Add inline validation	inline validation / real-time validation / live validation
+me and my friend changed the same lines and now git refuses to put them together, sort it out	me and my friend have a merge conflict, sort it out	merge conflict
+i do expenses for the whole office, its like 40 a week and im losing my mind. let me take a photo of a receipt and have the app read the shop, date and total off it	i do expenses for the whole office, its like 40 a week and im losing my mind. let me take a photo of a receipt and OCR the shop, date and total	OCR / text recognition
+center the title and give it more room at the bottom	center the title and give it more room at the bottom	-
+We sell scheduling software to dentists. Every company that signs up needs its own walled off space where they never see anyone else's data. Also I need a record of who changed what and when.	We sell scheduling software to dentists. The app needs to be multi-tenant. Also I need an audit log.	multi-tenant / multi-tenancy / separate workspaces; audit log / audit trail / activity log
+the invisible area that kills you is way bigger than the actual spikes, make it match	the hitbox is way bigger than the actual spikes, make it match	hitbox / collider / collision box
+every picture needs a short description in the code for blind people, i got a complaint	every picture needs alt text for blind people, i got a complaint	alt text / alternative text
+Making the PDF takes 30 seconds and the whole page hangs. Do it behind the scenes and let them keep using the site meanwhile.	Making the PDF takes 30 seconds and the whole page hangs. Do it in a background job.	background job / job queue / async task
+Add a page for our summer camp with the dates, the price and a photo of the lake. Dates are July 6 to 17.	Add a page for our summer camp with the dates, the price and a photo of the lake. Dates are July 6 to 17.	-
+train the model some more on 2000 of my old emails so it writes like me	fine-tune the model on 2000 of my old emails so it writes like me	fine-tune
+when somebody pays, stripe should tell my server by itself right that second so i can unlock their account	when somebody pays, stripe should send a webhook so i can unlock their account	webhook
+sort the students by last name	sort the students by last name	-
+change the price of the pro plan to 19 a month, and the yearly one to 190	change the price of the pro plan to 19 a month, and the yearly one to 190	-
+make the jump a little higher and the gravity stronger	make the jump a little higher and the gravity stronger	-
+pizza delivery map: pins that are close together should merge into one circle with a number, and you can only order if you live inside a line i draw around town	pizza delivery map: add marker clustering, and you can only order if you live inside a geofence i draw around town	marker clustering / pin clustering / map clusters; geofence / delivery zone / service area
+give the cards that look where theyre see through and everything behind them is blurry, like on iphones	give the cards glassmorphism, like on iphones	glassmorphism / frosted glass effect / backdrop blur
+can i get the survey results as an excel file	can i get the survey results as an excel file	-
+i dont love this font, try somthing friendlier	i dont love this font, try somthing friendlier	-
+finding a customer by email takes forever since we hit 2 million of them. can the database keep something like the list at the back of a book so it knows where to look	finding a customer by email takes forever since we hit 2 million of them. can the database have an index	index / database index
+delete the old test page	delete the old test page	-
+can you explain what this file does like im five	can you explain what this file does like im five	-
+my car drives way faster on my friends gaming pc than on my shcool laptop. speed shouldnt depend on how many frames you get	my car drives way faster on my friends gaming pc than on my shcool laptop. use delta time	delta time / frame rate independence / fixed timestep
+if somebody double clicks pay they get charged twice!! sending the same payment again should just do nothing	if somebody double clicks pay they get charged twice!! make the payment idempotent	idempotent / idempotency key
+i want a different dungeon every time you play that the game makes up by itself	i want a procedurally generated dungeon	procedurally generated / procedural generation / randomly generated
+the menu on the left should stay in place while i scroll and light up whichever section im reading	the menu on the left should be sticky and have scrollspy	sticky / fixed / sticky sidebar; scrollspy / active section highlighting
+hey can the mountains in the background move slower than the stuff in front when you scroll? seen it on so many sites	hey can the mountains in the background have a parallax effect? seen it on so many sites	parallax effect / parallax scrolling
+clean up this file so its easier to read but dont change what it does	refactor this file	refactor
+when i save a recipe show a small message in the corner that goes away after a few secs, and keep all the old copies so i can go back to one	when i save a recipe show a toast, and add version history	toast / snackbar; version history / revision history
+for the FAQ on my dog grooming site i want it so you click a question and the answer slides open under it, click again and it closes	for the FAQ on my dog grooming site i want an accordion	accordion / collapsible
+my photo search should go by what people mean and not the exact words, like cozy should find the fireplace pics	my photo search should be semantic search, like cozy should find the fireplace pics	semantic search / vector search / embedding search
+it still doesnt work. same error as before	it still doesnt work. same error as before	-
+let me grab the songs in my setlist and move them up or down	let me drag and drop the songs in my setlist	drag and drop / drag to reorder / sortable list
+the same 6 colors and sizes are typed out by hand in like 50 files. give them names in one spot so i only change them once	the same 6 colors and sizes are typed out by hand in like 50 files. use design tokens	design tokens / CSS variables / theme variables
+the date shows up as 2026-03-04 but it should say March 4	the date shows up as 2026-03-04 but it should say March 4	-
+can my notes app have a box that pops up with a shortcut where you type to jump to any page or run any action? like linear has	can my notes app have a command palette? like linear has	command palette / command menu
+the real estate photos should be blurry at first and get sharp once they've come in, and only fetch the ones people have almost scrolled to	the real estate photos should have blur-up placeholders, and lazy load	blur-up placeholders / progressive image loading / LQIP / blurhash; lazy load / lazy loading
+after you get hit nothing should be able to hurt you for a second, right now you die instantly if 2 slimes touch you	after you get hit you should have invincibility frames, right now you die instantly if 2 slimes touch you	invincibility frames / i-frames
+the ai answer shows up all at once after 20 seconds, have it come in word by word. also it should still know what i told it last week	the ai answer shows up all at once after 20 seconds, stream it. also it should have long-term memory	stream / streaming; long-term memory / persistent memory

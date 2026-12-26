@@ -1,0 +1,60 @@
+I want the quiz app to automatically go live as soon as I hit save on the new questions.
+I need a way for the shop items to keep drifting past the player's head without them having to click anything.
+Include a hidden box that only bots can see so they get caught when they try to fill out the calendar invite.
+Add that little orb that floats over the content to the task list page.
+I'm making a cozy farm game and I want the new players to have little labels appear over the tools to show them how to use them as they walk around the farm.
+pls add the ability to still use the site even if a piece of it is broken
+On the admin area, have the code searched for bugs without actually running the code.
+can you add the little thing that stops the text from wrapping to the header?
+map out all the different categories and what details go into each one for the forum
+Instead of a huge manual, put a tiny tooltip on each button so they know what to do
+can we just add that code that recreates the exact same map layout to the level gen
+I am building a blog and I want one big piece of code that runs everything from the header to the database.
+For the member area, have the dashes between the digits appear on their own as they enter their info.
+I want a way to have a message just show up on their home screen to tell them they have a new comment
+I need a way to send them a copy of their receipt and order details as soon as they hit pay on the bakery site.
+Make up sentences with these words:Both All Each Every Most A lot of Loads of Plenty of Much Many Some A little Little A few Few Several A couple of Any No None of Either Neither
+click through every page of the site to see if it breaks
+When they click the photo, can we allow them to wipe across the house to see the transformation from the old to the new?
+at the top of the news site put all the vital stuff together in one view
+Instead of having the app hit the database for every single line item, put all the items in one go when they click finish.
+let me keep them occupied with little bits of content as they move from point a to point b
+I was hoping you could put a visual gauge that shrinks when they get hit across the top of the screen.
+Is there a way to show a simulation of the next step before they hit submit?
+the help desk needs to see the exact same screen the user is looking at so they can walk them through the steps
+Is there a way to add the thing that lets you type a list and shows them as small individual items on the profile?
+On the mobile view, make the play buttons behave and look exactly the same across all screens.
+Give them a way to see the whole week's worth of dates at a glance on the booking form.
+Can we add that thing that lets you see the data as it travels to the description box?
+can you add the tiny timing where a block reflects the hit to the sword clash logic?
+On the landing page, map out where we lose them before they hit buy.
+For the news homepage, route all the traffic from the various news feeds through a single entry point before they hit the backend.
+I need my wedding website to grab the guest's RSVP status for every person on the list as they appear on the screen so I can see who's coming.
+When people are looking at the plans, show them the prices and the list of perks in columns right next to each other
+can we put that thing that handles the heavy lifting out of sight on the admin panel
+put all of what u just wrote and put it in paragraph form
+show a tiny circle of the area on the screen
+Add a progression line where they unlock new stuff for every few hours of gameplay to keep the community active.
+The dashboard feels static; make a little banner appear at the top for a second to say 'Saved' whenever they hit the save button.
+i need the racing car to start the next gear shift right away without waiting for the current one to finish
+When the app starts, give the main page its list of users instead of having the page go get them.
+let me hold all the new order requests in a line and process them one by one so the shop doesn't crash during a sale
+at the bottom of the chat, show me if the other person is still there and looking at our chat
+Can you add that mechanism where you tug the page down to see new stuff to my gallery?
+When they go to the checkout, make the whole page private so nobody else can see what they're typing
+can we put that thing where u click a little ball to select an option on the shop?
+on the shop screen show them what to do in order using those little tips
+I need a script to toss out the toxic stuff as soon as it hits the database.
+Is there a way to have them just toss their documents onto the area when they apply?
+I need people to be able to view the entire journey of the patient's recovery from start to finish on one screen.
+i want a way to tap an area and have a little icon show up for the rest of the squad
+Is there a way to show a faint instruction in the text box that vanishes when the user starts entering their info?
+On the admin panel, get the account info instantly just by typing the specific handle.
+I need users to click a link in their inbox to confirm they own the account before they can start booking.
+On the application page, allow a user to keep interacting with the site while silently preventing their content from reaching other users.
+please keep all the code joined together in one spot for the map
+put the thing that lets us act as a user in the support area
+We need to pinpoint the exact part of the funnel that is dragging everything else behind during the subscription flow.
+dont put the costs on a separate page, put the plans next to each other with their features listed
+When they finish, make a bunch of little colorful specks jump out and spread across the UI
+I'm making a to-do app and I want to save each tiny feature as its own separate step instead of doing it all at once.

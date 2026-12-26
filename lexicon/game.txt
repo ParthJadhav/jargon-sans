@@ -1,0 +1,304 @@
+favor the shooter | m | use ___ | if it looked like a hit on the player's screen then it counts as a hit even with lag
+bullet magnetism | m | add ___ | bullets bending a little toward the enemy when your aim is close enough
+aim assist | m | add ___ | the crosshair slowing down or sticking to enemies to help controller players
+hit confirmation | m | add ___ | a sound or little x on the crosshair that tells you your shot landed
+hit stop | m | add ___ | the game freezing for a split second when a punch lands so it feels heavy
+screen shake | m | add ___ | the camera rattling when there is an explosion or a big hit
+sound occlusion | m | add ___ | sounds getting muffled when there is a wall between you and them
+audio prioritization | m | add ___ | important sounds like footsteps being heard over the less important ones
+audio ducking | m | add ___ | the music getting quieter when somebody is talking
+silhouette readability | m | improve ___ | being able to tell which character it is just from the outline shape
+air strafing | m | add ___ | being able to steer and gain speed sideways while you are in the air
+momentum preservation | m | add ___ | keeping your speed when you land or jump instead of stopping dead
+coyote time | m | add ___ | still being able to jump for a moment after you walked off the ledge
+input buffering | m | add ___ | the game remembering a button you pressed slightly too early and doing it as soon as it can
+the 40 second rule | m | follow ___ | having something interesting to find every little while when you walk around the open world
+visual weenie | n | add ___ | a big landmark in the distance like a castle that pulls players toward it
+sightline | n | fix ___ | how far and where players can see each other across the map
+weight transfer | m | add ___ | the car's body leaning and the nose dipping when you brake or turn
+drift forgiveness | m | add ___ | sliding around a corner being easy to catch instead of spinning out
+active ragdoll | n | use ___ | characters that stumble and try to keep their balance with physics instead of a canned animation
+systemic interactions | m | add ___ | things in the world affecting each other, like fire burning grass and rain putting it out
+diegetic UI | m | use ___ | showing health and ammo on the gun or suit in the world instead of on the hud
+loot gradient | n | add ___ | better items the further or more dangerous the place you go
+variable ratio rewards | m | use ___ | random prizes that you never know when you'll get so you keep trying
+pity timer | n | add ___ | a guaranteed good drop if you have been unlucky for too long
+economy sink | n | add ___ | something expensive for players to spend their gold on so there isn't too much money
+encumbrance | m | add ___ | walking slower when you carry too much stuff
+rubber banding | m | add ___ | the cars behind getting faster so the race stays close
+one-shot protection | m | add ___ | never dying from a single hit when you have full health
+AI director | n | add ___ | something that watches how the player is doing and sends more or fewer enemies
+invisible tutorial | n | make ___ | teaching the player how to play through the level itself without any text
+invincibility frames | m | add ___ | a short moment after getting hit or while dodging where nothing can hurt you
+hitbox | n | fix ___ | the invisible shape around a character that decides if an attack touches it
+game juice | m | add ___ | extra particles, sounds and shakes that make every action feel satisfying
+fog of war | m | add ___ | parts of the map being dark until you explore them
+level of detail | m | use ___ | far away objects being drawn with simpler models so it runs faster
+object pooling | m | use ___ | reusing old bullets and enemies instead of creating and deleting them all the time
+lag compensation | m | add ___ | the server rewinding time to check where everyone was when you shot
+client-side prediction | m | use ___ | your character moving right away on your screen without waiting for the server
+navmesh | n | add ___ | the map of where enemies are allowed to walk so they find their way around walls
+procedural generation | m | use ___ | levels being made by the computer randomly so every run is different
+permadeath | m | add ___ | losing everything and starting over when you die
+cooldown | n | add ___ | having to wait a few seconds before you can use the ability again
+aggro range | n | fix ___ | how close you can get before the enemies notice and attack you
+parry window | n | add ___ | the short moment where blocking at the right time bounces the attack back
+stick dead zone | n | add ___ | ignoring tiny movements of the joystick so it doesn't drift by itself
+animation canceling | m | add ___ | being able to cut a move short by dodging or attacking
+camera smoothing | m | add ___ | the camera following the player gently instead of snapping
+telegraphing | m | add ___ | enemies giving a clear warning before they attack so you can react
+difficulty curve | n | fix ___ | the game getting harder bit by bit as you get better
+skill tree | n | add ___ | a branching map of upgrades you unlock with points
+vertical slice | n | build ___ | one small part of the game finished to full quality to show what it will be like
+greyboxing | m | use ___ | building the level out of plain blocks first to test it before making it pretty
+soft lock | n | fix ___ | getting stuck in a spot where you can't win or lose or continue
+fast travel | m | add ___ | teleporting to places you have already visited
+input lag | m | fix ___ | the delay between pressing the button and something happening on screen
+frame pacing | m | fix ___ | the game stuttering even though the fps number is high
+variable jump height | m | add ___ | jumping higher the longer you hold the button
+ledge grab | n | add ___ | the character catching the edge and pulling up when they almost miss a jump
+enemy flanking | m | add ___ | the bad guys going around the side to attack from behind instead of running straight at you
+checkpoint | n | add ___ | a spot where you come back after dying so you don't restart the whole level
+health bar | n | add ___ | a strip above the character that shrinks when they get hurt
+heads-up display | n | add ___ | the lives, ammo and score shown on top of the game while you play
+hotbar | n | add ___ | a row of slots at the bottom to switch items with the number keys
+inventory system | n | add ___ | a bag where you keep the things you pick up
+crafting system | n | add ___ | combining materials you found into new items
+quest log | n | add ___ | a list of the missions you still have to do
+dialogue tree | n | add ___ | you pick what to say and the character answers differently
+cutscene | n | add ___ | a short movie in the middle of the game where you can't play
+minimap | n | add ___ | a tiny map in the corner that shows where you are
+waypoint marker | n | add ___ | an arrow or light that shows where to go next
+leaderboard | n | add ___ | a list of the players with the highest scores
+achievements | m | add ___ | badges you unlock for doing special things
+daily reward | n | add ___ | a present for coming back every day
+streak counter | n | add ___ | how many days in a row you did it, back to zero if you miss one
+battle pass | n | add ___ | a track of rewards you unlock by playing during the season
+prestige system | n | add ___ | start over from zero but with a permanent bonus
+offline progress | m | add ___ | you still earn coins while the game is closed
+loot table | n | add ___ | what an enemy can drop and how likely each thing is
+critical hit | n | add ___ | now and then an attack does double damage
+damage over time | m | add ___ | poison or fire that keeps hurting you for a few seconds
+area of effect | n | add ___ | the explosion hurts everyone standing near it
+damage numbers | m | add ___ | little digits that fly off the enemy when you hit it
+status effect | n | add ___ | being poisoned, frozen or slowed for a while
+buff | n | add ___ | a temporary boost like more speed or strength
+crowd control | m | add ___ | moves that stun or freeze a bunch of enemies
+knockback | m | add ___ | getting hit pushes you backwards
+dodge roll | n | add ___ | tumbling out of the way of an attack
+double jump | n | add ___ | pressing jump again while you are in the air
+wall jump | n | add ___ | bouncing off the side of a wall to get higher
+dash | n | add ___ | a quick burst of speed in one direction
+grappling hook | n | add ___ | shoot a rope at a ledge and swing or pull yourself there
+stamina bar | n | add ___ | running drains your energy and you have to rest to get it back
+combo system | n | add ___ | pressing attack a few times in a row does a chain of different moves
+charged attack | n | add ___ | hold the button longer for a stronger hit
+quick-time event | n | add ___ | a button flashes on screen and you have to press it fast
+lock-on targeting | m | add ___ | the camera stays pointed at one enemy
+aim down sights | m | add ___ | hold a button to zoom in and look along the gun
+recoil | m | add ___ | the gun kicks up when you shoot
+bullet spread | m | add ___ | shots don't all go exactly to the middle when you keep firing
+friendly fire | m | disable ___ | your shots can hurt your own team
+respawn | n | add ___ | after you die you come back a few seconds later
+spawn protection | m | add ___ | nobody can hurt you for a moment after you come back
+enemy waves | m | add ___ | monsters come in groups that get bigger each round
+boss phases | m | add ___ | the big enemy changes its attacks when it is half dead
+behavior tree | n | use ___ | how the enemies decide what to do next
+pathfinding | m | add ___ | enemies find their way around walls instead of walking into them
+line of sight | m | add ___ | enemies only notice you when nothing is in between
+patrol route | n | add ___ | a guard that walks back and forth between the same spots
+detection meter | n | add ___ | an eye that fills up as a guard starts to notice you
+flocking | m | add ___ | birds or fish that move together as a group
+delta time | m | use ___ | things move at the same speed on a slow computer as on a fast one
+continuous collision detection | m | use ___ | fast bullets go straight through thin walls
+squash and stretch | m | add ___ | the character gets flat when landing and long when jumping
+animation blending | m | add ___ | walking turns smoothly into running without a sudden jump
+inverse kinematics | m | use ___ | the feet land properly on stairs and slopes
+sprite sheet | n | use ___ | all the frames of the character in one picture
+tilemap | n | use ___ | building the level out of small square blocks
+cel shading | m | use ___ | 3d that looks like a cartoon with flat colors and outlines
+bloom | m | add ___ | bright things glow and bleed light around them
+vignette | n | add ___ | the corners of the screen get darker
+depth of field | m | add ___ | the background is blurry and only what you look at is sharp
+motion blur | m | add ___ | things smear a little when they go fast
+particle effect | n | add ___ | little sparks, dust or smoke that fly around
+trail effect | n | add ___ | a streak of light behind the sword or the car
+hit flash | n | add ___ | the enemy blinks white when you hit it
+dynamic lighting | m | add ___ | the torch really lights up the walls and shadows move
+occlusion culling | m | add ___ | not drawing things that are hidden behind a wall
+y-sorting | m | add ___ | walking behind the tree when you are above it and in front when below
+spatial partitioning | m | use ___ | only checking for hits between things that are close to each other
+draw call batching | m | use ___ | drawing all the same things in one go so it runs faster
+day-night cycle | n | add ___ | the sun goes down and it gets dark after a while
+weather system | n | add ___ | rain, snow and fog that come and go
+destructible environment | n | add ___ | walls and crates that break when you shoot them
+new game plus | m | add ___ | play again from the start but keep all your stuff
+save slots | m | add ___ | several games kept next to each other, one for each person
+cloud save | n | add ___ | your progress follows you to another device
+remappable controls | m | add ___ | players can change which key does what
+subtitles | m | add ___ | the words people say written at the bottom
+colorblind mode | n | add ___ | different colors or shapes for people who can't tell red from green
+controller support | m | add ___ | playing with a gamepad instead of a keyboard
+split-screen | m | add ___ | two players on one tv, each with half
+matchmaking | m | add ___ | finding opponents about as good as you
+game lobby | n | add ___ | a waiting room where friends gather before the match starts
+rollback netcode | m | use ___ | online fights feel instant, the game guesses and corrects itself afterwards
+server-authoritative netcode | m | use ___ | the server decides what really happened so players can't cheat
+network interpolation | m | add ___ | other players glide smoothly instead of jumping from place to place
+spectator mode | n | add ___ | watching others play after you are out
+replay system | n | add ___ | watching the match again afterwards
+ghost replay | n | add ___ | racing against a see-through copy of your best run
+ping system | n | add ___ | pointing at something to show your teammates without talking
+random seed | n | use ___ | a code that gives you the exact same world again
+adaptive music | m | add ___ | the song gets more intense when enemies are near
+spatial audio | m | add ___ | you can hear which side a sound comes from
+easter egg | n | hide ___ | a secret joke or surprise for people who look hard
+playtest | n | run ___ | watching other people try the game to see where they get stuck
+nerf | n | add ___ | making something that is too strong weaker
+field of view slider | n | add ___ | choosing how wide you can see
+dynamic crosshair | n | add ___ | the aiming cross gets wider when you move
+screen wrap | m | add ___ | going off the left side brings you back on the right
+kill zone | n | add ___ | falling off the map kills you instead of falling forever
+follow camera | n | add ___ | the view moves along with the player
+dynamic difficulty adjustment | m | add ___ | the game quietly gets easier if you keep dying
+loadout | n | add ___ | choosing your weapons and gear before the match
+speedrun timer | n | add ___ | a clock that shows how fast you finished the level
+fail state | n | add ___ | how you lose
+core loop | n | improve ___ | what the player does over and over, and why it is fun
+stream overlay | n | build ___ | things drawn on top of the video while you are live
+channel point redemption | n | add ___ | viewers spend their points to make something happen on stream
+chat command | n | add ___ | viewers type an exclamation mark and a word and the bot answers
+stream alert | n | add ___ | a sound and animation when someone follows or subscribes
+viewer queue | n | add ___ | people line up in chat for their turn to play with you
+camera bounds | m | set ___ | the view stops at the edge of the map and never shows the emptiness behind it
+camera dead zone | n | add ___ | the view only starts moving when the player gets near the edge of the screen
+camera collision | m | add ___ | the view must not go through walls or the ground
+meta-progression | m | add ___ | you lose the run when you die but keep some upgrades for the next one
+cheat codes | m | add ___ | typing something secret to become invincible or skip a level
+time rewind | m | add ___ | holding a key turns back the last few seconds
+bullet time | m | add ___ | everything goes very slow for a moment while you dodge or aim
+wall slide | n | add ___ | sliding down slowly when you hold against a wall
+crouch slide | n | add ___ | running, ducking and gliding over the floor for a bit
+ground pound | n | add ___ | jumping up and slamming straight down onto the floor
+gliding | m | add ___ | falling slowly with a cape or wings while you hold jump
+teleporter | n | add ___ | stepping in here and coming out somewhere else
+jump pad | n | add ___ | a thing on the floor that throws you high into the air
+moving platform | n | add ___ | something to stand on that goes back and forth over the gap
+falling platform | n | add ___ | something to stand on that shakes and drops a second after you land on it
+one-way platform | n | add ___ | you can jump up through it from below and then stand on it
+pressure plate | n | add ___ | a tile that opens the door while somebody or something heavy stands on it
+trigger zone | n | add ___ | an invisible area where something happens as soon as the player walks in
+ability gating | m | use ___ | a place you can see early but only reach once you have found the double jump
+environmental storytelling | m | use ___ | telling what happened through things lying around instead of text
+branching story | n | write ___ | what you choose changes what happens later
+multiple endings | m | add ___ | the game finishes differently depending on what you did
+reputation system | n | add ___ | people in town like you more or less depending on what you do
+karma system | n | add ___ | the game counts your good and bad deeds
+companion NPC | n | add ___ | a buddy that follows you around and helps in fights
+escort mission | n | add ___ | bringing somebody safely from here to there while they are attacked
+side quest | n | add ___ | small extra jobs from villagers that have nothing to do with the main story
+mini-boss | n | add ___ | a tougher enemy halfway through the level
+stealth takedown | n | add ___ | sneaking up from behind and knocking out a guard silently
+vision cone | n | show ___ | a coloured triangle on the floor that shows where a guard can see
+cover system | n | add ___ | pressing a button to hide behind a wall and shoot from there
+headshot multiplier | n | add ___ | hitting the head does much more damage than the body
+weak point | n | add ___ | a glowing spot on the monster that hurts it much more
+regenerating health | m | use ___ | you slowly heal by yourself if nobody hits you for a few seconds
+health pickup | n | add ___ | hearts or medkits lying around that heal you when you walk over them
+lifesteal | m | add ___ | every hit you land heals you a little
+damage falloff | m | add ___ | the farther away the target, the less it hurts
+bullet drop | m | add ___ | shots slowly fall down over a long distance so you have to aim higher
+homing projectile | n | add ___ | a rocket that turns and follows its target
+hitscan | m | use ___ | the shot hits right away, with nothing flying through the air
+ricochet | n | add ___ | shots jump off the walls
+muzzle flash | n | add ___ | a quick burst of light at the end of the gun when it fires
+weapon sway | m | add ___ | the gun moves a little when you walk or look around
+hit stun | m | add ___ | whoever is hit cannot do anything for a short moment
+ultimate ability | n | add ___ | a super strong move that charges up slowly during the fight
+mana bar | n | add ___ | blue energy that spells use up and that slowly fills again
+elemental weaknesses | m | add ___ | water hurts fire, fire hurts grass and so on
+respec | n | add ___ | getting all spent skill points back to spend them differently
+experience points | m | add ___ | killing monsters and doing quests makes you slowly stronger, level by level
+level scaling | m | add ___ | enemies get stronger together with the player so old areas do not become boring
+power creep | m | avoid ___ | every new item is stronger than all before, so the old ones become useless
+rarity tiers | m | add ___ | grey, green, blue, purple and gold items, each harder to find
+item durability | m | add ___ | swords and tools wear out and break after a while
+set bonus | n | add ___ | wearing all pieces of the same armor gives something extra
+upgrade system | n | add ___ | making a weapon or tower stronger with coins, step by step
+cosmetic skins | m | add ___ | outfits that only look different and do not make you stronger
+loot box | n | add ___ | paying for a crate without knowing what is in it
+in-app purchase | n | add ___ | paying real money inside the game for coins or extra levels
+rewarded ad | n | add ___ | watching a short commercial to get coins or another life
+energy system | n | add ___ | only five tries, then you have to wait until they fill up again
+merchant NPC | n | add ___ | somebody in the village who buys and sells items
+player trading | m | add ___ | two people can swap their items with each other
+auction house | n | add ___ | a place where everybody offers their items and others bid
+guild system | n | add ___ | players start a group with a name and play together all the time
+friends list | n | add ___ | seeing which of the people I know are online and joining them
+proximity chat | m | add ___ | you only hear the voices of players who stand close to you
+emotes | m | add ___ | little dances and gestures you can do so others see them
+kill feed | n | add ___ | a list in the corner that shows who just took out whom
+ranked mode | n | add ___ | serious matches where you climb from bronze to gold when you win
+AI opponents | m | add ___ | computer players to fight against when nobody else is online
+drop-in co-op | m | add ___ | a friend can jump into the running game at any time and leave again
+crossplay | m | add ___ | people on playstation, xbox and pc can play together
+host migration | m | add ___ | the match goes on when the one who opened it leaves
+anti-cheat | m | add ___ | catching people who use aimbots and wallhacks
+reconnection | m | support ___ | coming back into the same match after your internet dropped
+vote kick | n | add ___ | the players decide together to throw somebody out
+AFK detection | m | add ___ | noticing when somebody has not touched the controls for minutes and removing them
+hint system | n | add ___ | a little tip when somebody is stuck at a puzzle for too long
+difficulty settings | m | add ___ | choosing easy, normal or hard at the start
+assist mode | n | add ___ | options that make it slower or keep you from dying, for people who find it too hard
+pause menu | n | add ___ | pressing escape stops the game and shows continue, options and quit
+loading screen | n | add ___ | something to look at while the next level gets ready
+photo mode | n | add ___ | stopping the game and moving the camera freely to take beautiful pictures
+level editor | n | build ___ | players can build their own maps and share them
+mod support | m | add ___ | players can change the game and add their own things to it
+level select | n | add ___ | a screen with all stages where you choose which one to play
+hub world | n | add ___ | a safe place between the levels from where you walk to all the others
+world streaming | m | use ___ | only the part of the huge map around the player is loaded
+random encounters | m | add ___ | walking through the grass and suddenly a fight starts
+turn-based combat | m | use ___ | I do something, then the enemy does something, like in chess
+initiative order | n | show ___ | a row that shows who moves next in the fight
+grid-based movement | m | use ___ | walking square by square instead of freely
+hex grid | n | use ___ | a map made of tiles with six sides
+deck building | m | add ___ | collecting cards during the game and making your own pile with them
+physics engine | n | use ___ | things fall, roll and bounce off each other by themselves
+ragdoll physics | m | add ___ | the body goes limp and flops around when somebody dies
+cloth simulation | m | add ___ | capes and flags move like real fabric in the wind
+collision layers | m | use ___ | choosing what can touch what, so bullets fly through my own team
+ambient occlusion | m | add ___ | corners and places where things touch are a little darker
+anti-aliasing | m | enable ___ | the edges of things look like little stairs and should be smooth
+nearest-neighbor filtering | m | use ___ | pixel art stays sharp instead of getting blurry when it is made bigger
+v-sync | m | enable ___ | the picture tears into two halves when I turn quickly
+z-fighting | m | fix ___ | two surfaces in the same place flicker through each other
+frame rate cap | n | add ___ | never drawing more than 60 pictures a second so the laptop stays cool
+chromatic aberration | m | add ___ | red and blue edges around things like on a bad lens
+lens flare | n | add ___ | bright spots across the picture when you look into the sun
+god rays | m | add ___ | beams of light that fall through trees or windows
+skybox | n | add ___ | clouds and mountains far away all around the level
+billboarding | m | use ___ | flat pictures of trees that always turn toward the camera
+outline effect | n | add ___ | a bright line around the thing you are looking at
+x-ray silhouette | n | add ___ | seeing the shape of your character when they are behind a wall
+spawn point | n | add ___ | the place where the player starts or comes back after dying
+despawning | m | add ___ | things that are far away or left lying around for long disappear
+quicksave | n | add ___ | one key that stores where you are right now
+ambient sound | m | add ___ | birds, wind and faraway traffic so it is never completely silent
+footstep sounds | m | add ___ | walking sounds different on wood, grass and stone
+barks | m | add ___ | short things guards shout, like who's there or I'm hit
+screen fade | n | add ___ | everything goes black for a moment before the next room appears
+idle animation | n | add ___ | the character breathes and looks around when you do nothing
+game over screen | n | add ___ | what you see after losing, with a button to try again
+lives system | n | add ___ | you start with three hearts and when they are gone it is over
+revive | n | add ___ | a teammate can bring you back when you are down on the floor
+time limit | n | add ___ | you have two minutes to finish or you lose
+score multiplier | n | add ___ | points count double or triple when you do well several times in a row
+high score | n | add ___ | remembering the best result ever and showing it
+first-person view | n | use ___ | seeing the world through the eyes of the character
+isometric view | n | use ___ | looking down on everything from a corner at an angle, like in old strategy games
+donation goal | n | add ___ | a bar on the stream that fills up as people give money
+viewer poll | n | add ___ | chat votes on what happens next
+chat overlay | n | add ___ | what people write is shown on top of the stream
+slow mode | n | enable ___ | everybody in chat has to wait half a minute between two messages
+stream delay | n | add ___ | viewers see everything thirty seconds later so nobody can cheat

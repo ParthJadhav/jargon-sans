@@ -1,0 +1,1292 @@
+toast	a little message that pops up in the corner then disappears
+toast	one of those tiny "saved!" notices that fades away on its own
+toast	a brief notification at the bottom that doesn't interrupt anything
+toast	a small slide-in confirmation that goes away after a few seconds
+modal	a popup window that blocks everything until you deal with it
+modal	a box in the middle of the screen you have to close
+modal	one of those overlay dialogs that takes over the page
+modal	a centered window that sits on top and demands attention
+backdrop	a dim see-through layer behind the popup
+backdrop	that dark tint over the rest of the page when something opens
+backdrop	a faded black sheet so everything behind the window looks inactive
+backdrop	the shaded area you click outside the box to close it
+skeleton loader	grey placeholder shapes that show where content will appear
+skeleton loader	those shimmering blank boxes while the page is still fetching
+skeleton loader	a fake faded outline of the layout before the data arrives
+skeleton loader	pulsing gray bars instead of a blank screen while it fetches
+spinner	an animated round waiting icon on the button
+spinner	that rotating wheel thing while we wait
+spinner	an animated round loading icon on the button
+spinner	something that goes round and round until the data shows up
+progress bar	a line that fills up to show how far along it is
+progress bar	a horizontal meter going from zero to a hundred percent
+progress bar	that strip that slowly fills while the file uploads
+progress bar	a visual gauge of how much of the download is left
+optimistic update	the trick of showing the change before the server confirms it
+optimistic update	an instant ui response that assumes the save will succeed
+optimistic update	the fake it first approach and undo it if saving fails
+optimistic update	a pattern where the like shows up immediately while syncing behind
+debounce	a short wait until the user stops typing before searching
+debounce	something so it only fires after the keystrokes have paused
+debounce	a delay that resets every time another input comes in
+debounce	a thing that collapses rapid clicks into one call once they settle
+throttle	a limit so the function runs at most once every few moments
+throttle	a way to cap how often scrolling triggers the code
+throttle	a fixed pace so constant mouse movement doesn't fire nonstop
+throttle	something that lets the event through only every couple hundred milliseconds
+lazy loading	a way to only fetch images once they scroll into view
+lazy loading	deferred downloading so stuff off screen waits until needed
+lazy loading	the thing where content isn't pulled in until you reach it
+lazy loading	on demand fetching of the heavy parts instead of all upfront
+infinite scroll	more posts that keep appearing as you reach the bottom
+infinite scroll	a never ending feed like on social media
+infinite scroll	automatic fetching of the next batch when you hit the end
+infinite scroll	the endless list behaviour so there is no next button
+pagination	page numbers at the bottom so the list is split up
+pagination	next and previous buttons to flip through results
+pagination	a way to show twenty items at a time on separate pages
+pagination	numbered pages instead of dumping everything at once
+virtualized list	a windowed table that only renders what you can actually see
+virtualized list	that technique where thousands of rows stay fast by recycling elements
+virtualized list	a windowed table that skips rendering whatever you can't see
+virtualized list	a smart scroller that reuses row components as you move
+sticky header	a top bar that stays put while you scroll
+sticky header	column titles that remain visible as the table moves underneath
+sticky header	a navigation strip pinned to the top of the window
+sticky header	the thing where the menu follows you down the page
+breadcrumbs	that little trail showing home then category then this page
+breadcrumbs	a path at the top so people know where they are
+breadcrumbs	clickable links with arrows leading back up the folder levels
+breadcrumbs	a you are here chain of parent pages
+hamburger menu	the three horizontal lines button that opens navigation
+hamburger menu	that stacked bars icon to hide the links on phones
+hamburger menu	a collapsed nav behind a little three line symbol
+hamburger menu	the tiny lines in the corner that reveal all the pages
+kebab menu	a three vertical dots button with extra options
+kebab menu	that little column of dots on each row for more actions
+kebab menu	an overflow icon with dots stacked on top of each other
+kebab menu	the up and down dots thing that shows edit and delete
+carousel	a row of slides you can swipe through
+carousel	one of those rotating image banners with arrows
+carousel	a sideways gallery showing one picture at a time with dots
+carousel	a spinning set of cards like on a streaming homepage
+accordion	collapsible sections that open when you click the title
+accordion	those faq rows that expand to reveal the answer
+accordion	a stack of headings that fold open and closed
+accordion	expandable panels so the page isn't one giant wall of text
+tooltip	a tiny text hint when you hover over an icon
+tooltip	a little label that explains the button on mouseover
+tooltip	that small floating caption that appears if your cursor rests there
+tooltip	a short what does this do bubble
+popover	a small floating panel anchored to the button you clicked
+popover	a bubble with options and controls that opens next to it
+popover	a mini card that appears beside the item without dimming the page
+popover	an attached little box with a pointer arrow holding extra settings
+dropdown	a list that opens downward when you click the field
+dropdown	a select box where you pick one of several choices
+dropdown	one of those menus that unfolds below the button
+dropdown	a pull down picker for choosing a country
+autocomplete	suggestions that show up as you type in the box
+autocomplete	a feature that finishes the word for the user
+autocomplete	predictive matches under the search field while typing
+autocomplete	the thing where typing "ne" offers "new york"
+command palette	a searchable box of every action opened with ctrl k
+command palette	that keyboard launcher where you type what you want to do
+command palette	a spotlight style popup for jumping to any feature
+command palette	a quick actions bar like the one in code editors
+context menu	a custom list of options when you right click
+context menu	that little menu that appears where your mouse is on right press
+context menu	long press options specific to the thing you touched
+context menu	a right click popup with copy rename and delete
+hover state	a look change when the mouse is over a button
+hover state	some highlight so things react when your cursor is on them
+hover state	a different color while pointing at a card
+hover state	feedback on mouseover so it feels clickable
+focus ring	a visible outline around whatever the keyboard has selected
+focus ring	that glowing border when you tab between fields
+focus ring	a highlight around the active input for keyboard users
+focus ring	an obvious edge showing which button enter will press
+empty state	what people see before they have created anything yet
+empty state	the screen for when the list has nothing in it
+empty state	a friendly view for zero results with a next step
+empty state	the blank slate page a brand new account lands on
+hero section	the big banner at the top of the landing page
+hero section	the first thing visitors see with a headline and picture
+hero section	a large intro area above the fold
+hero section	that huge opening block with the tagline and signup button
+call to action	a big button telling visitors what to do next
+call to action	an obvious sign up now prompt
+call to action	something that pushes people to click get started
+call to action	a clear buy button with a punchy line beside it
+whitespace	more breathing room between everything so it feels less cramped
+whitespace	some empty space around the sections
+whitespace	extra blank area so the eye can rest
+whitespace	more padding and gaps because it looks really crowded
+line height	the vertical space between rows of text
+line height	the spacing that makes paragraphs feel squashed or airy
+line height	the leading so the body copy is easier to read
+line height	the gap from one sentence row to the one below it
+letter spacing	the gap between characters in the headline
+letter spacing	how tightly the individual glyphs sit next to each other
+letter spacing	the tracking on those all caps labels
+letter spacing	the horizontal breathing room inside each word
+visual hierarchy	how nothing stands out and everything looks equally important
+visual hierarchy	the order your eye reads things on this screen
+visual hierarchy	the sizing and weight so the main thing is obviously first
+visual hierarchy	the way the title and footnotes compete for attention
+drop shadow	a soft dark edge underneath so the card looks raised
+drop shadow	a subtle shade behind the box for some depth
+drop shadow	that floating effect where it casts darkness below
+drop shadow	a blurry offset outline to lift it off the page
+border radius	rounded corners to these boxes
+border radius	softer edges so the buttons aren't so sharp and square
+border radius	a curve on the corners of every card
+border radius	more roundness to the image frames
+gradient	a smooth fade from one color into another
+gradient	a purple to blue blend across the background
+gradient	some color transition instead of a flat fill
+gradient	that ombre look on the header
+z-index	which things are stacking on top of each other wrong
+z-index	the menu that's hiding behind the other elements
+z-index	the layer order so the popup sits in front
+z-index	the overlap where the header covers my dropdown
+layout shift	the page jumping around while things are still loading
+layout shift	that annoying jolt when an ad pops in and pushes text
+layout shift	buttons moving right as i try to click them
+layout shift	content bouncing down once the images finally appear
+responsive layout	the site fit nicely on phones and big screens alike
+responsive layout	everything rearrange itself depending on window size
+responsive layout	it work on mobile without sideways scrolling
+responsive layout	the columns stack when the screen gets narrow
+breakpoint	a screen width where the design switches to one column
+breakpoint	a size cutoff for when tablet styles kick in
+breakpoint	a rule that changes the layout below a certain pixel width
+breakpoint	a point between phone and desktop where things rearrange
+dark mode	a night theme with a black background
+dark mode	an option to switch everything to dim colors
+dark mode	a version that doesn't blind me at 2am
+dark mode	a light on black color scheme people can toggle
+badge	a little red number on the notification icon
+badge	a small "new" sticker next to the feature name
+badge	a tiny count bubble on the inbox
+badge	a status marker in the corner of the avatar
+chip	small rounded pill shaped tags people can remove with an x
+chip	those little capsule labels for each selected filter
+chip	compact oval buttons to show categories
+chip	tiny bubbles holding each email address in the field
+toggle switch	a slider that flips a setting on or off
+toggle switch	one of those iphone style on off thingies
+toggle switch	a little pill with a knob to enable notifications
+toggle switch	a flip control instead of a checkbox
+segmented control	a row of joined buttons where only one is active
+segmented control	that pill bar for picking day week or month
+segmented control	a single strip split into a few exclusive choices
+segmented control	side by side options in one box like ios has
+stepper	plus and minus buttons to change the quantity
+stepper	a numbered tracker showing which stage of checkout you're on
+stepper	a row of numbered dots marking how far through signup
+stepper	a little up and down counter for the number of guests
+wizard	a multi step form that walks people through setup
+wizard	a guided flow with next and back buttons
+wizard	a one question per screen setup thing
+wizard	a sequence of screens that holds your hand until it's configured
+drawer	a panel that slides in from the side
+drawer	a hidden sheet that pulls out from the left edge
+drawer	a slide out area for the filters on the right
+drawer	an off screen menu that glides over the page
+bottom sheet	a panel that slides up from the foot of the phone screen
+bottom sheet	a swipe up tray with share options
+bottom sheet	a half height card rising from below that you can drag down
+bottom sheet	that google maps style info panel you pull upward
+masonry layout	a pinterest style grid with uneven card heights
+masonry layout	columns where pictures of different sizes pack together tightly
+masonry layout	a staggered wall of photos with no row gaps
+masonry layout	a brick like arrangement that fills in under shorter items
+bento grid	a dashboard of different sized rounded tiles like apple uses
+bento grid	a japanese lunchbox style arrangement of feature cards
+bento grid	mixed big and small boxes that fit into one neat rectangle
+bento grid	that trendy tiled features section with uneven blocks
+parallax	a depth effect where the background moves slower when scrolling
+parallax	layers drifting at different speeds for a 3d feel
+parallax	that scrolling illusion where the mountains lag behind the text
+parallax	motion where faraway art slides less than the front stuff
+easing	a curve so it starts slow and ends gently
+easing	smoother acceleration and deceleration to the movement
+easing	a natural speed up and slow down instead of linear motion
+easing	softer timing so the panel doesn't slam into place
+stagger	a slight delay between each item so they appear one by one
+stagger	a cascading entrance for the cards
+stagger	offset start times so the list ripples in
+stagger	that domino effect where rows fade in after each other
+spring animation	bouncy physics based motion that overshoots a bit
+spring animation	movement that wobbles and settles like something elastic
+spring animation	a rubbery transition instead of a fixed duration one
+spring animation	motion with stiffness and damping so it feels alive
+microinteraction	a tiny playful animation when someone likes a post
+microinteraction	small delightful feedback on each little action
+microinteraction	a cute detail like the heart popping when tapped
+microinteraction	a subtle wiggle or check mark after you do something
+glassmorphism	that frosted see through blurry panel look
+glassmorphism	translucent cards that blur whatever is behind them
+glassmorphism	a style like fogged windows over colorful backgrounds
+glassmorphism	the apple style semi transparent blur effect
+inline validation	error messages right under the field while people type
+inline validation	instant checks that say the email looks wrong before submitting
+inline validation	red and green feedback next to each form box
+inline validation	live warnings beside the password as it's entered
+placeholder	faint example text inside the empty field
+placeholder	grey hint words that vanish when you start typing
+placeholder	a temporary stand in image until we have real art
+placeholder	sample wording in the input like "your name here"
+truncation	dots at the end when the title is too long
+truncation	a cutoff with an ellipsis so long names don't wrap
+truncation	clipping of overflowing text with a read more
+truncation	a way to shorten descriptions that spill past one line
+marquee	a scrolling ticker of text that moves sideways forever
+marquee	a strip of logos that keeps gliding across the page
+marquee	that news banner crawl effect
+marquee	the song title sliding along because it doesn't fit
+favicon	the little icon that shows in the browser tab
+favicon	a tiny logo next to the page title up top
+favicon	the small picture that appears in bookmarks
+favicon	our mark on the tab instead of the default globe
+deep link	a url that skips the home page and lands on the product
+deep link	a way to jump from an email into the exact item
+deep link	an address that takes people directly inside the mobile app
+deep link	a url that opens the app straight to that screen
+lightbox	a fullscreen photo viewer when you click a thumbnail
+lightbox	an enlarged image view with the page darkened around it
+lightbox	a click to zoom gallery overlay with arrows
+lightbox	a way to blow up a picture without leaving the page
+floating action button	a round plus icon hovering in the bottom corner
+floating action button	a circular compose icon that stays above the content
+floating action button	one big circle for the main task like gmail on android
+floating action button	a persistent bubble for creating a new post
+scroll snapping	a tidy settle so you always rest on a whole photo
+scroll snapping	a feel where swiping locks neatly onto each card
+scroll snapping	behaviour that makes each slide click into place
+scroll snapping	full page jumps so you never stop halfway between panels
+alt text	descriptions for the images so screen readers can say them
+alt text	a written caption blind users hear for each picture
+alt text	words that describe the photo if it fails to load
+alt text	the hidden image explanations for accessibility
+color contrast	the pale grey text nobody can read on white
+color contrast	how washed out the buttons look against the background
+color contrast	the readability of light words on a light surface
+color contrast	the accessibility complaint about foreground and background shades being too similar
+flash of unstyled content	the ugly plain page that blinks before the design loads
+flash of unstyled content	that split second where it looks like raw html
+flash of unstyled content	the glitch of default fonts and blue links on refresh
+flash of unstyled content	the flicker of naked text before the css arrives
+splash screen	a launch screen with our logo while the app starts
+splash screen	a branded intro image shown on opening
+splash screen	that first full screen picture before the home page appears
+splash screen	something pretty to look at during app boot
+onboarding flow	a first time walkthrough for new users
+onboarding flow	the welcome screens that get someone set up after signup
+onboarding flow	a guided intro so newcomers reach their first win
+onboarding flow	a sequence that teaches and collects preferences on day one
+undo affordance	a way to take back the last action right after
+undo affordance	a quick "oops bring it back" option after deleting
+undo affordance	a visible reverse button for a few seconds
+undo affordance	an escape hatch like gmail's unsend link
+confirmation dialog	an are you sure popup before deleting
+confirmation dialog	a second check window with yes and cancel
+confirmation dialog	a warning box so nobody wipes things by accident
+confirmation dialog	a prompt that makes people agree before the scary action
+haptic feedback	a little buzz when the button is pressed
+haptic feedback	a vibration tap so it feels physical
+haptic feedback	controller rumble or phone thump on success
+haptic feedback	that subtle click you feel in your finger
+pull to refresh	a swipe down at the top to reload the feed
+pull to refresh	the gesture where you drag the list down for new stuff
+pull to refresh	a tug downward that fetches the latest messages
+pull to refresh	that yank the screen to update thing
+drag handle	a little grip of dots for moving rows around
+drag handle	a grab spot so people can reorder the items
+drag handle	the small bar you hold to resize or slide a panel
+drag handle	an icon that shows where to pick the card up
+drop zone	a dashed box where you can dump files
+drop zone	an area that lights up when you drag an image over it
+drop zone	a target for people to fling their uploads onto
+drop zone	a spot to release the dragged card into another column
+rich text editor	a writing box with bold italics and bullet buttons
+rich text editor	a mini google docs style field for posts
+rich text editor	an input where people can add headings and links
+rich text editor	a wysiwyg thing so people can style their writing
+aspect ratio	the videos from getting stretched or squished
+aspect ratio	the same width to height proportions when resizing
+aspect ratio	the thumbnails a consistent sixteen by nine shape
+aspect ratio	the picture's shape locked as the window shrinks
+monospace font	a typeface where every character is the same width
+monospace font	that code looking lettering so columns line up
+monospace font	a typewriter style for the numbers
+monospace font	terminal type where an i takes as much room as an m
+sidebar	a vertical navigation column on the left
+sidebar	a side panel with navigation that stays visible
+sidebar	a narrow strip beside the main content for menus
+sidebar	a list of sections down the edge like slack has
+tabs	a row of clickable headings that switch the view
+tabs	folder style labels to flip between sections
+tabs	separate views across the top like in a browser
+tabs	switchable panels so profile and billing share one screen
+idempotency	protection so sending the same request twice only charges once
+idempotency	a safeguard making repeated clicks have the same result as one
+idempotency	a unique request key so retries don't create duplicates
+idempotency	the property that running it again changes nothing extra
+cache	a saved copy so we don't fetch it every time
+cache	a temporary fast storage for results we reuse a lot
+cache	something that remembers responses so the page loads quicker
+cache	a short term stash between the app and the database
+cache invalidation	users seeing old data after we've changed it
+cache invalidation	the stale copies that never get cleared out
+cache invalidation	how saved results aren't thrown away when the source updates
+cache invalidation	the bug where you need a hard refresh to see edits
+memoization	remembering function results so the same inputs aren't recomputed
+memoization	the trick of saving an answer after calculating it once
+memoization	a lookup of past outputs for expensive calculations
+memoization	that react thing that stops redoing work if nothing changed
+rate limiting	a cap on how many requests each user can send
+rate limiting	a cap on how often one person can call our api
+rate limiting	a rule like a hundred calls per minute then refuse
+rate limiting	protection against someone spamming the login endpoint
+exponential backoff	waits that double after every failed attempt
+exponential backoff	a strategy of pausing longer and longer between tries
+exponential backoff	one second then two then four before trying again
+exponential backoff	increasing delays so we don't hammer a struggling server
+retry logic	code that tries again when a request fails
+retry logic	a few automatic second chances for flaky network calls
+retry logic	something so one hiccup doesn't kill the whole upload
+retry logic	a repeat attempt if the api returns an error
+circuit breaker	a switch that stops calling a service that keeps failing
+circuit breaker	a trip mechanism so one broken dependency doesn't drag us down
+circuit breaker	a cutoff that fails fast after too many errors in a row
+circuit breaker	something that gives the dead api a rest before testing it
+load balancer	a traffic cop that spreads requests across several servers
+load balancer	something in front that shares visitors between machines
+load balancer	a dispatcher so no single box gets all the traffic
+load balancer	a thing that routes users to whichever server is free
+horizontal scaling	more machines side by side instead of one bigger one
+horizontal scaling	extra copies of the server to share the work
+horizontal scaling	the add more boxes approach to handling growth
+horizontal scaling	a setup where we grow by cloning instances
+race condition	the bug where two things happen at once and clobber each other
+race condition	a glitch that depends on which request finishes first
+race condition	two people buying the last ticket at the same moment
+race condition	the random timing problem where old results overwrite new ones
+deadlock	the freeze where two processes wait on each other forever
+deadlock	a standoff where both threads hold what the other needs
+deadlock	the hang when everyone is waiting and nobody moves
+deadlock	a stuck database because two updates are blocking one another
+mutex	a lock so only one thread touches it at a time
+mutex	a take turns guard around the shared variable
+mutex	something like a single bathroom key for that code
+mutex	an exclusive flag that makes other workers wait
+transaction	a bundle of database changes that all succeed or all fail
+transaction	an all or nothing wrapper around these writes
+transaction	a grouped operation so money isn't taken without the order saved
+transaction	one atomic unit for updating both tables together
+rollback	a return to the previous working version
+rollback	an undo of that last release because it broke things
+rollback	a revert of the changes we pushed to production
+rollback	whatever gets us back to how it was yesterday
+webhook	a url that another service calls when something happens
+webhook	a way for stripe to ping us after a payment
+webhook	an incoming notification endpoint for outside events
+webhook	a callback address so github can tell us about pushes
+cron job	a task that runs automatically every night at midnight
+cron job	a scheduled script that fires on a timer
+cron job	something to send the weekly email every monday morning
+cron job	a recurring chore the server does by the clock
+message queue	a waiting line where tasks sit until a worker grabs them
+message queue	a buffer that holds jobs between two services
+message queue	something like rabbitmq so requests don't get lost under load
+message queue	a first in line system for passing work along
+background job	work that runs behind the scenes so users don't wait
+background job	a separate worker for the slow video processing
+background job	an offloaded task that finishes after the page responds
+background job	processing that happens later without blocking the screen
+polling	asking the server every few seconds if anything changed
+polling	repeated check ins until the report is ready
+polling	a timer that keeps fetching the status over and over
+polling	the are we there yet approach to getting updates
+websocket	a live two way connection that stays open
+websocket	a persistent pipe so the server can push messages instantly
+websocket	the real time channel like chat apps use
+websocket	an always connected link instead of refreshing for updates
+eventual consistency	that the numbers may lag a bit before every copy matches
+eventual consistency	slightly stale reads that catch up after a moment
+eventual consistency	that all the servers will agree sooner or later not instantly
+eventual consistency	a short delay before a new post shows everywhere
+sharding	a split of the data across several separate databases
+sharding	partitioning where each server holds only some of the users
+sharding	the approach of chopping one huge table across machines
+sharding	separate database pieces divided by customer id
+read replica	a duplicate database that only answers lookups
+read replica	a follower db so reports don't slow down the main one
+read replica	a copy of the database just for queries
+read replica	a synced clone that takes the lookup traffic
+database index	a lookup shortcut on the column we search by
+database index	something like a book's back pages so queries find rows fast
+database index	a structure that stops it scanning the whole table
+database index	a speed up on the email field for lookups
+N+1 query	the thing where it hits the database once per item
+N+1 query	why loading a list fires hundreds of tiny requests
+N+1 query	the loop that fetches each author separately for every post
+N+1 query	our page making a separate db call for every row
+full-text search	a proper lookup across the words inside every document
+full-text search	a way to find articles by any phrase in the body
+full-text search	keyword lookup through all the content not just titles
+full-text search	a google like box over our posts with word stemming
+migration	a script that changes the database structure safely
+migration	the file that adds a new column to the table
+migration	a versioned step for updating the schema
+migration	the code to move our tables into the new shape
+backfill	a one off script to fill in the new field for old rows
+backfill	a catch up job populating historical records
+backfill	something to add the missing values to existing users
+backfill	a pass over past data so the new column isn't blank
+soft delete	a hidden flag so nothing is truly erased
+soft delete	the trash can approach where records can be restored
+soft delete	hiding items by timestamp rather than wiping them
+soft delete	a way to mark things gone while keeping the data
+upsert	one call that inserts or updates depending on whether it exists
+upsert	a write that creates the row or overwrites the existing one
+upsert	an add it if missing otherwise change it operation
+upsert	a single save command so we don't check first
+deduplication	a step that throws out repeated entries
+deduplication	a check so the same contact doesn't appear twice
+deduplication	cleanup that merges identical records into one
+deduplication	something to skip events we've already processed
+batching	grouping lots of small requests into one bigger one
+batching	the approach of saving a hundred rows at once
+batching	bundled sends instead of one call per item
+batching	chunks collected up and processed together
+streaming	a response that arrives piece by piece as it's generated
+streaming	the typing out effect instead of waiting for everything
+streaming	chunked delivery so the first words show up right away
+streaming	a continuous flow of data rather than one big download
+middleware	a step that runs between the request and the handler
+middleware	a shared checkpoint every api call passes through first
+middleware	a layer that checks login before reaching any route
+middleware	some in between code for logging each request
+reverse proxy	a front door server that forwards traffic to our app
+reverse proxy	something like nginx sitting in front of everything
+reverse proxy	a gatekeeper that hides the real servers and routes by path
+reverse proxy	a middleman on port 443 passing requests to internal services
+CDN	servers around the world that hold copies of our files
+CDN	a global delivery network so images load fast anywhere
+CDN	something like cloudflare to serve static stuff near visitors
+CDN	edge locations close to users for the videos
+environment variable	a setting kept outside the code for the api key
+environment variable	those values in the dot env file
+environment variable	config the server reads at startup instead of hardcoding
+environment variable	a named value that differs between my laptop and production
+password hashing	one way scrambling of user secrets before storing them
+password hashing	protection so leaked logins aren't readable plain text
+password hashing	something like bcrypt to store credentials safely
+password hashing	a salted fingerprint of each secret instead of the real one
+end-to-end encryption	scrambling so only the sender and receiver can read messages
+end-to-end encryption	privacy where even our servers can't see the chats
+end-to-end encryption	the whatsapp style locking of conversations
+end-to-end encryption	device held keys so nobody in the middle can peek
+single sign-on	one company login that works across all our tools
+single sign-on	a way for employees to log in once for everything
+single sign-on	the okta style access enterprise customers keep asking for
+single sign-on	a shared identity so switching apps doesn't ask again
+OAuth	the continue with google button
+OAuth	permission for our app to read someone's calendar without their password
+OAuth	third party login where users approve access on the other site
+OAuth	the token handshake for connecting a github account
+two-factor authentication	a six digit code from your phone after the password
+two-factor authentication	an extra login step with a code generator app
+two-factor authentication	a second proof it's really you when signing in
+two-factor authentication	the text message verification thing for accounts
+magic link	a passwordless sign in by clicking an emailed url
+magic link	a one time login button sent to their inbox
+magic link	the thing where we email you and you're just in
+magic link	an option to skip passwords with a mailed sign in
+session expiry	automatic logout after a period of inactivity
+session expiry	a time limit on how long logins stay valid
+session expiry	a rule that makes people sign in again after a week
+session expiry	a timeout so shared computers don't stay logged in
+role-based access control	different permissions for admins editors and viewers
+role-based access control	rules about who can do what depending on job title
+role-based access control	user types so interns can't delete the billing
+role-based access control	a permission system grouped by what kind of member you are
+least privilege	the rule of giving each account only what it needs
+least privilege	a minimal permissions mindset for that api token
+least privilege	the need to know principle for server access
+least privilege	tight scopes so nothing has more power than required
+input sanitization	cleaning of whatever users type before we use it
+input sanitization	a scrub step that strips dangerous characters from forms
+input sanitization	filtering so weird submissions can't break anything
+input sanitization	washing of incoming data before it reaches the page
+SQL injection	hackers typing database commands into the search box
+SQL injection	people from dropping our tables through a form field
+SQL injection	the attack where quotes in a login sneak in queries
+SQL injection	user text getting executed by the database
+cross-site scripting	people sneaking javascript into comments that runs for others
+cross-site scripting	attackers injecting hostile tags into our pages
+cross-site scripting	the hack where a profile bio steals visitors' cookies
+cross-site scripting	user content executing code in someone else's browser
+feature flag	an on off switch to hide the new thing in production
+feature flag	a remote toggle so only testers see it
+feature flag	a config gate we can flip without redeploying
+feature flag	a kill switch for the unfinished checkout
+canary release	a rollout to a tiny slice of users first
+canary release	a trial on one percent of traffic before everyone
+canary release	a gradual launch where we watch errors then widen it
+canary release	a cautious ship to a few guinea pigs
+blue-green deployment	two identical environments and flip traffic between them
+blue-green deployment	a spare copy of production we switch over to instantly
+blue-green deployment	the swap method where the old version stays on standby
+blue-green deployment	a release with twin setups for zero downtime
+A/B test	an experiment showing half the users a different button
+A/B test	a split comparison to see which headline converts better
+A/B test	two versions side by side with real visitors and measure
+A/B test	a trial where random groups get different pricing pages
+dry run	a practice pass that shows what would happen without doing it
+dry run	a preview of the deletions before anything is actually removed
+dry run	a fake execution that only prints the plan
+dry run	a rehearsal with nothing really written or sent
+audit log	a record of who did what and when
+audit log	a tamper proof history of every admin action
+audit log	a trail so we can see who changed the price
+audit log	an activity ledger for compliance people
+health check	an endpoint that says whether the server is alive
+health check	a regular ping to make sure the service still responds
+health check	a status url the monitor can hit every minute
+health check	a self test so broken instances get pulled out
+graceful degradation	a fallback so one broken part doesn't take down the page
+graceful degradation	behaviour that still works with fewer features when services fail
+graceful degradation	a limp along mode instead of a white error screen
+graceful degradation	a plan b that hides recommendations if that api dies
+failover	a backup server that takes over automatically
+failover	an automatic switch to the standby when the main dies
+failover	a second region ready to step in during an outage
+failover	a spare database that gets promoted if the primary crashes
+single point of failure	the one component whose crash takes everything down
+single point of failure	that lone server the whole business depends on
+single point of failure	the weak link with no backup
+single point of failure	the only box that if it dies we're offline
+cold start	the slow first request after the function has been idle
+cold start	that long wake up delay on our serverless app
+cold start	the lag when a sleeping server has to boot
+cold start	why the first visitor in the morning waits ten seconds
+backpressure	a way to tell fast producers to slow down
+backpressure	a signal so the pipeline doesn't drown the consumer
+backpressure	flow control for when work arrives faster than we process it
+backpressure	pushback that stops the queue growing forever
+latency	the delay between clicking and getting a response
+latency	the lag on every api call
+latency	how long each request takes to come back
+latency	the ping so it feels snappier
+throughput	the amount of traffic we can push through each second
+throughput	the number of requests we can handle per second
+throughput	the volume of jobs finished per hour
+throughput	our overall processing capacity
+timeout	a maximum wait before giving up on the request
+timeout	a time cap so calls don't hang forever
+timeout	a cutoff after thirty seconds of no answer
+timeout	a deadline on how long we wait for that api
+memory leak	the app using more and more ram until it crashes
+memory leak	the slowdown that only goes away after restarting
+memory leak	objects piling up that never get freed
+memory leak	why the tab balloons to gigabytes after an hour
+autoscaling	automatic adding of servers when traffic spikes
+autoscaling	a setup that grows and shrinks instances with demand
+autoscaling	something to spin up more machines if we go viral
+autoscaling	elastic capacity so we don't pay for idle boxes at night
+server-side rendering	pages built on the backend before reaching the browser
+server-side rendering	html generated on the backend so google can read it
+server-side rendering	the approach where the first load arrives already filled in
+server-side rendering	next js style prebuilding of each page per request
+code splitting	separate smaller bundles that load only when needed
+code splitting	chopping the javascript into chunks per page
+code splitting	a way so visitors don't download the whole app upfront
+code splitting	dynamic imports to shrink the initial bundle
+hydration mismatch	the error where server html differs from what react draws
+hydration mismatch	that next js warning about text content not matching
+hydration mismatch	the flicker when the browser disagrees with the prerendered markup
+hydration mismatch	the client and server showing different dates on first load
+pub/sub	an event hub where interested parties get copies of announcements
+pub/sub	a system where senders broadcast and interested services listen
+pub/sub	events announced to channels that anyone can sign up to
+pub/sub	a newsletter style messaging pattern between services
+secret rotation	a periodic swap of our api keys for fresh ones
+secret rotation	a regular change of the database passwords
+secret rotation	replacing of old tokens before they can be abused
+secret rotation	new credentials every few months with the old ones revoked
+schema validation	checks that incoming data has the right shape and types
+schema validation	something like zod to reject malformed requests
+schema validation	a rule set the json must match before we accept it
+schema validation	verification that every required field is present and correct
+multi-tenancy	support for many companies sharing one app with separate data
+multi-tenancy	organization workspaces so customers never see each other's stuff
+multi-tenancy	the saas setup where each client gets an isolated space
+multi-tenancy	one deployment serving lots of businesses safely
+refactor	a cleanup of the code without changing what it does
+refactor	a tidy up of the internals so it's easier to work on
+refactor	some restructuring of this file while keeping the behaviour identical
+refactor	a rewrite for readability that users won't notice
+duplication	the copy pasted code that shows up everywhere
+duplication	the repeated logic in these three files
+duplication	all the places where we wrote the same thing twice
+duplication	the near identical functions that should be one
+separation of concerns	how everything is jumbled into one file doing many jobs
+separation of concerns	the split between ui code and business rules
+separation of concerns	the way each module handles only its own responsibility
+separation of concerns	the boundaries so database stuff stays out of the buttons
+dependency injection	a pattern of passing services in instead of creating them inside
+dependency injection	the trick of handing objects what they need from outside
+dependency injection	swappable collaborators given through the constructor
+dependency injection	a setup where tests can plug in a fake database
+single source of truth	one official place where this data lives
+single source of truth	a master record everything else reads from
+single source of truth	one definitive store so screens never disagree
+single source of truth	a central spot for prices instead of copies everywhere
+magic number	the unexplained 86400 sitting in the middle of the code
+magic number	the random hardcoded values nobody understands
+magic number	the mystery digits and give them proper names
+magic number	the bare literal that should be a constant
+edge case	the weird situation like an empty name or zero items
+edge case	what happens when someone does something unusual
+edge case	the rare corner scenario that breaks it
+edge case	the oddball input like a thousand character surname
+happy path	the normal flow where everything goes right
+happy path	the ideal scenario with valid input and no errors
+happy path	the basic journey of a well behaved user
+happy path	the sunny day case before worrying about failures
+regression	the thing that used to work and now doesn't
+regression	a bug that crept back after the last update
+regression	what broke since yesterday's release
+regression	the old feature our new change messed up
+regression test	a check so this exact bug never comes back
+regression test	something that fails if the fixed problem reappears
+regression test	an automated guard reproducing the old issue
+regression test	a safety case to make sure we don't break it again
+unit test	a small check for this one function on its own
+unit test	an automated assertion on a single piece of logic
+unit test	quick isolated checks for each calculation
+unit test	code that verifies the discount method returns the right value
+integration test	checks that the api and database work together
+integration test	something verifying these modules talk to each other properly
+integration test	a test across several pieces wired up for real
+integration test	coverage for the seam between our code and the payment service
+end-to-end test	a robot that clicks through signup like a real user
+end-to-end test	a full browser run from login to checkout
+end-to-end test	a playwright script covering the whole journey
+end-to-end test	automated checks of the entire app from the outside
+smoke test	a quick check that nothing is obviously on fire
+smoke test	a basic does it even start verification after deploying
+smoke test	a shallow pass over the main pages before digging in
+smoke test	a thirty second sanity check of the build
+flaky test	the check that passes sometimes and fails other times
+flaky test	that random red in ci that goes green on rerun
+flaky test	the unreliable spec nobody trusts anymore
+flaky test	the inconsistent failure with no code changes
+mock	a fake stand in for the payment api while testing
+mock	a pretend version of the database that returns canned answers
+mock	a dummy object so tests don't send real emails
+mock	a simulated service that records how it was called
+minimal reproduction	the smallest example that still shows the bug
+minimal reproduction	a stripped down project where the error happens
+minimal reproduction	a tiny snippet anyone can run to see it break
+minimal reproduction	a bare bones demo of the problem for the issue report
+root cause	the actual reason this keeps happening not the symptom
+root cause	what's truly behind the crash
+root cause	the underlying source of the problem
+root cause	where it all originally goes wrong before patching anything
+stack trace	the wall of red text showing where it crashed
+stack trace	the list of function calls under the error
+stack trace	the lines that say which file and line blew up
+stack trace	the long error printout in the console
+breakpoint debugging	pauses in the code so i can step through it
+breakpoint debugging	the debugger to stop at a line and inspect variables
+breakpoint debugging	a step by step walkthrough with execution frozen midway
+breakpoint debugging	those red dots in the editor to halt and look around
+observability	logs metrics and traces so we can see what's happening
+observability	visibility into production when things go weird
+observability	dashboards that let us understand the system from outside
+observability	instrumentation so we aren't flying blind
+technical debt	all the shortcuts we took that now slow us down
+technical debt	the messy hacks we promised to clean up later
+technical debt	our backlog of rushed code that keeps biting us
+technical debt	the cost of quick and dirty decisions from launch week
+dead code	the functions that nothing calls anymore
+dead code	all the leftover unused files
+dead code	the old commented stuff that never runs
+dead code	orphaned components from features we scrapped
+boilerplate	the repetitive setup code every file has to include
+boilerplate	all that ceremony we type before doing anything real
+boilerplate	the cookie cutter filler around each endpoint
+boilerplate	the generic starter junk the template left behind
+scaffold	the basic folder structure and starter files
+scaffold	a skeleton project i can fill in
+scaffold	the bare frame of the app with empty pages
+scaffold	a generated starting setup before writing real features
+prototype	a rough clickable mockup to try the idea
+prototype	a quick throwaway version to see if it feels right
+prototype	a fake but playable demo before committing
+prototype	an experimental first pass that isn't production ready
+MVP	the smallest version real customers could actually use
+MVP	a bare bones first launch with only the core feature
+MVP	just enough product to test whether anyone will pay
+MVP	a lean first release and add the extras later
+scope creep	the project quietly growing with extra requests
+scope creep	adding one more feature until we never ship
+scope creep	the slow ballooning of what was a small task
+scope creep	letting the client keep piling on new asks mid build
+bikeshedding	endless arguments over trivial stuff like button color
+bikeshedding	wasting the meeting debating tiny details that don't matter
+bikeshedding	fussing over names while the hard problem sits untouched
+bikeshedding	everyone weighing in on the easy unimportant bits
+yak shaving	a long chain of side chores before the actual task
+yak shaving	fixing my tools to fix something to do the thing
+yak shaving	going down a rabbit hole of prerequisite errands
+yak shaving	spending all day on setup detours just to change one line
+spaghetti code	this tangled mess where everything jumps everywhere
+spaghetti code	the knotted logic nobody can follow
+spaghetti code	years of jumbled functions calling each other in circles
+spaghetti code	this chaotic file that's impossible to trace
+microservices	lots of small independent services that talk over the network
+microservices	separate little apps for billing search and users
+microservices	an architecture where each team deploys its own piece
+microservices	many tiny backends instead of one big program
+monolith	one single app that contains everything
+monolith	a plain all in one backend deployed together
+monolith	one big codebase and server rather than many services
+monolith	the whole thing as a single deployable unit
+monorepo	one big repository holding all our projects
+monorepo	a single git home for web mobile and api
+monorepo	shared folder of every package in one version control place
+monorepo	the setup where all teams commit to the same repo
+pure function	small calculations that never change anything around them
+pure function	code that only calculates and touches nothing outside
+pure function	predictable helpers with no hidden reading or writing
+pure function	logic that depends solely on its arguments
+side effect	the sneaky change this function makes to outside stuff
+side effect	the hidden write that happens when you only asked to read
+side effect	the global variable it secretly modifies
+side effect	the unexpected action the getter performs besides returning a value
+immutability	data that never gets changed only copied with updates
+immutability	read only objects so nothing mutates underneath us
+immutability	the habit of making new arrays instead of editing old ones
+immutability	frozen values that can't be altered after creation
+type safety	checks so you can't pass text where a number goes
+type safety	guarantees that mismatched values get rejected before running
+type safety	strict declarations about what kind of value each thing is
+type safety	compiler protection against mixing up data shapes
+linter	a tool that flags sloppy or risky code as you write
+linter	something like eslint to nag about mistakes
+linter	automatic static checks for unused variables and bad habits
+linter	a code spellchecker that underlines suspicious stuff
+formatter	something like prettier that tidies the code on save
+formatter	a tool that makes indentation and quotes consistent
+formatter	automatic styling so we stop arguing about spacing
+formatter	an auto arranger for how the source files look
+code review	a second pair of eyes on my changes before merging
+code review	a read through of the pull request
+code review	a peer check of what i wrote
+code review	a look over the diff for problems
+continuous integration	automatic builds and tests on every push
+continuous integration	a pipeline that checks each pull request before merge
+continuous integration	github actions to run the suite whenever anyone commits
+continuous integration	a robot that verifies the code whenever it changes
+continuous deployment	automatic shipping to production when changes are merged
+continuous deployment	a pipeline so every push goes live by itself
+continuous deployment	hands off releases right after tests pass
+continuous deployment	auto publishing of the site from the main branch
+hotfix	an emergency patch straight to production
+hotfix	a quick urgent fix without waiting for the next release
+hotfix	a tiny rushed correction for the live bug
+hotfix	an immediate bandaid because customers are stuck right now
+postmortem	a blameless report of what went wrong in the outage
+postmortem	a writeup after the incident with lessons and fixes
+postmortem	the timeline of why the site died last night
+postmortem	a review document so the disaster doesn't repeat
+backward compatibility	old versions of the app working with the new api
+backward compatibility	existing users' saved files still opening fine
+backward compatibility	support for the older clients after this update
+backward compatibility	things working the way previous integrations expect
+breaking change	anything that forces existing users to update their code
+breaking change	an update that makes old integrations stop working
+breaking change	modifications to the api that clients can't survive
+breaking change	renaming fields that other people's stuff relies on
+minimal diff	the smallest possible edit and touch nothing else
+minimal diff	a surgical change without reformatting the whole file
+minimal diff	only the few lines needed to fix it
+minimal diff	a tight patch that doesn't wander into other stuff
+version pinning	exact library numbers so updates don't surprise us
+version pinning	an exact number for every library we install
+version pinning	a lock on each package to a specific release
+version pinning	frozen package numbers so builds are repeatable
+polyfill	a fallback script so old browsers get the new feature
+polyfill	a shim that recreates missing functions in safari
+polyfill	some code that fills in what internet explorer lacks
+polyfill	a backport of the modern api for ancient devices
+abstraction	a simple wrapper that hides the messy details
+abstraction	a shared layer so callers don't care which provider we use
+abstraction	a general interface over the different payment systems
+abstraction	a reusable concept that tucks the complexity away
+over-engineering	building a spaceship when we only need a bike
+over-engineering	adding fancy architecture for problems we don't have
+over-engineering	making a simple feature way more elaborate than necessary
+over-engineering	endless layers and options nobody asked for
+off-by-one error	the bug where the loop skips the last item
+off-by-one error	the count that's always one too many
+off-by-one error	a fencepost mistake in the range check
+off-by-one error	the page showing eleven rows instead of ten
+infinite loop	the code that repeats forever and freezes the tab
+infinite loop	whatever keeps running and never exits
+infinite loop	the endless cycle that pins the cpu
+infinite loop	the effect that keeps re-rendering nonstop
+null check	a guard in case the value is missing
+null check	a test that the user object exists before reading it
+null check	protection against cannot read property of undefined
+null check	a quick is it even there condition
+early return	bailing out at the top instead of nesting ifs
+early return	guard clauses that exit as soon as possible
+early return	the style of leaving the function once we know the answer
+early return	quick exits to flatten the pyramid of conditions
+tight coupling	how much these modules depend on each other's insides
+tight coupling	the tangle where changing one class breaks five others
+tight coupling	the hard wiring between frontend and database
+tight coupling	the way nothing can be swapped out on its own
+naming convention	our agreed style for what things are called
+naming convention	the rule about camel case versus underscores
+naming convention	a consistent pattern for file and variable names
+naming convention	the house way of labelling components and functions
+test coverage	how much of the code our checks actually exercise
+test coverage	the percentage of lines verified automatically
+test coverage	the amount of the app that has specs
+test coverage	the share of branches our suite touches
+benchmark	a speed measurement comparing the old and new versions
+benchmark	a timed trial to get real performance numbers
+benchmark	a stopwatch style comparison of these two libraries
+benchmark	a repeatable measure of how fast it runs
+bottleneck	the one slow part holding everything back
+bottleneck	what's choking the performance
+bottleneck	the step where all the time goes
+bottleneck	the narrowest point limiting our speed
+few-shot examples	a couple of sample inputs and answers to copy
+few-shot examples	three demonstrations of the format you want
+few-shot examples	some worked pairs in the prompt so it gets the pattern
+few-shot examples	a handful of here's what good looks like samples
+chain of thought	it to think step by step before answering
+chain of thought	the model to show its reasoning first
+chain of thought	the working out like on a math exam
+chain of thought	a written walkthrough of its logic before the conclusion
+system prompt	the standing instructions the bot reads before every chat
+system prompt	the hidden setup text that tells the ai how to behave
+system prompt	the base rules for our assistant's personality and limits
+system prompt	the top level briefing the model always gets
+context window	it within what the model can hold at once
+context window	everything inside the ai's limited working memory
+context window	the docs into the amount it can read in one go
+context window	the whole repo under the token ceiling
+context rot	the ai getting dumber the longer the chat goes
+context rot	stale junk piling up and confusing the model
+context rot	the quality slide in marathon sessions
+context rot	letting old messages muddy its thinking
+compaction	automatic summarizing of old messages to free up room
+compaction	the squash the history into a summary trick
+compaction	condensing of the conversation when it gets too long
+compaction	the slash command that shrinks the chat memory
+hallucination	the ai confidently making things up
+hallucination	invented functions that don't actually exist
+hallucination	fake citations and facts from the model
+hallucination	the bot stating nonsense as if it were true
+grounding	real source material so answers are based on facts
+grounding	links to our actual docs for the model to rely on
+grounding	a factual anchor so it doesn't just guess
+grounding	verified references the replies must stick to
+retrieval-augmented generation	the setup that looks up our docs before answering
+retrieval-augmented generation	the rag thing where relevant pages get fed into the prompt
+retrieval-augmented generation	search first then let the ai write from the results
+retrieval-augmented generation	a fetch relevant snippets and stuff them in approach
+embedding	a list of numbers that captures what text means
+embedding	vector representations so similar ideas sit close together
+embedding	the meaning coordinates of each product description
+embedding	a numeric fingerprint of each paragraph for comparing
+vector database	somewhere to store meaning numbers and fetch the nearest ones
+vector database	a store built for finding similar meanings by numbers
+vector database	a nearest neighbour storage for our text numbers
+vector database	a special db that looks up closest matches by similarity
+semantic search	a mode that understands meaning rather than exact words
+semantic search	a way so typing "cheap flights" finds budget airfare
+semantic search	lookup by what people mean not what they typed
+semantic search	smart matching of related concepts in our help center
+fine-tuning	extra training of the model on our own examples
+fine-tuning	a custom training run so it writes like us
+fine-tuning	some weight adjustments using our support tickets
+fine-tuning	a specialised version trained further on company data
+distillation	a small model trained to copy a big one
+distillation	the teacher and student trick to get cheaper inference
+distillation	a compression where outputs of the smart model train a little one
+distillation	a mini version that learns from the expensive one's answers
+temperature	the randomness setting so answers are more predictable
+temperature	the creativity dial on the model
+temperature	how wild and varied the replies get
+temperature	the sampling knob closer to zero
+structured output	responses forced into a fixed json shape
+structured output	a schema the answer has to follow exactly
+structured output	machine readable replies instead of free chat
+structured output	a mode where it returns neat fields we can parse
+tool calling	the ability for the ai to run our functions
+tool calling	a way for the model to use a calculator or api
+tool calling	hooks so the chatbot can actually do actions
+tool calling	function definitions the llm can ask us to execute
+agent loop	the cycle where the model acts checks results and continues
+agent loop	a repeat until done program around the ai
+agent loop	the think act observe circle for the bot
+agent loop	a harness that keeps calling the model and running its tools
+subagent	a helper ai to handle the side research
+subagent	a separate child assistant with its own fresh memory
+subagent	a spawned worker model for one chunk of the job
+subagent	a delegate that reports back just the answer
+fan-out	a split across many parallel workers at once
+fan-out	ten simultaneous searches instead of one after another
+fan-out	a burst of helpers each taking a different file
+fan-out	a parallel spread of the task then collect results
+orchestrator	a boss agent that hands out work and merges answers
+orchestrator	a coordinator model managing the other bots
+orchestrator	a central conductor that decides who does which step
+orchestrator	a lead ai that plans and delegates everything
+evals	tests that score how good the ai's answers are
+evals	a grading suite to compare prompt versions
+evals	some measurable checks for the model's quality
+evals	a scorecard of tasks the bot should pass
+golden dataset	a trusted set of examples with correct answers
+golden dataset	a hand verified collection to score every new version against
+golden dataset	a curated answer key of real questions
+golden dataset	the reference cases we know are right
+guardrails	safety limits so the bot stays on topic
+guardrails	filters that block harmful or off brand replies
+guardrails	boundaries on what the agent is allowed to do
+guardrails	protective checks before anything risky goes through
+prompt injection	sneaky text in a webpage from hijacking the bot
+prompt injection	users tricking the ai into ignoring its instructions
+prompt injection	hidden commands inside emails that the agent obeys
+prompt injection	the ignore all previous rules style attack
+human in the loop	a step where a person approves before it sends
+human in the loop	manual sign off on the ai's risky actions
+human in the loop	a reviewer who checks each draft before publishing
+human in the loop	a pause for my okay during automation
+acceptance criteria	a checklist of what counts as done
+acceptance criteria	the conditions this feature must meet to be approved
+acceptance criteria	the pass or fail requirements before building
+acceptance criteria	clear statements of how we'll know it works
+non-goals	the things we are deliberately not doing
+non-goals	what's explicitly out of bounds for this project
+non-goals	stuff the agent shouldn't bother attempting
+non-goals	features we've decided to leave for never or later
+persona	a backstory and tone so it answers like a gym coach
+persona	a role such as acting as a senior accountant
+persona	a character like a friendly pirate tour guide
+persona	an identity to play while answering customers
+LLM as judge	a second model to grade the first one's answers
+LLM as judge	an ai scorer with a rubric instead of humans
+LLM as judge	another chatbot to rate which response is better
+LLM as judge	automated marking of outputs by a language model
+adversarial review	a harsh critique that actively tries to poke holes
+adversarial review	a critic whose whole job is to find what's broken
+adversarial review	a second pass assuming the work is wrong
+adversarial review	a skeptical teardown of my plan
+red teaming	attack attempts on our own bot to find weaknesses
+red teaming	a deliberate jailbreaking session before launch
+red teaming	some pretend bad guy probing of the system
+red teaming	stress by friendly hackers trying to make it misbehave
+ground truth	it against what is actually known to be correct
+ground truth	the real labelled answers to see if it's right
+ground truth	the model's guess versus reality
+ground truth	the verified facts from the source not its claims
+overfitting	tuning it so hard to our examples it fails elsewhere
+overfitting	a model that memorizes instead of learning the pattern
+overfitting	prompts tailored only to the test questions
+overfitting	acing the practice data but flopping on new stuff
+prompt caching	the discount for reusing the same long instructions
+prompt caching	a setting so the model doesn't reprocess the repeated prefix
+prompt caching	saved processing of the big document between calls
+prompt caching	the cheaper reuse of our unchanged preamble
+reasoning effort	how hard the model thinks before replying
+reasoning effort	the thinking level for this tricky bug
+reasoning effort	the setting that lets it ponder longer
+reasoning effort	the depth of deliberation from low to high
+token budget	a spending cap on how much the ai can use
+token budget	a limit on words processed for this task
+token budget	a ceiling so the agent doesn't burn through credits
+token budget	a fixed allowance of model usage per run
+git worktree	a second checkout folder so two branches run side by side
+git worktree	separate working directories of the same repo for parallel agents
+git worktree	an extra folder linked to the repo on another branch
+git worktree	isolated copies so the bots don't overwrite each other's files
+plan mode	the setting where it proposes before touching any files
+plan mode	the read only option that outlines steps first
+plan mode	a think it through without editing anything setting
+plan mode	that shift tab thing where you approve the approach first
+verification loop	a cycle where it tests its own work and fixes failures
+verification loop	a run check and retry until it actually passes step
+verification loop	a way for the agent to confirm results before claiming done
+verification loop	automatic self checking that feeds errors back in
+sycophancy	the ai just agreeing with whatever i say
+sycophancy	empty flattery like great question every time
+sycophancy	the yes man behaviour from the model
+sycophancy	it caving the moment someone pushes back
+handoff	a summary note so a fresh session can continue
+handoff	a document for the next agent explaining where we are
+handoff	the passing the baton notes for tomorrow
+handoff	a brief of progress and open items for whoever takes over
+one-shot	to get the whole thing done in a single attempt
+one-shot	building the app from one prompt with no follow ups
+one-shot	giving it just a lone example and see
+one-shot	nailing it first go without any back and forth
+model routing	cheap ais for easy stuff and big ones for hard
+model routing	automatic picking of which ai handles each request
+model routing	a dispatcher that sends questions to the right size brain
+model routing	a switchboard between fast and smart llms by task
+favor the shooter	the rule that if it hit on my screen it counts
+favor the shooter	netcode that trusts what the attacker saw
+favor the shooter	a setup where the person firing wins close disputes
+favor the shooter	the style where you can die behind a wall
+bullet magnetism	a sneaky curve so near misses still connect
+bullet magnetism	shots that bend slightly toward enemies
+bullet magnetism	a hidden pull on projectiles toward the target
+bullet magnetism	some forgiveness where rounds drift into heads
+aim assist	a subtle pull of my crosshair toward nearby enemies
+aim assist	that sticky crosshair thing consoles have
+aim assist	a slowdown of the reticle when it passes over enemies
+aim assist	a little help for controller players to stay on target
+hit confirmation	a ding and crosshair flash when a shot lands
+hit confirmation	clear feedback that my attack actually connected
+hit confirmation	those little x markers when you tag someone
+hit confirmation	a sound and number so players know they did damage
+hit stop	a tiny freeze frame when the sword connects
+hit stop	a split second pause on impact so it feels heavy
+hit stop	that momentary stall when a punch lands
+hit stop	a brief halt of both fighters on contact
+screen shake	a camera rumble on big explosions
+screen shake	the view jolting when something heavy lands
+screen shake	a quick wobble of the whole picture on impact
+screen shake	some violent jitter when the boss stomps
+sound occlusion	muffled audio when there's a wall between us
+sound occlusion	a way to tell if the gunshot is in another room
+sound occlusion	realistic blocking of noise by objects in the way
+sound occlusion	walls and doors that dampen noises realistically
+audio prioritization	rules so important sounds never get drowned out or cut
+audio prioritization	a ranking of which noises play when too many happen
+audio prioritization	a system making enemy footsteps win over ambient clutter
+audio prioritization	smart choosing of sounds when we run out of voices
+audio ducking	automatic lowering of music while characters talk
+audio ducking	the dip in background volume when someone speaks
+audio ducking	quieter game sound whenever my mic picks up voice
+audio ducking	a fade down of everything else during the announcement
+silhouette readability	how easy it is to tell characters apart by shape
+silhouette readability	enemy outlines so you know the class at a glance
+silhouette readability	the way heroes blur together from far away
+silhouette readability	each monster's recognisable shape even as a black cutout
+air strafing	steering mid jump by wiggling the mouse and keys
+air strafing	that counter strike trick of curving while airborne
+air strafing	sideways control after leaving the ground
+air strafing	the ability to turn sharply in midair like quake
+momentum preservation	keeping speed when chaining slides and jumps
+momentum preservation	carried velocity so you don't stop dead on landing
+momentum preservation	a feel where your run speed flows into the leap
+momentum preservation	a rule that portals and ramps don't kill your speed
+coyote time	a tiny grace window to jump after leaving a ledge
+coyote time	forgiveness when i press jump just off the platform
+coyote time	a few extra frames of jumping after walking off edges
+coyote time	leniency so late jumps from cliffs still work
+input buffering	remembering a button press made slightly too early
+input buffering	queued moves so the next attack comes out on landing
+input buffering	a short memory for jumps pressed before touching ground
+input buffering	storage of my button presses during the previous animation
+the 40 second rule	the guideline that something interesting appears every short walk
+the 40 second rule	the witcher style spacing of things to discover
+the 40 second rule	that open world pacing trick so travel never feels empty
+the 40 second rule	a habit of placing a distraction within under a minute
+visual weenie	a giant landmark that pulls players toward it
+visual weenie	a tall glowing tower you can't help walking to
+visual weenie	something like the disney castle to guide people forward
+visual weenie	an eye catching beacon in the distance for navigation
+sightline	that angle where snipers can see across the whole map
+sightline	the long open view from spawn to spawn
+sightline	what players can see from that window
+sightline	the unfair line of vision down the corridor
+weight transfer	a sense of the car's mass shifting when braking
+weight transfer	body lean and hip movement so walking feels heavy
+weight transfer	realistic load shifting between wheels in corners
+weight transfer	the feeling of momentum moving from back foot to front
+drift forgiveness	leniency so sliding around corners doesn't spin you out
+drift forgiveness	a helping hand that keeps sideways cars under control
+drift forgiveness	arcade handling where messy slides still recover
+drift forgiveness	extra slack before the skid turns into a crash
+active ragdoll	floppy physics bodies that still try to stand up
+active ragdoll	characters driven by muscles that stumble realistically
+active ragdoll	the gang beasts style wobbly fighters
+active ragdoll	physics limbs that follow animations but react to hits
+systemic interactions	rules where fire spreads to grass and water conducts electricity
+systemic interactions	world elements that affect each other in unscripted ways
+systemic interactions	breath of the wild style chemistry between things
+systemic interactions	mechanics that combine so players invent their own solutions
+diegetic UI	health shown on the character's suit instead of a hud
+diegetic UI	menus that exist inside the game world
+diegetic UI	ammo counters printed on the gun itself
+diegetic UI	the dead space approach of no floating overlay
+loot gradient	better rewards the deeper and riskier you go
+loot gradient	a steady ramp in item quality across zones
+loot gradient	a pull where the good gear sits in dangerous areas
+loot gradient	drop value that rises from the edges toward the center
+variable ratio rewards	random payouts like a slot machine
+variable ratio rewards	unpredictable drops so people keep grinding
+variable ratio rewards	a schedule where you never know which kill pays off
+variable ratio rewards	the gambling style maybe this next chest hook
+pity timer	a guaranteed rare after too many bad pulls
+pity timer	protection from endless unlucky gacha rolls
+pity timer	a hidden counter that forces a legendary eventually
+pity timer	mercy odds that climb until you finally get one
+economy sink	ways to drain gold out of the game
+economy sink	repair fees and cosmetics so money doesn't pile up
+economy sink	something expensive that soaks up extra currency
+economy sink	a drain to fight inflation in the player market
+encumbrance	a carry weight limit that slows you down
+encumbrance	the over burdened thing when your bags are too full
+encumbrance	a penalty for hoarding too much loot
+encumbrance	heavy gear affecting how fast you move
+rubber banding	a catch up boost for racers who fall behind
+rubber banding	ai cars that mysteriously speed up when you're winning
+rubber banding	a comeback assist so matches stay close
+rubber banding	help for the last place player like mario kart
+one-shot protection	a safeguard so full health players survive any single hit
+one-shot protection	a floor leaving you at one hp instead of instakill
+one-shot protection	insurance against dying from one huge blow
+one-shot protection	a mercy rule against getting deleted out of nowhere
+AI director	a behind the scenes system that paces the zombie waves
+AI director	something like left 4 dead deciding when to spawn horrors
+AI director	a smart manager that ramps tension based on how we're doing
+AI director	an invisible game master adjusting enemies and supplies
+invisible tutorial	players learn the controls without any popups or text
+invisible tutorial	the first level teach by design like mario world one
+invisible tutorial	people figure out mechanics naturally just by playing
+invisible tutorial	the opening area quietly train you with no instructions
+invincibility frames	a moment of being untouchable during the dodge roll
+invincibility frames	a brief blinking immunity after getting hit
+invincibility frames	a window where attacks pass through me
+invincibility frames	temporary no damage time so enemies can't chain hits
+hitbox	the area where attacks register because it feels unfair
+hitbox	why my sword visibly misses but still counts
+hitbox	the invisible collision shape around the boss
+hitbox	shots that pass through the head without registering
+game juice	satisfying squash bounce and particles to every action
+game juice	more punchy flair so it feels great to play
+game juice	explosions of feedback and sound on every pickup
+game juice	that crunchy delightful polish to the clicking
+fog of war	darkness over parts of the map you haven't explored
+fog of war	hidden enemy positions unless your units can see them
+fog of war	the strategy game shroud that reveals as you scout
+fog of war	limited vision so players don't know what's out there
+level of detail	simpler models for things that are far away
+level of detail	lower poly swaps as objects get distant to save fps
+level of detail	cheaper versions of meshes you can barely see
+level of detail	the distance based quality drop for trees and buildings
+object pooling	reusing bullets instead of creating and destroying them
+object pooling	a stash of pre-made enemies we recycle
+object pooling	the trick to stop stutter from constant spawning
+object pooling	a reserve of inactive copies ready to be reactivated
+lag compensation	server rewinding to where targets were when i shot
+lag compensation	fairness for high ping players so their hits register
+lag compensation	netcode that accounts for delay when judging shots
+lag compensation	a history of positions to check hits back in time
+client-side prediction	moving my character instantly before the server agrees
+client-side prediction	local guessing so online controls don't feel delayed
+client-side prediction	the netcode trick where your machine acts first then corrects
+client-side prediction	immediate response to keypresses in multiplayer despite ping
+navmesh	a walkable area map so enemies can pathfind
+navmesh	the invisible floor data that npcs use to get around
+navmesh	a navigation surface so monsters stop walking into walls
+navmesh	a polygon layout of where characters can go
+procedural generation	algorithms that build new levels every run
+procedural generation	random but sensible maps made by code
+procedural generation	infinite worlds created from a seed like minecraft
+procedural generation	automatic dungeon layouts instead of hand placing everything
+permadeath	a mode where dying deletes your character forever
+permadeath	no respawns so one mistake ends the whole run
+permadeath	the hardcore rule that death is final
+permadeath	roguelike stakes where you lose everything and start over
+cooldown	a wait time before the ability can be used again
+cooldown	a recharge delay on the dash
+cooldown	a timer on that spell so it can't be spammed
+cooldown	a greyed out countdown after using the ultimate
+aggro range	how far away enemies notice and start chasing me
+aggro range	the mobs attacking from across the whole map
+aggro range	the distance at which guards turn hostile
+aggro range	monsters ignoring me even when i'm right beside them
+parry window	a short timing opportunity to deflect attacks
+parry window	a few frames where blocking perfectly counters the hit
+parry window	a well timed reflect like in sekiro
+parry window	a moment when tapping guard staggers the enemy
+stick dead zone	a buffer so tiny joystick wobbles are ignored
+stick dead zone	a setting against my controller drifting on its own
+stick dead zone	a center area where thumbstick movement does nothing
+stick dead zone	an adjustable threshold before the analog input registers
+animation canceling	the ability to interrupt a swing with a dodge
+animation canceling	cutting recovery short so combos flow faster
+animation canceling	a way to break out of the reload early
+animation canceling	a skip past the end of moves by pressing something else
+camera smoothing	a gentle lag so the view follows without jerking
+camera smoothing	softer lerped tracking behind the player
+camera smoothing	less jittery motion when the viewpoint moves
+camera smoothing	easing on the follow cam so it isn't nauseating
+telegraphing	clear warning signs before the boss attacks
+telegraphing	a visible wind up so players can react
+telegraphing	red circles on the floor where the blast will land
+telegraphing	hints that reveal what the enemy is about to do
+difficulty curve	the sudden brutal spike in level three
+difficulty curve	how the game goes from boringly easy to impossible
+difficulty curve	the pacing of challenge as players progress
+difficulty curve	the ramp so newcomers aren't crushed early
+skill tree	branching upgrades you unlock with points
+skill tree	a web of abilities so people can build their class
+skill tree	a talent chart where each perk leads to the next
+skill tree	a progression map of powers to choose between
+vertical slice	one polished level showing everything the final game will be
+vertical slice	a small but complete demo across art audio and gameplay
+vertical slice	a finished quality chunk to pitch to publishers
+vertical slice	a thin end to end sample of the real experience
+greyboxing	plain untextured blocks to rough out the level
+greyboxing	simple cubes to test layout before making art
+greyboxing	placeholder geometry to check the space plays well
+greyboxing	the ugly box version of maps first
+soft lock	the spot where you're stuck but the game hasn't crashed
+soft lock	a state where progress is impossible unless you restart
+soft lock	falling into a pit with no way out or death
+soft lock	the quest that can never be finished after that choice
+fast travel	a way to teleport between places you've visited
+fast travel	warp points on the map to skip the walking
+fast travel	instant hops between towns
+fast travel	bonfire style jumping across the world
+input lag	the delay between pressing a button and seeing it happen
+input lag	controls that feel mushy and late
+input lag	the sluggish response on my mouse clicks
+input lag	why my jump comes out a beat behind
+frame pacing	the uneven stutter even though fps looks high
+frame pacing	the hitchy feeling when images arrive at irregular moments
+frame pacing	that judder where motion hitches every so often
+frame pacing	the choppy delivery despite a steady sixty counter
+variable jump height	a short hop on tap and higher leap when held
+variable jump height	different leap sizes depending on how long you press
+variable jump height	control over how high you go by holding the button
+variable jump height	a cut to upward speed when the key is released
+ledge grab	the ability to catch the edge and pull yourself up
+ledge grab	hanging onto platforms when you barely miss the jump
+ledge grab	a mantle move for climbing over the lip
+ledge grab	auto clinging to cliff edges like tomb raider
+enemy flanking	baddies that circle around and hit you from the side
+enemy flanking	smarter soldiers who sneak behind while others shoot
+enemy flanking	tactics where foes split up to surround the player
+enemy flanking	side attacks so hiding behind one cover isn't safe
+checkpoint	a save spot so you don't restart the whole level
+checkpoint	a flag that respawns you partway through
+checkpoint	auto saving right before the boss fight
+checkpoint	a mid stage point to come back to after dying

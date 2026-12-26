@@ -1,0 +1,5 @@
+fonttools
+brotli
+numpy
+uharfbuzz
+playwright   # only for tests/page.py; then run: playwright install chromium firefox

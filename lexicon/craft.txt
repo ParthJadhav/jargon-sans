@@ -1,0 +1,198 @@
+refactor | n | do ___ | cleaning up the messy code without changing what it does
+duplication | m | remove ___ | the same code copied and pasted in many places
+separation of concerns | m | improve ___ | keeping each part of the code doing only its own job instead of everything mixed together
+dependency injection | m | use ___ | passing in the things a function needs from outside instead of it creating them itself
+single source of truth | n | create ___ | one place where the data lives that everything else reads from
+magic number | n | remove ___ | random numbers in the code with no name or explanation
+edge case | n | handle ___ | weird rare situations that people forget about, like empty or huge input
+happy path | n | test ___ | the normal way when everything goes right with no errors
+regression | n | fix ___ | something that used to work and broke after a recent change
+regression test | n | add ___ | a test that makes sure a bug we fixed never comes back
+unit test | n | write ___ | a small test that checks one function by itself
+integration test | n | write ___ | a test that checks that several parts work together properly
+end-to-end test | n | write ___ | a test that opens the real app and clicks through it like a user would
+smoke test | n | run ___ | a quick check that the main things work and nothing is on fire
+flaky test | n | fix ___ | a test that sometimes passes and sometimes fails for no reason
+mock | n | use ___ | a fake version of a service used only for testing
+minimal reproduction | n | make ___ | the smallest piece of code that still shows the bug
+root cause | n | find ___ | the real reason behind the problem and not just the symptom
+stack trace | n | read ___ | the long list of lines that shows where the error came from
+breakpoint debugging | m | use ___ | pausing the code on a line to look at the values
+observability | m | add ___ | being able to see what is going on inside the app when it runs live
+technical debt | m | pay down ___ | the quick hacks and shortcuts we took that slow us down now
+dead code | m | remove ___ | code that is never used anymore
+boilerplate | m | remove ___ | the same setup code you have to write every single time
+scaffold | n | create ___ | the basic folder structure and starter files for a new project
+prototype | n | build ___ | a quick rough version just to see if the idea works
+MVP | n | build ___ | the smallest first version we can release that people can actually use
+scope creep | m | avoid ___ | the project growing and growing because we keep adding extra things
+bikeshedding | m | avoid ___ | arguing forever about tiny details that don't matter
+yak shaving | m | avoid ___ | having to do ten other little tasks before you can do the actual task
+spaghetti code | m | untangle ___ | code that is so tangled up that nobody can follow it
+microservices | m | use ___ | splitting the app into many small separate programs that talk to each other
+monolith | n | build ___ | one big app where everything lives together in the same program
+monorepo | n | use ___ | keeping all the projects in one single repository
+pure function | n | use ___ | a function that always gives the same output for the same input and touches nothing else
+side effect | n | remove ___ | a function changing other stuff outside of itself that you didn't expect
+immutability | m | use ___ | data that can't be changed after you make it, you make a new copy instead
+type safety | m | add ___ | the editor telling you when you pass the wrong kind of value before you run it
+linter | n | add ___ | a tool that points out bad style and silly mistakes in the code automatically
+formatter | n | add ___ | a tool that fixes the spaces and indentation so all the code looks the same
+code review | n | do ___ | another person looking over the changes before they go in
+continuous integration | m | set up ___ | the tests running automatically every time somebody pushes code
+continuous deployment | m | set up ___ | the site updating itself automatically when the code is merged
+hotfix | n | ship ___ | an urgent small fix that goes straight to the live site
+postmortem | n | write ___ | a write up after an outage about what went wrong and how to stop it happening again
+backward compatibility | m | keep ___ | the new version still working with the old data and old apps
+breaking change | n | avoid ___ | an update that makes other people's code stop working
+minimal diff | n | make ___ | changing as few lines as possible and leaving everything else alone
+version pinning | m | use ___ | locking a package to an exact version so it doesn't update on its own
+polyfill | n | add ___ | extra code that makes new features work in old browsers
+abstraction | n | create ___ | wrapping the complicated stuff so you can use it without knowing the details
+over-engineering | m | avoid ___ | making things way more complicated than they need to be
+off-by-one error | n | fix ___ | the loop going one too far or stopping one too early
+infinite loop | n | fix ___ | code that keeps running and never stops
+null check | n | add ___ | making sure the value actually exists before using it
+early return | n | use ___ | leaving the function right away when something is wrong instead of nesting lots of ifs
+tight coupling | m | reduce ___ | parts of the code so connected that changing one breaks the other
+naming convention | n | follow ___ | everyone agreeing to name files and variables in the same way
+test coverage | m | increase ___ | how much of the code is checked by tests
+benchmark | n | run ___ | measuring how fast it runs so we can compare before and after
+bottleneck | n | find ___ | the slowest part that is holding everything else up
+changelog | n | write ___ | a list of what is new in each version
+semantic versioning | m | use ___ | numbers like 2.1.0 where each part says how big the change is
+README | n | write ___ | the first page of a project that explains what it is and how to run it
+docstring | n | write ___ | a short note at the top of a function that says what it does
+pre-commit hook | n | add ___ | checks that run by themselves right before you save your changes to git
+pull request | n | open ___ | asking others to look at your changes before they go in
+feature branch | n | use ___ | working on a separate copy so the main version is not touched
+merge conflict | n | fix ___ | git does not know which of two edits of the same line to keep
+git revert | n | do ___ | undoing one earlier change without losing what came after
+git bisect | m | use ___ | trying versions halfway back again and again to find which change broke it
+atomic commits | m | use ___ | saving your work in small steps that each do one thing
+hot reload | m | add ___ | the page updates by itself as soon as you save the file
+reusable component | n | make ___ | build the card once and use it everywhere
+helper function | n | add ___ | pulling the repeated lines into one small named piece
+config file | n | use ___ | all the settings in one place outside the code
+enum | n | use ___ | a fixed list of allowed values instead of free text
+finite state machine | n | use ___ | it is always in exactly one mode, like idle or running, with rules for switching
+observer pattern | n | use ___ | things sign up to be told when something changes
+singleton | n | use ___ | making sure there is only ever one of it
+error handling | m | add ___ | dealing with things going wrong instead of just crashing
+error boundary | n | add ___ | if one part of the page breaks the rest keeps working
+friendly error message | n | show ___ | telling people in normal words what went wrong instead of a code
+fallback | n | add ___ | something else to use when the first choice does not work
+default value | n | add ___ | what is filled in when nobody chose anything
+profiling | m | do ___ | measuring which part of the code takes the most time
+debug logging | m | add ___ | printing what happens at every step so we can see where it goes wrong
+snapshot test | n | write ___ | saving what the output looks like and failing when it changes
+visual regression test | n | add ___ | comparing screenshots to catch when the look of a page changed by accident
+property-based test | n | write ___ | throwing lots of random inputs at it and checking a rule always holds
+test fixture | n | add ___ | ready made sample data that the tests start from
+test-driven development | m | use ___ | writing the check first and then the code that makes it pass
+code smell | n | fix ___ | nothing is broken but something about the code looks wrong
+god object | n | split up ___ | one enormous file or class that does everything
+circular dependency | n | fix ___ | two files that each need the other one first
+event listener | n | add ___ | code that waits for a click or a key and then runs
+asynchronous code | m | use ___ | not freezing everything while waiting for something slow
+debugging session | n | do ___ | going through the code step by step to find what is wrong
+user story | n | write ___ | as a customer I want this so that I can do that
+backlog | n | keep ___ | the list of things we want to do later
+roadmap | n | write ___ | the plan of what gets built in which month
+proof of concept | n | build ___ | a rough quick version just to see if the idea can work
+dogfooding | m | do ___ | using our own product every day ourselves to find the problems
+deprecation | n | plan ___ | warning people that something will be taken away before taking it away
+lockfile | n | commit ___ | a file that remembers the exact version of every package so everyone gets the same
+dependency audit | n | run ___ | checking whether the packages we use have known security holes
+dependency bloat | m | reduce ___ | pulling in a giant library for one tiny thing
+command-line interface | n | build ___ | using it by typing commands in the terminal
+regular expression | n | use ___ | a pattern for finding text that looks a certain way, like an email
+static analysis | m | use ___ | a tool that finds bugs by reading the code without running it
+pair programming | m | do ___ | two people working on the same code together
+rubber duck debugging | m | try ___ | explaining the problem out loud to find the answer yourself
+design pattern | n | use ___ | a well known way to solve a problem that keeps coming up
+data structure | n | choose ___ | how the information is organised in memory
+time complexity | m | reduce ___ | how much slower it gets when there is more data
+hash map | n | use ___ | looking something up right away by its name instead of going through the whole list
+recursion | m | use ___ | a function that calls itself for the smaller piece
+heisenbug | n | fix ___ | a bug that vanishes as soon as you try to look at it
+low-hanging fruit | m | do ___ | the easy wins that give the most for the least work
+definition of done | n | write ___ | what has to be true before we call it finished
+rollout plan | n | write ___ | who gets the change first, and when everyone else does
+open source license | n | add ___ | the text that says what others may do with your code
+naming collision | n | fix ___ | two different things have the same name and get mixed up
+git stash | m | use ___ | putting my unfinished changes aside for a moment to get them back later
+git blame | m | run ___ | finding out who wrote this line and when
+cherry-pick | n | do ___ | taking just this one change from the other branch and nothing else
+rebase | n | do ___ | putting my work on top of the newest version of everybody else's
+squash merge | n | do ___ | turning my twenty tiny saves into one before it goes to the main branch
+gitignore entry | n | add ___ | making git stop looking at certain files so they never get uploaded
+release tag | n | create ___ | marking this exact state of the code as version 2.0
+branch protection | m | enable ___ | nobody can change the main version directly without a check
+bug report | n | write ___ | writing down what went wrong, what I expected and how to make it happen again
+triage | n | do ___ | going through all open problems and deciding which ones matter most
+fuzz testing | m | use ___ | throwing random garbage at the program to see if it crashes
+watch mode | n | use ___ | the tests run again by themselves every time I save
+parameterized test | n | write ___ | one test that runs again and again with a list of different values
+parallelization | m | use ___ | doing all of them at the same time instead of one after the other
+request cancellation | m | add ___ | when somebody types something new, the old question to the server is dropped
+callback | n | use ___ | giving a function that is called when the other thing is done
+inheritance | m | use ___ | cats and dogs both get everything that an animal has
+interface | n | define ___ | a list of what every version must be able to do, without saying how
+factory pattern | n | use ___ | one place that decides which kind of object to make
+adapter pattern | n | use ___ | a small piece in between that makes two things fit that do not match
+model-view-controller | m | use ___ | splitting it into the data, the screen and the part in between
+code comment | n | add ___ | a short note next to a difficult line that explains why it is there
+syntax error | n | fix ___ | a missing bracket or comma somewhere, so it does not even start
+floating-point error | n | fix ___ | 0.1 plus 0.2 gives 0.30000000000000004
+character encoding bug | n | fix ___ | strange signs show up instead of letters like é or ü
+dependency conflict | n | fix ___ | two packages each want a different version of the same thing
+virtual environment | n | use ___ | keeping the packages of this project apart from all my other projects
+setup script | n | write ___ | one command that installs everything a new person needs
+dev container | n | add ___ | everybody on the team works in exactly the same ready made environment
+codemod | n | write ___ | a script that makes the same change in hundreds of files
+binary search | n | use ___ | finding something in a sorted list by always looking at the middle and throwing away half
+brute-force approach | n | use ___ | simply trying every possible combination until one works
+heuristic | n | use ___ | a rule of thumb that is right most of the time and much quicker
+trade-off analysis | n | do ___ | what speaks for and against each option, next to each other
+decision record | n | write ___ | a short note about what we chose and why, so nobody asks again in a year
+sequence diagram | n | draw ___ | a drawing of who sends what to whom, in order from top to bottom
+architecture diagram | n | draw ___ | a picture of all parts of the system and how they are connected
+entity-relationship diagram | n | draw ___ | a drawing of all tables in the database and the lines between them
+sprint | n | plan ___ | choosing what we get done in the next two weeks
+standup | n | hold ___ | a very short meeting every morning where everyone says what they are doing
+retrospective | n | hold ___ | talking as a team about what went well and what did not after some weeks
+timebox | n | set ___ | stopping after two hours, whether it is finished or not
+story points | m | use ___ | guessing how big a task is with numbers like 1, 2, 3, 5, 8 instead of hours
+impact-effort matrix | n | draw ___ | sorting ideas by how useful they are and how much work they take
+north star metric | n | choose ___ | the one number that tells us whether we are doing well
+elevator pitch | n | write ___ | explaining the whole idea in half a minute so anybody gets it
+user journey map | n | draw ___ | every step a customer goes through, from hearing about us to paying
+user interview | n | do ___ | asking a few real customers about their day and their problems
+usability test | n | run ___ | watching somebody who has never seen the app try to use it
+competitor analysis | n | do ___ | looking at who else does this and what they do better or worse
+value proposition | n | write ___ | one sentence that says why somebody should choose us
+tagline | n | write ___ | a short catchy line that goes under the logo
+microcopy | m | improve ___ | the tiny texts on buttons, in empty boxes and in errors
+brand guidelines | m | write ___ | a document with our colours, fonts and how the logo may be used
+mood board | n | make ___ | a collage of pictures and colours that show the feeling we want
+storyboard | n | draw ___ | little drawings of every scene in order before we film or build it
+bus factor | n | improve ___ | only one person knows how this works, and we are lost if they leave
+vendor lock-in | m | avoid ___ | being stuck with one company because moving away would be too much work
+premature optimization | m | avoid ___ | making things fast that nobody ever found slow
+analysis paralysis | m | avoid ___ | comparing options forever and never deciding
+strangler fig pattern | n | use ___ | replacing the old system piece by piece while it keeps running
+graceful shutdown | m | add ___ | finishing what it is doing before the program closes
+feature parity | m | reach ___ | the new app must be able to do everything the old one could
+cross-platform support | m | add ___ | it has to run on windows, mac and linux
+cross-browser compatibility | m | improve ___ | it looks right in chrome but broken in safari and firefox
+auto-updater | n | add ___ | the program gets the new version by itself
+system tray icon | n | add ___ | a tiny picture next to the clock that keeps the program running in the background
+browser extension | n | build ___ | a little extra for chrome that changes or adds something on the sites I visit
+macro | n | record ___ | recording clicks and keys once and playing them again with one key
+template | n | make ___ | a ready made starting file with the blanks to fill in
+checklist | n | write ___ | a list of steps to tick off so nothing gets forgotten
+rewrite | n | do ___ | throwing the old code away and starting again from zero
+code ownership | m | define ___ | deciding which person or team takes care of which part of the code
+documentation | m | write ___ | explaining somewhere how all of this works so others can use it
+input validation | m | add ___ | refusing nonsense like a negative age before the program uses it

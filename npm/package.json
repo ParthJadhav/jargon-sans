@@ -1,0 +1,15 @@
+{
+  "name": "jargon-sans",
+  "version": "0.1.0",
+  "description": "A variable OpenType font that renders plain English as software and AI terms.",
+  "license": "OFL-1.1",
+  "author": "Parth Jadhav",
+  "repository": {"type":"git","url":"git+https://github.com/ParthJadhav/jargon-sans.git","directory":"npm"},
+  "homepage": "https://www.parthjadhav.com/jargon-sans",
+  "keywords": ["font","variable-font","opentype","woff2","typography","ai","prompting"],
+  "main": "./index.css",
+  "style": "./index.css",
+  "sideEffects": ["*.css"],
+  "files": ["index.css","JargonSans.woff2","OFL.txt"],
+  "publishConfig": {"access":"public"}
+}

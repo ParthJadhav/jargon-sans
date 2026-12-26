@@ -1,0 +1,338 @@
+# term | kind (n count, m mass, a adjective) | carrier sentence | what it means
+toast | n | add ___ | a brief message that appears in a corner and then disappears by itself
+modal | n | add ___ | a window that opens on top of the page and blocks everything behind it until you close it
+backdrop | n | add ___ | the dark see-through layer behind a popup that dims the rest of the page
+skeleton loader | n | add ___ | grey placeholder shapes shown where content will be while it loads
+spinner | n | add ___ | a little circle that goes round and round while something is loading
+progress bar | n | add ___ | a bar that fills up to show how far along something is
+optimistic update | n | use ___ | showing the change on screen instantly before the server has confirmed it
+debounce | n | add ___ | waiting until the user stops typing or clicking before doing the thing once
+throttle | n | add ___ | limiting something so it runs at most once every so often even if triggered constantly
+lazy loading | m | add ___ | only loading images or content when the user scrolls near them
+infinite scroll | m | add ___ | more items load automatically as you reach the bottom of the page
+pagination | m | add ___ | splitting a long list into numbered pages with next and previous buttons
+virtualized list | n | use ___ | a very long list that only draws the rows you can currently see on screen
+sticky header | n | add ___ | a top bar that stays in place at the top of the screen when you scroll down
+breadcrumbs | m | add ___ | the little trail of links at the top that shows where you are in the site
+hamburger menu | n | add ___ | the three horizontal lines icon that opens the navigation
+kebab menu | n | add ___ | the three vertical dots button that opens more options
+carousel | n | add ___ | a row of images or cards you swipe or click through sideways one at a time
+accordion | n | add ___ | a list of headings that expand to show their content when you click them and collapse again
+tooltip | n | add ___ | a small text hint that appears when you hover the mouse over something
+popover | n | add ___ | a small floating panel that opens next to the button you clicked
+dropdown | n | add ___ | a list of options that opens underneath when you click it so you can pick one
+autocomplete | m | add ___ | suggestions that appear under the text box while you are typing
+command palette | n | add ___ | a search box you open with a keyboard shortcut to jump to any action or page
+context menu | n | add ___ | the menu that shows up when you right click on something
+hover state | n | add ___ | how a button changes its look when the mouse is over it
+focus ring | n | add ___ | the outline around a button or field when you tab to it with the keyboard
+empty state | n | design ___ | what the screen shows when there is nothing there yet, no data or items
+hero section | n | design ___ | the big area at the very top of a landing page with the headline and main button
+call to action | n | add ___ | the main button you want people to click, like sign up or buy now
+whitespace | m | add ___ | more empty room and breathing space between and around things on the page
+line height | m | increase ___ | the vertical space between lines of text
+letter spacing | m | adjust ___ | the gap between each letter in the text
+visual hierarchy | m | fix ___ | making the important things stand out so you know what to look at first
+drop shadow | n | add ___ | a soft dark blur underneath a card so it looks like it is floating
+border radius | m | add ___ | how round the corners of a box or button are
+gradient | n | add ___ | one color smoothly fading into another color
+z-index | m | fix ___ | which element sits on top when things overlap each other
+layout shift | m | fix ___ | the page jumping around while images and stuff load in
+responsive layout | n | make ___ | a layout that adapts itself to phones, tablets and big screens
+breakpoint | n | add ___ | the screen width where the layout switches from desktop to mobile
+dark mode | m | add ___ | a version of the app with a black background and light text for night
+badge | n | add ___ | the little red dot or number on an icon that shows how many unread things there are
+chip | n | use ___ | small rounded pill shaped labels you can click or remove, used for tags and filters
+toggle switch | n | add ___ | a little on and off slider you flip for a setting
+segmented control | n | use ___ | a row of connected buttons where only one can be selected at a time
+stepper | n | add ___ | plus and minus buttons for changing a number up or down
+wizard | n | build ___ | a long form split into several steps with next and back buttons
+drawer | n | add ___ | a panel that slides in from the side of the screen
+bottom sheet | n | add ___ | a panel that slides up from the bottom of the phone screen
+masonry layout | n | use ___ | a grid like Pinterest where the cards have different heights and fit together
+bento grid | n | use ___ | a layout of different sized boxes fitted together in a neat grid like a lunch box
+parallax | m | add ___ | the background moving slower than the front when you scroll so it feels deep
+easing | m | add ___ | making an animation start slow and end slow so it doesn't feel robotic
+stagger | n | add ___ | list items animating in one after another with a small delay between each
+spring animation | n | use ___ | movement that overshoots a little and bounces back into place
+microinteraction | n | add ___ | tiny satisfying animations when you click or tap or like something
+glassmorphism | m | use ___ | the frosted blurry see through glass look
+inline validation | m | add ___ | showing the error right next to the field while the person fills the form
+placeholder | n | add ___ | the light grey example text inside an empty input box that goes away when you type
+truncation | m | add ___ | cutting off long text and putting three dots at the end
+marquee | n | add ___ | text that scrolls sideways across the screen on its own forever
+favicon | n | add ___ | the tiny icon that shows in the browser tab
+deep link | n | add ___ | a url that opens a specific screen or item directly instead of the home page
+lightbox | n | add ___ | clicking a picture to make it open big on a dark background
+floating action button | n | add ___ | the round button that stays in the bottom right corner of the screen
+scroll snapping | m | add ___ | scrolling that locks onto each section instead of stopping halfway
+alt text | m | add ___ | a written description of a picture for blind people
+color contrast | m | fix ___ | text that is hard to read because its color is too close to the background
+flash of unstyled content | n | fix ___ | the page looking ugly and plain for a split second before the design loads
+splash screen | n | add ___ | the screen with the logo that shows while the app is opening
+onboarding flow | n | build ___ | the first few screens that show a new user how the app works
+undo affordance | n | add ___ | a way for people to take back what they just did if it was a mistake
+confirmation dialog | n | add ___ | an are you sure question before something gets deleted
+haptic feedback | m | add ___ | the phone giving a little buzz or vibration when you tap something
+pull to refresh | m | add ___ | dragging the screen down with your finger to reload it
+drag handle | n | add ___ | the little dots or lines you grab to move an item in a list
+drop zone | n | add ___ | a box where you can drag files into to upload them
+rich text editor | n | add ___ | a writing box with bold, italic, headings and lists buttons
+aspect ratio | n | keep ___ | the shape of a picture, width compared to height, so it doesn't get stretched or squished
+monospace font | n | use ___ | a font where every letter takes up the same width like in code
+sidebar | n | add ___ | the column of links down the left side of the app
+tabs | m | add ___ | buttons across the top that switch between different sections without leaving the page
+date picker | n | add ___ | a little calendar that opens so you can click the day instead of typing it
+color picker | n | add ___ | a palette you click or drag in to choose any color
+range slider | n | add ___ | a handle you drag along a line to pick a number or a minimum and maximum
+star rating | n | add ___ | people click one to five stars to say how good something is
+combobox | n | use ___ | a pick list you can also type in to narrow it down
+radio buttons | m | use ___ | round options where only one can be chosen at a time
+multi-select | n | add ___ | a field where you can pick several options at once
+tag input | n | add ___ | type a word, press enter, and it turns into a little removable label
+input mask | n | add ___ | the field puts in the dashes, slashes or brackets for you as you type a phone or card number
+password visibility toggle | n | add ___ | the little eye you click to see the password you typed
+password strength meter | n | add ___ | a bar that says weak or strong while you choose a password
+character counter | n | add ___ | shows how many letters you have left while you type
+avatar | n | add ___ | the small round profile picture next to someone's name
+data table | n | use ___ | rows and columns of records you can sort and filter
+sortable columns | m | add ___ | click the title of a column to put the rows in order by it
+faceted search | m | add ___ | narrowing results with checkboxes for size, color, price and so on
+mega menu | n | add ___ | a huge panel of links that opens from the top navigation
+bottom navigation | m | add ___ | a row of icons along the bottom of a phone app to switch between main screens
+split pane | n | add ___ | two areas side by side with a bar you drag to make one bigger
+kanban board | n | build ___ | cards you move between columns like to do, doing and done
+calendar view | n | add ___ | seeing events laid out on a month or week grid
+timeline | n | add ___ | events laid out in order along a line
+tree view | n | add ___ | folders inside folders that you can open and close
+image cropper | n | add ___ | choose which part of the photo to keep before it is uploaded
+before-and-after slider | n | add ___ | drag a line across a picture to compare the old one with the new one
+typewriter effect | n | add ___ | text that appears one letter at a time as if someone is typing it
+confetti | m | add ___ | colorful bits of paper bursting across the screen to celebrate
+page transition | n | add ___ | a smooth animation when going from one page to the next
+shared element transition | n | use ___ | the picture you click grows and flies into its place on the next screen
+scroll reveal | n | add ___ | things fade or slide in as you scroll down to them
+crossfade | n | add ___ | one picture melts into the next
+ripple effect | n | add ___ | a circle spreading out from where you tapped
+disabled state | n | add ___ | a button that is greyed out and can't be clicked until everything is filled in
+loading state | n | add ___ | the button or page shows that it is busy so people don't click twice
+error state | n | design ___ | what the screen shows when something went wrong, with a way to try again
+notification badge | n | add ___ | the small red dot with a number on an icon that says there is something new
+push notification | n | send ___ | a message that pops up on someone's phone even when the app is closed
+announcement banner | n | add ___ | a strip across the top of the site for news or a sale, with an x to close it
+cookie consent banner | n | add ___ | the bar that asks visitors to accept or refuse tracking
+product tour | n | add ___ | bubbles that point at the buttons one after another and explain them to a new user
+multi-step form | n | use ___ | a long form broken into several short screens
+testimonials section | n | add ___ | quotes from happy customers with their names and faces
+social proof | m | add ___ | showing logos, reviews or how many people already use it so visitors trust it
+FAQ section | n | add ___ | common questions with their answers near the bottom of the page
+pricing table | n | add ___ | the plans side by side with what each one costs and includes
+custom cursor | n | add ___ | replacing the normal mouse arrow with your own picture or shape
+neumorphism | m | use ___ | soft puffy buttons that look pressed out of the background
+skeuomorphism | m | use ___ | making things on screen look like real objects, leather, paper, knobs
+grain texture | n | add ___ | a faint speckled film noise over the background
+glow effect | n | add ___ | soft light shining around the edges like neon
+gradient text | m | use ___ | letters filled with colors that blend into each other
+color palette | n | choose ___ | the small set of colors that go together and are used everywhere
+design system | n | build ___ | one shared set of buttons, colors and rules so every screen looks like the same product
+design tokens | m | use ___ | keeping colors, sizes and spacing in named values so changing one changes it everywhere
+type scale | n | use ___ | a fixed set of text sizes that step up evenly from small text to big headings
+font pairing | n | choose ___ | two typefaces that look good together, one for headings and one for text
+justified text | m | use ___ | both edges of the paragraph are straight like in a newspaper
+horizontal scroll | m | fix ___ | the page can be pushed sideways because something is too wide
+scroll progress bar | n | add ___ | a thin line at the top that fills up as you read down the page
+back-to-top button | n | add ___ | an arrow that appears after scrolling and takes you up to the start again
+anchor link | n | add ___ | clicking it jumps to a section further down the same page
+table of contents | n | add ___ | a list of the headings that lets you jump to each part
+sticky footer | n | add ___ | the bar at the bottom stays at the bottom even when the page is short
+keyboard shortcut | n | add ___ | pressing a key combination to do something without the mouse
+keyboard navigation | m | add ___ | getting around and pressing everything with tab, arrows and enter, no mouse
+screen reader support | m | add ___ | blind people's software can read out what every button and picture is
+reduced motion | m | respect ___ | turning the animations off for people who get dizzy from them
+touch target | n | enlarge ___ | how big the area is that a finger can hit
+swipe gesture | n | add ___ | sliding a finger across an item to delete or archive it
+long press | n | add ___ | holding your finger down on something to get more options
+pinch to zoom | m | add ___ | two fingers apart to make the picture bigger
+drag and drop | m | add ___ | grab something with the mouse and let go of it somewhere else
+drag to reorder | m | add ___ | moving the rows up and down by hand to put them in the order you like
+inline editing | m | add ___ | click right on the text to change it there, no separate edit page
+autosave | m | add ___ | your work is kept every few seconds without pressing a button
+unsaved changes warning | n | add ___ | asks if you are sure when you leave with work you have not kept
+copy button | n | add ___ | one click puts the code or link on your clipboard
+share sheet | n | open ___ | the phone's own panel for sending something to another app or a friend
+QR code | n | add ___ | a square pattern you point a phone camera at to open a link
+relative timestamps | m | use ___ | saying 5 minutes ago or yesterday instead of the full date
+syntax highlighting | m | add ___ | code shown with different colors for different parts
+diff view | n | add ___ | what was removed in red and what was added in green, side by side
+sparkline | n | add ___ | a tiny line graph with no axes that fits next to a number
+bar chart | n | add ___ | columns of different heights to compare amounts
+pie chart | n | add ___ | a circle cut in slices to show what share each part has
+donut chart | n | add ___ | a ring cut in slices with a number in the middle
+line chart | n | add ___ | a line going up and down to show how a number changes over time
+heatmap | n | add ___ | squares that get darker where there is more activity
+dashboard | n | build ___ | one screen with all the important numbers and graphs together
+stat card | n | add ___ | a box with one big number and whether it went up or down
+marker clustering | m | add ___ | pins on a map that are close together merge into one circle with a count
+presence indicator | n | add ___ | a green dot that shows who is online right now
+typing indicator | n | add ___ | three bouncing dots while the other person is writing
+read receipts | m | add ___ | little check marks that show the other person has seen your message
+emoji reactions | m | add ___ | react to a message with a heart or thumbs up instead of writing back
+threaded comments | m | add ___ | replies are grouped under the message they answer
+mentions | m | add ___ | type @ and a name so that person gets notified
+activity feed | n | add ___ | a running list of what everyone did recently
+picture-in-picture | m | add ___ | the video keeps playing in a small floating window while you do something else
+wireframe | n | make ___ | a plain sketch of the screen with boxes and no colors or pictures
+mockup | n | make ___ | a finished looking picture of the screen before anything is built
+above the fold | m | move it ___ | the part of the page people see before they scroll
+ghost button | n | use ___ | a button with only an outline and no fill
+print stylesheet | n | add ___ | how the page should look on paper, without menus and buttons
+right-to-left layout | n | add ___ | mirroring the whole page for arabic or hebrew
+internationalization | m | add ___ | getting the app ready to be shown in many languages
+mobile-first design | m | use ___ | designing for the phone before making it wider for computers
+bulk actions | m | add ___ | tick several rows and delete or move them all at once
+search bar | n | add ___ | a box at the top where you type to find things on the site
+saved filters | m | add ___ | keep a set of search choices so you don't have to pick them again
+marquee selection | m | add ___ | drag a rectangle around several things to pick them all
+infinite canvas | n | use ___ | a board with no edges you can pan and zoom around on
+snap to grid | m | add ___ | things you drag jump neatly into lined up positions
+autofocus | m | use ___ | the typing cursor is already in the box when the page opens
+avatar stack | n | add ___ | small round profile pictures overlapping in a row to show who is in it
+one-time code input | n | add ___ | separate little boxes for every digit of a login code that jump to the next one as you type
+object-fit: cover | m | use ___ | the photo fills its box and the edges are cut off instead of the photo being stretched
+thumbnail | n | add ___ | a small version of a big picture that loads quickly in a list
+safe area | n | respect ___ | keeping buttons and text away from the phone's notch and rounded corners
+zebra striping | m | add ___ | every other row of the table has a slightly darker background
+pill button | n | use ___ | a button whose ends are completely round
+split button | n | add ___ | a button with a small arrow on its side that opens more choices
+floating label | n | use ___ | the hint inside the box slides up and stays small above it when you start typing
+helper text | m | add ___ | a small grey line under a field that explains what to type
+required field marker | n | add ___ | a little red star next to the boxes that you have to fill in
+validation summary | n | add ___ | a list at the top of the form with everything that still has to be fixed
+quantity stepper | n | add ___ | a plus and a minus button around a number to choose how many
+master-detail layout | n | use ___ | a list on the left and the details of whatever you clicked on the right
+collapsible sidebar | n | add ___ | the menu at the side can shrink to just icons to make room
+word cloud | n | add ___ | a picture of words where the ones used most are the biggest
+gauge chart | n | add ___ | a half circle like a speedometer with a needle that shows how high the value is
+radar chart | n | add ___ | a spider web shape that compares someone on several skills at once
+scatter plot | n | add ___ | one dot for every item, placed by two numbers, to see if they go together
+histogram | n | add ___ | bars that show how many values fall into each range
+stacked bar chart | n | add ___ | bars made of coloured pieces that show what the total consists of
+treemap | n | add ___ | a big rectangle filled with smaller ones, sized by how much each takes
+Sankey diagram | n | draw ___ | wide bands that flow from left to right and show where everything goes
+Gantt chart | n | add ___ | bars on a calendar that show when each task runs and which one waits for which
+org chart | n | add ___ | boxes and lines that show who is whose boss
+flowchart | n | draw ___ | boxes with arrows that show the steps and what happens on yes or no
+mind map | n | draw ___ | an idea in the middle with branches going out to related ideas
+choropleth map | n | add ___ | a map where every country or state is darker the higher its number is
+trend line | n | add ___ | a straight line through all the dots that shows which way they go
+error bars | m | add ___ | little lines above and below each point that show how much it varies
+log scale | n | use ___ | an axis that goes 1, 10, 100, 1000 so small and huge values both fit
+dual-axis chart | n | use ___ | a graph with one scale on the left and a different one on the right
+data labels | m | add ___ | the exact numbers written right on the bars or dots
+chart legend | n | add ___ | the little key that explains which colour means what in the graph
+drill-down | n | add ___ | clicking on a total to see what it is made of, then clicking again to go deeper
+drop cap | n | add ___ | the first letter of the text is huge and several lines tall
+pull quote | n | add ___ | one strong sentence from the article repeated in big letters in the middle of it
+balanced text wrapping | m | use ___ | a heading breaks into lines of the same length instead of leaving one word alone on the last line
+optical alignment | m | use ___ | nudging something a little so it looks centered even if the numbers say it already is
+layout grid | n | use ___ | invisible columns that everything on the page lines up to
+full-bleed image | n | use ___ | a photo that goes all the way to both edges of the screen
+content max-width | n | set ___ | text stays in a comfortable column instead of stretching across a huge screen
+scrim | n | add ___ | a dark fade between a photo and the text on it so the words can be read
+duotone | n | use ___ | a photo shown in only two colours
+isometric illustration | n | add ___ | a drawing seen from above at an angle, like little 3D blocks without perspective
+flat design | m | use ___ | plain shapes and solid colours, no shadows or shine
+brutalist design | m | use ___ | raw, ugly on purpose, with big black borders and plain system fonts
+minimalist design | m | use ___ | as few things on the page as possible, only what is needed
+monochrome palette | n | use ___ | only lighter and darker versions of a single colour
+accent color | n | choose ___ | one strong colour that is used only for the most important buttons and links
+semantic colors | m | use ___ | green always means good, red always means bad, yellow always means careful
+icon set | n | use ___ | all the little pictures drawn in the same style and thickness
+vector graphic | n | use ___ | a picture that stays sharp no matter how big you make it
+pointer cursor | n | add ___ | the mouse turns into a little hand over things you can click
+scroll hijacking | m | remove ___ | the page takes over your mouse wheel and moves by itself in its own speed
+scroll restoration | m | add ___ | going back puts you at the same place in the list where you were
+scroll locking | m | add ___ | the page behind an open popup must not move when you scroll
+focus trap | n | add ___ | the tab key stays inside the open popup instead of wandering to the page behind it
+skip link | n | add ___ | a hidden link for keyboard users that jumps over the menu straight to the text
+video background | n | add ___ | a silent clip that plays in a loop behind the heading
+animated gradient | n | add ___ | background colours that slowly flow into each other all the time
+count-up animation | n | add ___ | the numbers run up quickly from zero to their value when you see them
+flip card | n | add ___ | a card that turns around when you touch it and shows its back
+time picker | n | add ___ | a little clock or list where you choose the hour and the minutes
+date range picker | n | add ___ | choosing a first and a last day on one calendar
+image preview | n | add ___ | showing the picture somebody chose before it is really sent
+signature pad | n | add ___ | a box where you sign with your finger or mouse
+audio waveform | n | add ___ | the wavy shape of the sound, so you see where it is loud
+scrubber | n | add ___ | a line with a dot you drag to jump to any moment of the video or song
+playback speed control | n | add ___ | watching the video slower or one and a half times as fast
+mini player | n | add ___ | the song keeps playing in a small bar while you look at other pages
+chat bubble | n | use ___ | every message sits in a rounded shape, mine right and theirs left
+chat widget | n | add ___ | a little button in the corner of the site where visitors can write to us
+quick replies | m | add ___ | ready answers under the message that you only have to tap
+pinned messages | m | add ___ | keeping an important message at the top of the chat for everybody
+notification center | n | add ___ | a bell that opens a list of everything that happened while you were away
+notification preferences | m | add ___ | people can choose which emails and alerts they want to get
+do not disturb mode | n | add ___ | no sounds and alerts at night or while someone is busy
+wishlist | n | add ___ | tapping a heart to keep products for later
+guest checkout | n | add ___ | buying something without having to make an account first
+order tracking | m | add ___ | customers see where their package is right now
+back-in-stock alert | n | add ___ | telling people by email as soon as a sold out product is available again
+low-stock alert | n | add ___ | telling us when there are only a few left so we can order more
+upsell | n | add ___ | offering the bigger or more expensive version right before they pay
+cross-sell | n | add ___ | showing other products that go well with the one in the cart
+product variants | m | add ___ | the same shirt in different sizes and colours on one page
+countdown timer | n | add ___ | a clock that runs down to zero until the offer or the event
+time slot picker | n | add ___ | showing which times are still free on a day and letting them take one
+language switcher | n | add ___ | a little menu to change the site between English, French and so on
+system theme | n | follow ___ | the app is light or dark depending on what the phone or laptop is set to
+dynamic type | m | support ___ | the text gets bigger when somebody has set a larger font size on their phone
+landing page | n | build ___ | a single page that explains the product and gets visitors to sign up
+coming soon page | n | add ___ | a page that says we open in a few weeks and lets people leave their email
+navbar | n | add ___ | the row at the top of the site with the logo and the links to all pages
+textarea | n | use ___ | a bigger box where you can write several lines
+divider | n | add ___ | a thin line between two parts of the page
+card layout | n | use ___ | every item sits in its own box with a picture, a title and a bit of text
+image gallery | n | add ___ | many photos next to each other in rows that you can look through
+logo wall | n | add ___ | a row with the grey logos of the companies that use us
+comparison table | n | add ___ | us and the others next to each other with check marks for what each one has
+newsletter signup | n | add ___ | a little box where people leave their email to get our news
+contact form | n | add ___ | name, email and message boxes so visitors can write to us
+age gate | n | add ___ | asking if somebody is over 18 before they may see the site
+reading time | m | show ___ | a note like 5 minutes at the top of an article so people know how long it takes
+related posts | m | add ___ | three more articles about the same thing at the bottom of each one
+match highlighting | m | add ___ | the word you searched for is yellow wherever it appears in the results
+recent searches | m | add ___ | tapping the search box shows what you looked for the last few times
+did-you-mean suggestion | n | add ___ | when nothing is found it offers the word you probably wanted to write
+voice input | m | add ___ | talking to the app instead of typing
+barcode scanner | n | add ___ | pointing the phone camera at the stripes on a product to find it
+fullscreen mode | n | add ___ | the video or game fills the whole monitor without any bars
+focus mode | n | add ___ | a button that hides everything except the text so you can read or write in peace
+version history | n | add ___ | seeing older copies of a document and going back to one of them
+suggestion mode | n | add ___ | others can propose changes in a text, shown in colour, and the author accepts or refuses them
+inline comments | m | add ___ | leaving a note at a particular word or line of the document
+live cursors | m | add ___ | seeing everybody's mouse pointer with their name move around in the same document
+range selection | m | add ___ | clicking the first one, holding shift, clicking the last one and everything between them is picked
+select-all checkbox | n | add ___ | one tick box above the list that ticks all of them
+blur-up placeholder | n | use ___ | a photo first appears very blurry and gets sharp when it has loaded
+responsive images | m | use ___ | phones get a small file of the photo and big screens a large one
+fluid typography | m | use ___ | the letters grow and shrink smoothly with the width of the window
+container query | n | use ___ | a card changes its layout depending on the room it has, not on the size of the screen
+equal-height cards | m | use ___ | all boxes in a row are as tall as the tallest one even if they have less text
+orientation lock | n | add ___ | the app stays upright when the phone is turned sideways
+home screen widget | n | build ___ | a little box on the phone's start screen that shows our info without opening the app
+biometric login | m | add ___ | opening the app with your finger or your face
+passkey | n | add ___ | signing in without any password, the phone or laptop proves who you are
+passcode lock | n | add ___ | the app asks for four digits every time it is opened
+gamification | m | add ___ | points, levels and badges to make something boring feel like a game
+flashcards | m | add ___ | a question on the front, tap to see the answer on the back, for learning
+spaced repetition | m | use ___ | showing the ones you get wrong more often and the easy ones less and less
+snooze button | n | add ___ | make the reminder go away now and come back in an hour
+recurring event | n | add ___ | something in the calendar that happens every week by itself
+scheduling link | n | add ___ | a page where people pick a free time in my calendar by themselves
+feedback buttons | m | add ___ | a thumbs up and a thumbs down under every answer
+approval workflow | n | add ___ | somebody in charge has to say yes before it goes live
+status badge | n | add ___ | a small coloured label that says paid, late or cancelled
+radial menu | n | add ___ | choices in a circle around the finger or mouse
+smooth scrolling | m | add ___ | clicking a link makes the page glide down to the place instead of jumping there
+scrollspy | m | add ___ | the list at the side always lights up the section you are reading right now

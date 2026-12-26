@@ -1,0 +1,36 @@
+{
+  "font_sha256": "5c149b9b1dc54efbc37d00f49d69684eeef51a42297d9ce3d819bee860ddb03a",
+  "sets": [
+    "g",
+    "h"
+  ],
+  "scores": {
+    "Fewer": {
+      "requests": 400,
+      "concepts": 357,
+      "in font": 329,
+      "caught": 203,
+      "wrong term": 20,
+      "plain": 100,
+      "plain changed": 1
+    },
+    "Balanced": {
+      "requests": 400,
+      "concepts": 357,
+      "in font": 329,
+      "caught": 226,
+      "wrong term": 40,
+      "plain": 100,
+      "plain changed": 8
+    },
+    "More": {
+      "requests": 400,
+      "concepts": 357,
+      "in font": 329,
+      "caught": 240,
+      "wrong term": 59,
+      "plain": 100,
+      "plain changed": 18
+    }
+  }
+}

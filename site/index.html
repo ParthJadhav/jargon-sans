@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Jargon Sans · A font that knows the word for it</title>
+<link rel="canonical" href="https://www.parthjadhav.com/jargon-sans">
+<meta property="og:title" content="Jargon Sans">
+<meta property="og:description" content="Type a description. Watch a font find the technical term. Try 1,349 terms, right in your browser.">
+<meta property="og:image" content="https://www.parthjadhav.com/jargon-sans/poster.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='8' fill='%230a5cff'/%3E%3Cpath d='M24 8v16q0 6-6 6t-6-6' fill='none' stroke='white' stroke-width='5'/%3E%3C/svg%3E">
+<meta name="description" content="Try Jargon Sans, an offline font that recognizes 1,349 technical terms. Type plain English, review suggestions and copy your prompt.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preload" href="JargonSans.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Jargon Sans";src:url(JargonSans.woff2) format("woff2");font-weight:100 900;font-display:block}
+@font-palette-values --night{font-family:"Jargon Sans";base-palette:1}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0c0e14);--ink:light-dark(#0b0d12,#f3f5fa);--soft:light-dark(#5a6070,#a3abbd);--line:light-dark(#d9dde6,#2a2f3c);--blue:light-dark(#0a5cff,#7aa7ff);--field:light-dark(#0a5cff,#0b3fb8);--sun:#ffd83d}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){font-palette:--night}}
+:root[data-theme=dark]{font-palette:--night}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Jargon Sans",system-ui,sans-serif;font-variant-ligatures:no-contextual;overflow-x:clip}
+.live{font-variant-ligatures:contextual}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+.band>*{max-width:1240px;margin-inline:auto}
+.blue{background:var(--field);color:#fff}
+h1,h2{margin:0;font-weight:600;letter-spacing:-.025em;line-height:1.05}
+h1{font-size:clamp(20px,2.2vw,26px);letter-spacing:-.015em}
+h2{font-size:clamp(32px,4vw,48px);margin-bottom:18px}
+p{margin:0 0 14px;max-width:66ch}
+a{color:inherit;text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+fieldset{border:1px solid var(--line);border-radius:10px;padding:0;margin:0;display:flex;overflow:hidden}
+fieldset label{position:relative;display:flex;align-items:center;min-height:44px;padding:0 14px;cursor:pointer;color:var(--soft);white-space:nowrap}
+fieldset label+label{border-left:1px solid var(--line)}
+fieldset input{position:absolute;opacity:0;inset:0;cursor:pointer}
+fieldset label:has(:checked){background:var(--ink);color:var(--bg)}
+fieldset label:has(:focus-visible){outline:3px solid var(--sun);outline-offset:-3px}
+.weight{display:flex;align-items:center;gap:10px;min-height:44px;color:var(--soft)}
+input[type=range]{accent-color:var(--blue);width:130px;height:44px}
+.sensitivity{display:flex;align-items:center;gap:8px;color:var(--soft)}
+select{font:inherit;color:var(--ink);background:var(--bg);padding:0 8px;border-radius:10px;min-height:44px;border:1px solid var(--line)}
+button{font:inherit;color:inherit;background:none;border:1px solid var(--line);border-radius:10px;min-height:44px;padding:0 14px;cursor:pointer}
+button:hover{border-color:currentColor}
+.solid{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:3px;margin-top:14px;scrollbar-width:thin}
+.chips button{flex:none;color:var(--soft)}
+
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:clamp(24px,4vw,56px);margin-top:28px}
+.steps h3{margin:0 0 6px;font-size:21px;letter-spacing:-.01em;line-height:1.2}
+.sum{display:grid;gap:5px;margin-block:20px 0}
+.sum div{display:grid;grid-template-columns:6.6em 2.2em 1fr;gap:10px;align-items:center}
+.sum b{text-align:right;font-weight:600;font-variant-numeric:tabular-nums}
+.sum i{display:block;height:16px;min-width:2px;background:#fff;border-radius:2px}
+.sum .all{margin-top:7px}.sum .all span{font-weight:600}
+.sum .need i{background:none;border:1.5px dashed currentColor}
+
+.find{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-block:22px 8px}
+.find input{font:inherit;color:inherit;background:none;border:1px solid var(--line);border-radius:10px;min-height:48px;padding:0 14px;flex:1 1 260px;max-width:440px}
+.scroll{overflow-x:auto}
+#words{list-style:none;margin:18px auto 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,350px),1fr));column-gap:clamp(24px,3.5vw,52px)}
+#words button{display:flex;flex-direction:column;justify-content:flex-start;align-items:flex-start;width:100%;height:100%;text-align:left;border:0;border-top:1px solid var(--line);border-radius:0;padding:14px 0 18px}
+#words b{display:block;font-size:22px;line-height:1.2;letter-spacing:-.015em;font-weight:600}
+#words button:hover b{color:var(--blue)}
+#words span{display:block;color:var(--soft);margin-top:3px}
+#words em{display:block;font-style:normal;margin-top:7px}
+#words em::before{content:"“"}#words em::after{content:"”"}
+#more{margin-top:18px}
+
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,430px),1fr));gap:clamp(28px,4vw,64px);align-items:start}
+pre{overflow-x:auto;margin:0 0 12px;padding:16px;border-radius:10px;background:light-dark(#f1f3f8,#171b26);font:14px/1.6 ui-monospace,"SF Mono",Menlo,Consolas,monospace}
+.gets{display:flex;flex-wrap:wrap;gap:10px;margin-block:18px}
+.gets a{display:inline-flex;align-items:center;min-height:48px;padding:0 18px;border-radius:10px;text-decoration:none;border:1px solid #ffffff80}
+.gets a:first-child{background:#fff;color:#0a3fc0;border-color:#fff;font-weight:600}
+.bar{margin-block:0 26px}
+.bar h3{margin:0 0 8px;font-size:19px;line-height:1.25}
+.bar div{display:flex;gap:3px;height:46px}
+.bar i{display:flex;align-items:center;padding-left:10px;font-style:normal;font-weight:600;white-space:nowrap;background:var(--blue);color:light-dark(#fff,#0c0e14)}
+.bar i+i{background:var(--sun);color:#0b0d12;padding-left:6px}
+.bar i{justify-content:center;padding:0!important;font-size:15px}
+.key{display:flex;flex-wrap:wrap;gap:4px 18px;color:var(--soft);margin-bottom:26px}
+.key span::before{content:"";display:inline-block;width:12px;height:12px;margin-right:7px;background:var(--c)}
+ul.plain{padding-left:1.1em;margin:0}
+ul.plain li{margin-bottom:10px;max-width:62ch}
+footer{border-top:1px solid var(--line);color:var(--soft);padding-block:28px}
+footer p{max-width:80ch}
+[hidden]{display:none!important}
+:root{--paper:light-dark(#f8f8f5,#121315);--bg:light-dark(#fff,#1c1d20);--ink:light-dark(#191a1d,#f7f6f4);--line:light-dark(#deded9,#35373c);--soft:light-dark(#63656c,#b6b7bf);--wash:light-dark(#f4f7ff,#191f2e);--width:1136px}
+html{background:var(--paper);scroll-padding-top:20px}
+body{background:transparent}
+header,.band>*{max-width:var(--width);margin-inline:auto}
+header{display:flex;align-items:center;justify-content:space-between;width:90%;padding:24px 0;gap:18px}
+header a,nav,.label,.label>*,.privacy,.tools,.examples,.chips,.action,.weight,.sensitivity{display:flex;align-items:center;gap:9px}
+header a{text-decoration:none;font-size:14px;font-weight:500}
+.brand{font-size:22px;letter-spacing:-.06em;font-weight:650}
+.brand svg{width:32px}
+nav{gap:30px;color:var(--soft)}
+nav a:hover,#clear:hover,summary:hover{color:var(--blue)}
+.get,.solid{border-radius:9px;background:var(--ink);color:var(--bg);padding:0 16px;min-height:42px;font-weight:550;white-space:nowrap}
+svg:not(.brand svg,h1 svg){width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.play{padding-block:clamp(38px,5vw,84px) 58px}
+h1{font-size:clamp(48px,6.1vw,86px);text-align:center;letter-spacing:-.075em;font-weight:550;line-height:1.08;text-wrap:balance}
+h1 em{font:italic 1.09em/1 Georgia,"Times New Roman",serif;letter-spacing:-.065em;color:var(--blue);position:relative;white-space:nowrap}
+h1 svg{position:absolute;width:100%;height:.18em;bottom:-.035em;left:0;transform:rotate(-1deg)}
+.lead{text-align:center;font-size:clamp(16px,1.45vw,20px);letter-spacing:-.025em;margin-block:24px 42px;color:var(--soft);text-wrap:balance}
+.sheet{background:var(--bg);border:1px solid var(--line);border-radius:20px;box-shadow:0 16px 42px #1a244009,0 3px 6px #1a244006;overflow:clip;display:grid;grid-template-columns:1fr auto;grid-template-areas:"panes panes" "tools action";align-items:start}
+.panes{display:grid;grid-template-columns:1fr 1fr;grid-area:panes;border-bottom:1px solid var(--line)}
+.pane{padding:22px 30px 32px;min-height:242px}
+.output{background:var(--wash);position:relative;border-left:1px solid var(--line)}
+.label{justify-content:space-between;font-size:14px;line-height:1.2;min-height:34px;margin-bottom:20px;color:var(--soft);font-weight:500}
+.label b{font-weight:600;color:var(--blue)}
+#count{font-size:13px;font-weight:450}
+#clear{min-height:34px;padding:0;border:0;font-size:13px}
+#text,#typed{display:block;border:none;resize:none;outline:none;background:none;color:inherit;font:450 clamp(26px,2.3vw,34px)/1.3 "Jargon Sans",sans-serif;padding:0;width:100%;white-space:pre-wrap;overflow-wrap:anywhere;letter-spacing:0;tab-size:4}
+#text{font-variant-ligatures:no-contextual;field-sizing:content;caret-color:var(--blue);min-height:3.9em;overflow:hidden}
+.input:focus-within{box-shadow:inset 0 0 0 2px var(--blue);border-radius:19px 0 0 0}
+#typed.live{font-variant-ligatures:contextual}
+#typed.off{font-variant-ligatures:no-contextual}
+#typed.notes{line-height:1.85}
+#typed:empty:before{content:"Your suggestion will appear here";color:var(--soft);opacity:.68;font-variant-ligatures:no-contextual}
+.tools,.action{font-size:14px;padding:16px 22px;flex-wrap:wrap;gap:14px;min-height:76px}
+.tools{grid-area:tools;padding-right:0;gap:18px}
+.action{grid-area:action;justify-content:flex-end}
+.tools fieldset{border:0;padding:3px;background:var(--paper)}
+.tools fieldset label{padding-inline:11px;min-height:34px;border:0;border-radius:7px}
+.tools fieldset label:has(:checked){background:var(--bg);color:var(--ink);box-shadow:0 1px 4px #1015211a}
+.sensitivity,.weight{color:var(--soft);gap:7px}
+select{color:var(--ink);min-height:39px;padding:0 6px}
+input[type=range]{width:75px;height:28px}
+#copy{border:0;background:#105dff;color:white}
+#copy:hover{background:#034bd7}
+.get:hover{opacity:.86}
+#review{margin:0}
+summary{cursor:pointer;color:var(--soft);padding-block:10px}
+#review[open]{flex:1 0 100%}
+.sheet:has(#review[open]){grid-template-areas:"panes panes" "tools tools" "action action"}
+#review[open] summary{color:var(--ink);font-weight:600}
+.action:has([open]){border-top:1px solid var(--line);justify-content:start;gap:4px}
+.choice{cursor:pointer;display:flex;align-items:baseline;gap:8px;padding:5px 0;white-space:pre-wrap;overflow-wrap:anywhere}
+.choice input{accent-color:var(--blue);flex:none}
+.choice input:checked+span del{color:var(--soft)}
+.choice input:not(:checked)+span del{text-decoration:none}
+.choice input:checked+span strong{color:var(--blue)}
+#result{background:var(--wash);padding:12px 16px;font-size:19px;border-radius:9px;white-space:pre-wrap;overflow-wrap:anywhere;margin:12px 0}
+.examples{margin-block:25px;gap:14px;justify-content:center;flex-wrap:wrap;font-size:14px;color:var(--soft)}
+.chips{margin:0;flex-wrap:wrap;justify-content:center;gap:7px}
+.chips button{color:var(--ink);font-size:13px;border-radius:24px;min-height:34px;padding:0 14px;background:var(--bg)}
+.chips button[aria-pressed=true],.chips button:hover{border-color:var(--blue);color:var(--blue);background:var(--wash)}
+#found{padding:0;list-style:none;margin:0;display:grid;gap:10px}
+#found li{display:flex;align-items:baseline;gap:15px;padding:15px 0;border-block:1px solid var(--line)}
+#found b{color:var(--blue);font-size:21px;font-weight:550;letter-spacing:-.03em;flex-shrink:0;max-width:100%;overflow-wrap:anywhere}
+#found span{color:var(--soft);font-size:15px}
+.privacy{margin-top:18px;color:var(--soft);font-size:13px;justify-content:center}
+.privacy svg{width:14px!important}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+h2{font-weight:550;letter-spacing:-.055em}
+#demo,#dictionary,#use,footer{background:var(--bg)}
+#demo{padding-bottom:20px}
+#demo video{border-radius:18px;background:#105dff}
+#demo p,#dictionary p,#use p,#limits p,ul.plain{color:var(--soft)}
+small{font:500 16px "Jargon Sans";letter-spacing:0;vertical-align:middle;color:var(--blue)}
+#words em{font-size:14px;color:var(--soft)}
+#words b{font-weight:550}
+#how{background:#191d27}
+#how p{color:#d4d9e5}
+#use pre{white-space:pre-wrap;overflow-wrap:anywhere}
+#download{background:#0d55eb}
+#limits .bar div{border-radius:8px;overflow:hidden}
+footer a{color:var(--ink)}
+@media(max-width:1220px){.weight{display:none}.pane{padding:18px 24px 28px}.tools,.action{padding:14px}.tools{padding-right:0;gap:10px}}
+@media(max-width:1060px){.sensitivity{font-size:0;gap:0}.sensitivity select{font-size:14px}.action{gap:12px}.tools fieldset label{padding-inline:9px}.tools,.action{font-size:13px}.pane{min-height:216px}}
+@media(max-width:900px){.sheet,.sheet:has(#review[open]){grid-template-areas:"panes panes" "tools tools" "action action"}.tools,.action{min-height:auto;padding:10px 16px;justify-content:space-between}.tools{border-bottom:1px solid var(--line)}.weight{display:flex}.action:has([open]){border:0}.sensitivity{font-size:13px;gap:6px}nav{gap:16px}.play{padding-top:28px}}
+@media(max-width:760px){nav a:nth-last-child(-n+2){display:none}h1{font-size:clamp(43px,8vw,58px);max-width:10em}.weight{display:none}.pane{padding:16px 18px}.label{margin-bottom:8px}.lead{margin-block:16px 26px}.examples{margin-block:18px;gap:8px}}
+@media(max-width:620px){header{padding:16px 0;gap:8px}nav{display:none}.brand{font-size:19px;gap:7px}.brand svg{width:27px}.get{min-height:37px;font-size:13px;padding:0 10px;gap:6px}.play{padding-top:20px;padding-bottom:36px}h1{max-width:8em}.panes{grid-template-columns:1fr}.output{border:0;border-top:1px solid var(--line)}.pane{padding:10px 17px 15px;min-height:122px}.input:focus-within{border-radius:19px 19px 0 0}#text,#typed{font-size:22px;line-height:1.25}#text{min-height:2.55em}.lead{font-size:15px}.label{margin-bottom:5px;font-size:13px}.tools,.action{padding:10px;gap:6px}.tools fieldset label{padding-inline:8px;min-height:32px}.sensitivity{font-size:0;gap:0}.sensitivity select{font-size:13px;min-height:36px}.solid{padding-inline:10px}.chips{gap:5px}.chips button{min-height:32px;padding:0 11px}.privacy{align-items:flex-start;text-align:left;font-size:12px}.privacy svg{margin-top:3px}#found li{display:block}#found span{display:block;margin-top:4px}#packs label{padding:0 12px}#demo video{border-radius:9px}}
+@media(max-width:405px){.tools fieldset label{font-size:12px;padding-inline:5px}.sensitivity select{max-width:92px;padding:0;font-size:12px}.action{font-size:12px}.get svg{display:none}}
+#copy:disabled{opacity:.55;cursor:default}
+#found li+li{border-top:0}
+#text::placeholder{color:var(--soft)}
+#pack-all{min-width:0}
+@media(max-width:620px){.play{padding-inline:4vw}#typed.notes{line-height:1.85}.examples{margin-block:16px}}
+</style>
+</head>
+<body id="top">
+<header>
+ <a class="brand" href="#top"><svg viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="9" fill="#105dff"/><path d="M21 7v13a6 6 0 0 1-12 0M14 8h14" stroke="white" stroke-width="4" fill="none"/></svg>Jargon Sans</a>
+ <nav><a href="#demo" class="online">Demo</a><a href="#dictionary">Dictionary</a><a href="#how">How it works</a><a href="https://github.com/ParthJadhav/jargon-sans">GitHub ↗</a></nav>
+ <a class="get" href="#download"><svg viewBox="0 0 24 24"><path d="M12 3v13m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>Download font</a>
+</header>
+<main>
+<section class="band play" aria-label="Playground">
+  <h1>A font that finds the <em>right word.<svg aria-hidden="true" viewBox="0 0 300 20" preserveAspectRatio="none"><path fill="currentColor" d="M1 17Q120 -9 299 11Q301 14 294 14Q138 1 8 20Z"/></svg></em></h1>
+  <p class="lead">Describe it in plain English. Jargon Sans turns it into the technical term as you type.</p>
+  <div class="sheet">
+    <div class="panes">
+      <div class="pane input">
+        <div class="label"><label for="text"><svg viewBox="0 0 24 24"><path d="m4 15 12-12 5 5-12 12-6 1zM14 5l5 5"/></svg>Your words</label><button id="clear">Clear</button></div>
+        <textarea id="text" spellcheck="false" placeholder="Describe a feature or a problem…" autocomplete="off" autocapitalize="off" aria-label="Type a description" rows="2">Add a little message in the corner that goes away when the file saves.</textarea>
+      </div>
+      <div class="pane output">
+        <div class="label"><b><svg viewBox="0 0 24 24"><path d="M4 9V4h16v5M12 4v16m-4 0h8"/></svg>Jargon Sans</b><span id="count"></span></div>
+        <div class="live" id="typed" aria-hidden="true"></div>
+        <span id="a11y" class="sr" aria-live="polite"></span>
+      </div>
+    </div>
+    <div class="tools">
+    <fieldset aria-label="How terms are drawn">
+      <label><input type="radio" name="mode" id="mode-swap" value="" checked>Swap</label>
+      <label><input type="radio" name="mode" id="mode-ink" value="ink">Same ink</label>
+      <label><input type="radio" name="mode" id="mode-notes" value="notes">Notes</label>
+      <label><input type="radio" name="mode" id="mode-off" value="off">Off</label>
+    </fieldset>
+    <label class="sensitivity">Suggestions
+      <select id="sensitivity" aria-label="How often to suggest terms">
+        <option value="ss15">Fewer</option><option value="" selected>Balanced</option><option value="ss14">More</option>
+      </select>
+    </label>
+    <label class="weight" for="weight">Weight <input type="range" id="weight" min="100" max="900" value="500"></label>
+    </div>
+    <div class="action">
+      <details id="review" hidden>
+        <summary>Review changes</summary>
+    <div id="choices"></div>
+    <p id="result" aria-live="polite"></p>
+      </details>
+      <button id="copy" class="solid" hidden>Copy with the terms</button>
+    </div>
+  </div>
+  <div class="examples"><span>Try an example</span><div class="chips" id="chips" aria-label="Examples"></div></div>
+  <div class="meaning"><ul id="found"><li>Loading the local dictionary…</li></ul></div>
+  <p class="privacy"><svg viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>Runs on your device. Your last draft stays in this browser until you clear it.</p>
+</section>
+
+<section class="band online" id="demo">
+  <h2>See it in action</h2>
+  <video style="display:block;width:100%;height:auto" controls playsinline preload="none" width="1920" height="1080" poster="poster.png" aria-label="How to use Jargon Sans" src="demo.mp4"></video>
+  <p style="margin-top:16px">Type a description, switch to Notes to compare it with the suggested term, then review each change. Use <b>Copy with the terms</b> to paste the edited version into a prompt.</p>
+</section>
+
+<section class="band" id="dictionary">
+  <h2>Dictionary <small>1,349 terms</small></h2>
+  <p>Choose a term to load a working example in the playground.</p>
+  <div class="find">
+    <input id="search" type="search" placeholder="Search terms and meanings" aria-label="Search the dictionary" autocomplete="off">
+    <div class="scroll"><fieldset id="packs" aria-label="Topic"></fieldset></div>
+  </div>
+  <ul id="words"></ul>
+  <button id="more" hidden>Show all</button>
+</section>
+
+<section class="band blue" id="how">
+  <h2>How the font reads a sentence</h2>
+  <p>The font reads your words locally using OpenType substitutions, the same feature that can join “f” and “i”. Your original text stays intact. The playground uses JavaScript to show definitions and copy the terms you choose.</p>
+  <div class="steps">
+    <div><h3>It finds where you describe something</h3><p>An invisible glyph in front of every word holds a row of small memories. They run along the sentence in both directions, and each word changes them. Together they decide where a description starts and ends.</p></div>
+    <div><h3>Every word votes on what it is</h3><p>Each word of the description adds points to the terms it speaks for and takes points from others. Here’s how the font scores “toast”.</p><div class="sum" id="sum"></div></div>
+    <div><h3>The best term replaces the words</h3><p>If no term gets enough points, your words stay. If one does, the font uses the surrounding words to choose an article, a plural or a verb. Sometimes it gets the grammar wrong.</p></div>
+  </div>
+</section>
+
+<section class="band" id="use">
+  <div class="two">
+    <div>
+      <h2>Use it</h2>
+      <p>Put the file next to your page and set the family. It is a variable font, so every weight from 100 to 900 is included.</p>
+      <pre><code id="css">@font-face {
+  font-family: "Jargon Sans";
+  src: url("JargonSans.woff2") format("woff2");
+  font-weight: 100 900;
+}
+textarea { font-family: "Jargon Sans"; }</code></pre>
+      <button data-copy="css">Copy CSS</button>
+    </div>
+    <div>
+      <h2>Tune it</h2>
+      <p>Choose More for rough drafts or Fewer for precise writing. You can combine either setting with Notes or Same ink.</p>
+      <pre><code id="css2">.same-ink { font-feature-settings: "ss12"; }
+.notes    { font-feature-settings: "ss13"; line-height: 1.75; }
+.more     { font-feature-settings: "ss14"; }
+.fewer    { font-feature-settings: "ss15"; }
+.off      { font-variant-ligatures: no-contextual; }
+
+@font-palette-values --night {
+  font-family: "Jargon Sans";
+  base-palette: 1;
+}
+.dark { font-palette: --night; }</code></pre>
+      <button data-copy="css2">Copy CSS</button>
+    </div>
+  </div>
+</section>
+
+<section class="band blue" id="download">
+  <h2>Download</h2>
+  <p>Free to use, change and share under the SIL Open Font License. The letters are Geist by Vercel. The dictionary and the network are new.</p>
+  <div class="gets">
+    <a href="JargonSans.woff2" download data-file="JargonSans.woff2">For the web, WOFF2, 3.8 MB</a>
+    <a href="JargonSans.ttf" download data-file="JargonSans.ttf">For your computer, TTF, 21.9 MB</a>
+    <a href="OFL.txt" download data-file="OFL.txt">License</a>
+    <a href="https://github.com/ParthJadhav/jargon-sans/releases/latest/download/JargonSans.zip">Offline bundle ↗</a>
+  </div>
+</section>
+
+<section class="band" id="limits">
+  <div class="two">
+    <div>
+      <h2>How often it is right</h2>
+      <p id="sample">The font can miss a description or suggest a related term. Review the wording before you send a prompt.</p>
+      <div id="accuracy" hidden>
+        <div class="bar"><h3>Intended concepts it found</h3><div><i></i><i></i></div></div>
+        <div class="bar"><h3>Matching suggestions on requests that needed edits</h3><div><i></i><i></i></div></div>
+        <div class="key"><span style="--c:var(--blue)">matched</span><span style="--c:var(--sun)">unmatched</span></div>
+        <p id="ordinary"></p>
+        <p>Try More to catch less obvious wording, or Fewer to reduce unwanted changes. The test checks term choice. It doesn’t grade sentence grammar.</p>
+      </div>
+    </div>
+    <div>
+      <h2>Good to know</h2>
+      <ul class="plain">
+        <li><b>Copying gives you your own words.</b> The font only changes what you see. Use “Review changes” to choose which terms to keep, then “Copy with the terms” to paste the result into a prompt.</li>
+        <li><b>Say it like you would to a person.</b> “The search fires on every letter, make it wait till they stop typing” is enough.</li>
+        <li><b>Neighbours can be mixed up.</b> A staging environment and a preview deployment are described in much the same words.</li>
+        <li><b>Tested in Chrome and Firefox.</b> Safari is untested. In Chrome, a line now and then sticks out of a narrow box when a term sits at its end.</li>
+        <li><b>Leave letter-spacing at zero.</b> Browsers switch the substitutions off as soon as it is set.</li>
+        <li><b>English only.</b> It covers software, AI prompting, games, data, and photo, video and sound work.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="band">
+  <p><a href="https://github.com/ParthJadhav/jargon-sans">Source on GitHub</a> · <a href="https://github.com/ParthJadhav/jargon-sans/releases/latest/download/JargonSans.zip">Offline bundle</a> · <a href="https://www.parthjadhav.com/">Parth Jadhav</a></p>
+  <p>Based on Geist, copyright 2026 The Geist Project Authors. The copy button reads the font with HarfBuzz, MIT license.</p>
+</footer>
+
+<script type="module">
+{
+const $ = id => document.getElementById(id), box = $("text");
+const output = $("typed");
+const calm = typeof matchMedia === "function" && matchMedia("(prefers-reduced-motion: reduce)").matches;
+const PACKS = {ui: "Interface", backend: "Backend", craft: "Code", ai: "AI", game: "Games", data: "Data", media: "Media"};
+const EXAMPLES = [
+  ["Interface", "Add a little message in the corner that goes away when the file saves."],
+  ["Code", "Make the search wait until I stop typing."],
+  ["AI prompts", "The AI keeps making up sources that don’t exist."],
+  ["Backend", "Let me turn features on and off without redeploying."],
+  ["Games", "Let the player jump even if they press it a little late after walking off the ledge."],
+  ["Data", "Put a teeny line graph without any axis next to each stock."],
+];
+let data, reader, timer, known = new Map;
+
+// ---- reading what the font drew
+async function asset(url) {
+  const response = await fetch(url);
+  if (!response.ok) throw new Error("Could not load " + url + " (" + response.status + ")");
+  return response;
+}
+async function unpack(url) {           // WOFF to plain font: each table is zlib
+  const file = await (await asset(url)).arrayBuffer(), view = new DataView(file), n = view.getUint16(12);
+  const tables = await Promise.all(Array.from({length: n}, async (_, i) => {
+    const at = 44 + i * 20, [tag, offset, packed, size, sum] = [0, 4, 8, 12, 16].map(o => view.getUint32(at + o));
+    let body = file.slice(offset, offset + packed);
+    if (packed < size) body = await new Response(new Blob([body]).stream().pipeThrough(new DecompressionStream("deflate"))).arrayBuffer();
+    return {tag, sum, body: new Uint8Array(body)};
+  }));
+  let at = 12 + n * 16; const total = tables.reduce((s, t) => s + (t.body.length + 3 & ~3), at);
+  const out = new Uint8Array(total), w = new DataView(out.buffer);
+  w.setUint32(0, view.getUint32(4)); w.setUint16(4, n);
+  tables.forEach((t, i) => {
+    [t.tag, t.sum, at, t.body.length].forEach((v, k) => w.setUint32(12 + i * 16 + k * 4, v));
+    out.set(t.body, at); at += t.body.length + 3 & ~3;
+  });
+  return out;
+}
+async function openReader() {
+  const [hb, font, letters] = await Promise.all([import("./hb/index.mjs"), unpack("reader.woff"), asset("letters.json").then(r => r.json())]);
+  const face = new hb.Font(new hb.Face(new hb.Blob(font))), plain = ["liga", "dlig"].map(t => new hb.Feature(t, 0));
+  // addText and slice use UTF-16 offsets. Use the source between substitutions
+  // verbatim, including emoji, tabs and characters this font cannot draw.
+  return text => {
+    const edits = [];
+    const tag = $("sensitivity").value;
+    const features = tag ? [...plain, new hb.Feature(tag, 1)] : plain;
+    let offset = 0;
+    for (const line of text.split("\n")) {
+      const buffer = new hb.Buffer();
+      buffer.addText(line); buffer.guessSegmentProperties(); hb.shape(face, buffer, features);
+      const glyphs = buffer.getGlyphInfos();
+      let start = null, term = "";
+      for (let i = 0; i <= glyphs.length; i++) {
+        const g = glyphs[i], [ch, kind] = g && letters[g.codepoint] || ["", 0];
+        const at = g ? g.cluster : line.length;
+        if (kind) {
+          start ??= at;
+          if (kind === 1) term += ch;
+        } else if (start !== null) {
+          if (term && at > start) edits.push({start: offset + start, end: offset + at, term, use: true});
+          start = null; term = "";
+        }
+      }
+      offset += line.length + 1;
+    }
+    return edits;
+  };
+}
+
+let edits = [], source;
+function selected() {
+  let at = 0, text = "";
+  for (const edit of edits) if (edit.use) {
+    text += source.slice(at, edit.start) + edit.term;
+    at = edit.end;
+  }
+  return text + source.slice(at);
+}
+function review() {
+  if (source === box.value) return;
+  source = box.value;
+  edits = reader(source);
+  $("review").hidden = output.classList.contains("off") || !edits.length;
+  $("choices").replaceChildren(...edits.map(edit => {
+    const row = document.createElement("label"), check = document.createElement("input"),
+      label = document.createElement("span"), original = document.createElement("del"), term = document.createElement("strong");
+    row.className = "choice";
+    original.textContent = source.slice(edit.start, edit.end);
+    term.textContent = edit.term;
+    check.type = "checkbox"; check.checked = true;
+    check.onchange = () => { edit.use = check.checked; $("result").textContent = selected(); $("a11y").textContent = selected(); };
+    label.append(original, " → ", term); row.append(check, label);
+    return row;
+  }));
+  $("result").textContent = selected();
+}
+
+// ---- naming the terms in the sentence
+function meaning(span) {
+  span = span.toLowerCase(); const words = span.split(" ");          // "add a toast", "a toast", "toast"
+  for (let i = 0; i < words.length; i++) { const s = words.slice(i).join(" "); if (known.has(s)) return known.get(s); }
+}
+function explain() {
+  output.textContent = box.value;
+  document.querySelectorAll("#chips button").forEach(b => b.setAttribute("aria-pressed", b.title === box.value));
+  if (!reader) return;
+  review();
+  const active = !output.classList.contains("off");
+  $("a11y").textContent = active ? selected() : box.value;
+  $("copy").disabled = !box.value;
+  $("count").textContent = !active ? "Off" : edits.length === 1 ? "1 suggestion" : edits.length + " suggestions";
+  if (!data) return;
+  const off = output.classList.contains("off"), seen = new Map;
+  if (!off) for (const {term} of edits) { const m = meaning(term.trim()); if (m) seen.set(m.name, m.meaning); }
+  const items = seen.size ? [...seen] : [[off ? "Switched off" : "No term yet", off ? "Choose Swap to see the terms again." : "Describe a thing, for example: a window that blocks everything until you close it"]];
+  $("found").replaceChildren(...items.map(([name, text]) => {
+    const li = document.createElement("li"), b = document.createElement("b"), s = document.createElement("span");
+    li.className = seen.size ? "" : "none"; b.textContent = name; s.textContent = text; li.append(b, s); return li;
+  }));
+}
+const fit = () => { if (CSS.supports("field-sizing", "content")) return; box.style.height = "auto"; box.style.height = box.scrollHeight + "px"; };
+function changed() { fit(); explain(); try { if (box.value) localStorage.jargon = box.value; else localStorage.removeItem("jargon"); } catch {} }
+box.addEventListener("input", () => { clearInterval(timer); changed(); });
+addEventListener("resize", fit);
+
+function type(text) {                  // type it out, so the moment of the swap is visible
+  clearInterval(timer);
+  source = undefined;
+  if (calm) { box.value = text; return changed(); }
+  let i = 0; box.value = ""; $("review").hidden = true; source = undefined;
+  timer = setInterval(() => { box.value = text.slice(0, i += 1); changed(); if (i >= text.length) { clearInterval(timer); changed(); } }, 22);
+}
+
+// ---- controls
+$("chips").append(...EXAMPLES.map(([name,text]) => {
+  const b = document.createElement("button");
+  b.textContent = name; b.title = text;
+  b.onclick = () => { $("mode-swap").checked = true; $("sensitivity").value = ""; source = undefined; modes(); if(data) score(); type(text); };
+  return b;
+}));
+function modes() {
+  const mode = document.querySelector("[name=mode]:checked").value;
+  const tag = $("sensitivity").value;
+  $("sensitivity").disabled = mode === "off";
+  output.className = "live " + mode;
+  const features = [{ink:"ss12", notes:"ss13"}[mode], tag].filter(Boolean);
+  output.style.fontFeatureSettings = features.map(f => '"' + f + '"').join(", ") || "normal";
+  fit(); explain();
+  $("review").hidden = mode === "off" || !edits.length;
+  $("copy").hidden = mode === "off" || !reader;
+}
+document.querySelectorAll("[name=mode]").forEach(r => r.addEventListener("change", modes));
+$("sensitivity").addEventListener("change", () => { source = undefined; modes(); if (data) score(); });
+$("weight").addEventListener("input", e => { output.style.fontWeight = e.target.value; fit(); });
+$("clear").onclick = () => { clearInterval(timer); box.value = ""; $("review").open = false; changed(); box.focus(); };
+async function copy(button, text) {
+  const label = button.dataset.label ??= button.textContent;
+  clearTimeout(button.resetTimer);
+  try {
+    await navigator.clipboard.writeText(text);
+    button.textContent = "Copied";
+  } catch {
+    const target = button.dataset.copy ? $(button.dataset.copy) : $("result");
+    if (target === $("result")) { $("review").hidden = false; $("review").open = true; }
+    const range = document.createRange();
+    range.selectNodeContents(target);
+    const selection = getSelection();
+    selection.removeAllRanges();
+    selection.addRange(range);
+    button.textContent = "Selected for manual copy";
+  }
+  button.resetTimer = setTimeout(() => button.textContent = label, 1400);
+}
+$("copy").onclick = e => { clearInterval(timer); review(); copy(e.currentTarget, selected()); };
+document.querySelectorAll("[data-copy]").forEach(b => b.onclick = () => copy(b, $(b.dataset.copy).textContent));
+
+// ---- dictionary
+let pack = "", open = false;
+function list() {
+  const q = $("search").value.trim().toLowerCase(), few = !q && !pack && !open;
+  const hits = data.terms.filter(t => (!pack || t.pack === pack) && (!q || (t.name + " " + t.meaning + " " + t.say).toLowerCase().includes(q)));
+  $("words").replaceChildren(...(few ? hits.filter((_, i) => i % 11 === 0).slice(0, 9) : hits).map(t => {
+    const li = document.createElement("li"), b = document.createElement("button");
+    for (const [tag, text] of [["b", t.name], ["span", t.meaning], ["em", t.say]]) { const e = document.createElement(tag); e.textContent = text; b.append(e); }
+    b.onclick = () => { source = undefined; $("sensitivity").value = ""; $("mode-swap").checked = true; modes(); score(); type(t.say); scrollTo({top: 0, behavior: calm ? "auto" : "smooth"}); };
+    li.append(b); return li;
+  }));
+  if (!hits.length) { const li = document.createElement("li"); li.textContent = "No term matches that."; $("words").append(li); }
+  $("more").hidden = !few; $("more").textContent = `Show all ${(data.terms.length).toLocaleString("en-US")} terms`;
+}
+$("search").addEventListener("input", () => data && list());
+$("more").onclick = () => { open = true; list(); };
+$("packs").innerHTML = Object.entries({"": "All", ...PACKS}).map(([k, v]) => `<label><input type="radio" name="pack" id="pack-${k || "all"}" value="${k}"${k ? "" : " checked"}>${v}</label>`).join("");
+$("packs").addEventListener("change", e => { pack = e.target.value; if (data) list(); });
+
+// ---- start
+try { if (localStorage.jargon) box.value = localStorage.jargon; } catch {}
+output.style.fontWeight = $("weight").value; modes(); changed(); document.fonts.ready.then(fit);
+asset("data.json").then(r => r.json()).then(d => {
+  data = d; for (const t of d.terms) { known.set(t.name.toLowerCase(), t); known.set(t.plural.toLowerCase(), t); known.set(t.action.toLowerCase(), t); known.set(t.ongoing.toLowerCase(), t); }
+  score(); list(); explain();
+}).catch(() => { $("words").textContent = "The dictionary could not load. Reload the page to try again."; });
+function score() {
+  const setting = $("sensitivity").selectedOptions[0].textContent;
+  const metrics = data.accuracy?.[setting];
+  if (metrics) {
+    const {caught, concepts, plain, requests} = metrics;
+    const suggested = caught + metrics["wrong term"];
+    $("sample").textContent = `${setting} on ${requests} English requests written by two AI writers and kept separate until the font was final.`;
+    const totals = [concepts, suggested];
+    $("accuracy").querySelectorAll(".bar").forEach((bar, i) => {
+      const total = totals[i], percent = Math.round(100 * caught / total);
+      const [yes, no] = bar.querySelectorAll("i");
+      yes.style.flex = caught; no.style.flex = total - caught;
+      yes.textContent = percent + "%"; no.textContent = (100 - percent) + "%";
+      bar.title = `${caught} of ${total}`;
+    });
+    $("ordinary").textContent = `Across ${requests - plain} requests that needed edits, it found ${caught} of ${concepts} intended concepts and suggested ${metrics["wrong term"]} other terms. Separately, it changed ${metrics["plain changed"]} of ${plain} ordinary requests that needed no edits.`;
+    $("accuracy").hidden = false;
+  }
+  const {words, start, need, sensitivity} = data.score, row = (a, n, c = "") => `<div class="${c}"><span>${a}</span><b>${n > 0 && !c ? "+" : ""}${n}</b><i style="width:${Math.max(n, 0) / sum * 100}%"></i></div>`, sum = words.reduce((s, w) => s + w[1], start);
+  $("sum").innerHTML = row("to begin with", start) + words.filter(w => w[1]).map(([w, n]) => row(w, n)).join("") + row("Together", sum, "all") + row("Needed", need + 1 + (sensitivity[$("sensitivity").value] || 0), "need");
+}
+openReader().then(r => { reader = r; modes(); }).catch(e => ($("found").textContent = "Copy and review are unavailable. Try the latest Chromium or Firefox.", console.warn(e)));
+}
+</script>
+</body>
+</html>

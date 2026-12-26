@@ -1,0 +1,199 @@
+# What "do this whole thing" becomes where the term has a verb of its own: term | action.
+# Terms that are not listed use the verb of their example sentence: "add a toast".
+debounce | debounce it
+throttle | throttle it
+lazy loading | lazy-load it
+pagination | paginate it
+virtualized list | virtualize the list
+sticky header | make the header sticky
+sticky footer | make the footer sticky
+responsive layout | make it responsive
+truncation | truncate it
+stagger | stagger the animation
+drag and drop | make it drag and drop
+drag to reorder | make it drag to reorder
+sortable columns | make the columns sortable
+crossfade | crossfade it
+autosave | autosave it
+snap to grid | snap it to the grid
+marker clustering | cluster the markers
+justified text | justify the text
+internationalization | internationalize it
+idempotency | make it idempotent
+cache | cache it
+cache invalidation | invalidate the cache
+memoization | memoize it
+rate limiting | rate-limit it
+horizontal scaling | scale it horizontally
+sharding | shard the database
+soft delete | soft-delete it
+deduplication | deduplicate it
+batching | batch it
+streaming | stream it
+transaction | wrap it in a transaction
+rollback | roll it back
+password hashing | hash the passwords
+input sanitization | sanitize the input
+encryption at rest | encrypt it at rest
+end-to-end encryption | make it end-to-end encrypted
+two-factor authentication | add two-factor authentication
+least privilege | apply least privilege
+canary release | do a canary release
+server-side rendering | render it on the server
+code splitting | split the code
+autoscaling | make it autoscale
+secret rotation | rotate the secrets
+schema validation | validate the schema
+multi-tenancy | make it multi-tenant
+denormalization | denormalize it
+container | containerize it
+minification | minify it
+tree shaking | tree-shake it
+offline support | make it work offline
+API versioning | version the API
+priority queue | use a priority queue
+fuzzy matching | use fuzzy matching
+refactor | refactor it
+duplication | deduplicate the code
+version pinning | pin the version
+abstraction | abstract it
+early return | return early
+type safety | make it type-safe
+backward compatibility | keep it backward compatible
+code review | review the code
+deprecation | deprecate it
+profiling | profile it
+benchmark | benchmark it
+linter | add a linter
+low-hanging fruit | start with the low-hanging fruit
+asynchronous code | make it asynchronous
+dogfooding | dogfood it
+atomic commits | make atomic commits
+bloat | trim the bloat
+fine-tuning | fine-tune it
+distillation | distill it
+quantization | quantize it
+compaction | compact the context
+grounding | ground the answers
+chunking | chunk it
+reranking | rerank the results
+prompt caching | cache the prompt
+summarization | summarize it
+human in the loop | keep a human in the loop
+zero-shot prompt | try it zero-shot
+one-shot | one-shot it
+background removal | remove the background
+upscaling | upscale it
+handoff | write a handoff
+red teaming | red-team it
+adversarial review | do an adversarial review
+sandbox | sandbox it
+sycophancy | avoid sycophancy
+audio ducking | duck the audio
+nerf | nerf it
+buff | buff it
+greyboxing | greybox it
+object pooling | pool the objects
+procedural generation | generate it procedurally
+camera smoothing | smooth the camera
+telegraphing | telegraph the attack
+animation canceling | allow animation canceling
+friendly fire | turn off friendly fire
+playtest | playtest it
+remappable controls | make the controls remappable
+favor the shooter | favor the shooter
+rubber banding | add rubber banding
+cel shading | cel-shade it
+y-sorting | y-sort it
+draw call batching | batch the draw calls
+back-to-top button | add a back-to-top button
+right-to-left layout | support right-to-left
+reduced motion | respect reduced motion
+cold start | fix the cold start
+race condition | fix the race condition
+deadlock | fix the deadlock
+memory leak | fix the memory leak
+layout shift | fix the layout shift
+hydration mismatch | fix the hydration mismatch
+regression | fix the regression
+off-by-one error | fix the off-by-one error
+infinite loop | fix the infinite loop
+flaky test | fix the flaky test
+N+1 query | fix the N+1 query
+merge conflict | fix the merge conflict
+circular dependency | fix the circular dependency
+naming collision | fix the naming collision
+horizontal scroll | fix the horizontal scroll
+input lag | fix the input lag
+soft lock | fix the soft lock
+hitbox | fix the hitbox
+aggro range | fix the aggro range
+sightline | fix the sightline
+difficulty curve | smooth the difficulty curve
+flash of unstyled content | fix the flash of unstyled content
+churn | reduce churn
+bottleneck | find the bottleneck
+root cause | find the root cause
+stack trace | read the stack trace
+dead code | remove the dead code
+boilerplate | cut the boilerplate
+heisenbug | fix the heisenbug
+code smell | fix the code smell
+technical debt | pay down the technical debt
+tight coupling | loosen the coupling
+spaghetti code | untangle the spaghetti code
+god object | split up the god object
+single point of failure | remove the single point of failure
+magic number | remove the magic number
+side effect | remove the side effect
+above the fold | move it above the fold
+autofocus | make it autofocus
+scroll locking | lock the scroll
+system theme | follow the system theme
+account lockout | lock the account
+normalization | normalize it
+table partitioning | partition the table
+cache warming | warm the cache
+prefetching | prefetch it
+signature verification | verify the signature
+vertical scaling | scale it vertically
+static site generation | generate it statically
+bundle size | shrink the bundle
+git stash | stash it
+cherry-pick | cherry-pick it
+rebase | rebase it
+squash merge | squash the commits
+parallelization | parallelize it
+timebox | timebox it
+rewrite | rewrite it
+outpainting | outpaint it
+paraphrasing | paraphrase it
+proofreading | proofread it
+fact-checking | fact-check it
+clustering | cluster them
+forecasting | forecast it
+gliding | let the player glide
+despawning | despawn them
+frozen header row | freeze the header row
+aggregation | aggregate it
+data cleaning | clean the data
+noise reduction | remove the noise
+loudness normalization | normalize the loudness
+image stabilization | stabilize it
+exposure correction | fix the exposure
+image tracing | trace the image
+syntax error | fix the syntax error
+floating-point error | fix the floating-point error
+character encoding bug | fix the character encoding bug
+dependency conflict | fix the dependency conflict
+white balance | fix the white balance
+class imbalance | fix the class imbalance
+z-fighting | fix the z-fighting
+camera bounds | set the camera bounds
+orphaned records | clean up the orphaned records
+scroll hijacking | remove the scroll hijacking
+query plan | read the query plan
+knowledge cutoff | check the knowledge cutoff
+email deliverability | improve the email deliverability
+bus factor | improve the bus factor
+photo metadata | read the photo metadata

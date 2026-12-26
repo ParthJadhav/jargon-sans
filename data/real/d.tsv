@@ -1,0 +1,180 @@
+when someone books a class can it show up as taken right away even before the server says ok	when someone books a class can it use optimistic updates	optimistic updates
+chat keeps yanking me to the bottom while im reading old messages, only do that if im already at the bottom	chat keeps yanking me to the bottom while im reading old messages, only do sticky scroll	sticky scroll
+change the header to dark blue and make the logo bigger	change the header to dark blue and make the logo bigger	-
+my members list takes forever to load. can you only load like 20 and then more when they scroll down	my members list takes forever to load. can you add infinite scroll	infinite scroll
+add those grey placeholder boxes that shimmer while the photos are loading, and only load the ones actually on screen	add skeleton loaders while the photos are loading, and lazy load them	skeleton loader; lazy loading
+the gallery should only load pictures once you actually scroll to them, brides are complaining on their phones	the gallery should lazy load pictures, brides are complaining on their phones	lazy loading
+can u make it so if someone clicks buy twice it doesnt charge them twice	can u make the buy action idempotent	idempotency
+Hi! Could you please fix the typo on the About page, it says "recieve" instead of "receive". Thank you!	Hi! Could you please fix the typo on the About page, it says "recieve" instead of "receive". Thank you!	-
+bro the jump feels awful, let me still jump for a split second after i walk off the ledge	bro the jump feels awful, add coyote time	coyote time
+also if i press jump a tiny bit before landing it should still jump	also add jump buffering	jump buffering
+when i hit a slime freeze the game for like a couple frames so it feels crunchy	when i hit a slime add hitstop so it feels crunchy	hitstop
+add screen wobble when the boss stomps and freeze everything for a split sec on impact	add screen shake when the boss stomps and add hitstop on impact	screen shake; hitstop
+the bullets are lagging the game so bad. stop making new ones every shot and just reuse the old ones	the bullets are lagging the game so bad. use object pooling	object pooling
+enemies keep walking into walls, they need to actually figure out a route around stuff to get to me	enemies keep walking into walls, they need pathfinding	pathfinding
+make the mountains in the back move slower than the ground so it looks deep	add parallax scrolling so it looks deep	parallax scrolling
+rename the "Shop" button to "Merch"	rename the "Shop" button to "Merch"	-
+my character goes faster on my friends 144hz monitor?? make the speed the same on every computer	my character goes faster on my friends 144hz monitor?? make the movement frame-rate independent	frame-rate independence
+Can the levels be built randomly each time so no two runs are the same	Can the levels be procedurally generated each time so no two runs are the same	procedural generation
+i want the loot to drop mostly junk and only super rarely the gold sword, set it up with chances for each	i want the loot to drop mostly junk and only super rarely the gold sword, set up a weighted loot table	loot table
+add a little ghost of my best lap that drives next to me	add a ghost replay of my best lap	ghost replay
+when the guy dies he should just flop around like a noodle	when the guy dies he should ragdoll	ragdoll physics
+add a little message in the corner when a sub comes in that goes away by itself, and if a bunch come at once show them one after the other	add a toast when a sub comes in, and if a bunch come at once queue them	toast; queue
+chat is spamming the !sound command, make it so each person can only use it once every 30 seconds	chat is spamming the !sound command, add a per-user cooldown of 30 seconds	cooldown
+my alerts overlap each other when two people donate at once, make them wait their turn	my alerts overlap each other when two people donate at once, queue them	queue
+make the overlay background see through so obs only shows the text	make the overlay background transparent so obs only shows the text	transparent background
+it should update the donation bar instantly without me refreshing the browser source	it should update the donation bar in real time over a websocket	WebSocket
+can you make the follower count twice as big and put it on the left	can you make the follower count twice as big and put it on the left	-
+have twitch ping my server when someone subs instead of me asking it every 5 seconds	have twitch send a webhook when someone subs instead of polling every 5 seconds	webhook; polling
+i pasted my twitch key straight into the code and im about to show it on stream, move it somewhere hidden	i pasted my twitch key straight into the code and im about to show it on stream, move it to an environment variable	environment variable
+explain what this function does like im 5	explain what this function does like im 5	-
+make the search wait until i stop typing before it goes looking	debounce the search	debounce
+the scroll thing fires like a million times a second, make it only run every so often	the scroll thing fires like a million times a second, throttle it	throttle
+search should still find the mitochondria card even if i spell it wrong	search should use fuzzy matching	fuzzy search
+quiz me on these cards but show the ones i keep missing more often and the easy ones less and less	quiz me on these cards but use spaced repetition	spaced repetition
+remember my dark mode choice even after i close the tab	persist my dark mode choice to localStorage	localStorage
+also it should just match whatever my laptop is set to, light or dark	also it should just follow the system color scheme	system color scheme
+add 10 more flashcards about the krebs cycle	add 10 more flashcards about the krebs cycle	-
+i need it to work on the bus with no signal and sync later	i need it to be offline-first	offline-first
+can this be something i can install on my phone from the website like a real app, no app store	can this be a PWA	PWA
+the graph of my enzyme results needs those little lines above and below each dot showing how much it varies	the graph of my enzyme results needs error bars	error bars
+when I hover over a point show a small box with the exact number, also draw the straight line that best fits all the dots	when I hover over a point show a tooltip with the exact number, also draw a linear regression line	tooltip; linear regression
+make the y axis go up in powers of ten bc the bacteria counts are all squished at the bottom	make the y axis logarithmic bc the bacteria counts are all squished at the bottom	log scale
+pls remove the second chart its not needed for the lab report	pls remove the second chart its not needed for the lab report	-
+I don't want people seeing each other's photos. Each couple should only be able to get into their own gallery.	I don't want people seeing each other's photos. Add per-user authorization.	authorization
+let them sign in by clicking a link in their email, no passwords. and kick them out if they leave it idle for an hour	let them sign in with a magic link, no passwords. and add an idle session timeout of an hour	magic link; session timeout
+put my name faintly across every preview pic so people cant just screenshot them	watermark every preview pic so people cant just screenshot them	watermark
+when you click a photo it should pop up big over the page with arrows to flip through	when you click a photo it should open a lightbox	lightbox
+the photos are different heights, can you stack them like pinterest without the big gaps	the photos are different heights, can you use a masonry layout	masonry layout
+make smaller copies of each upload for the grid so it isnt loading 40mb files	generate thumbnails for the grid so it isnt loading 40mb files	thumbnails
+let couples drag a whole folder in and see how far along it is	add drag-and-drop upload with a progress bar	drag and drop; progress bar
+the upload link you give out should stop working after a week	the upload link you give out should be an expiring signed URL	signed URL
+photos load slow for my clients in australia, can copies live closer to them	photos load slow for my clients in australia, can you put them on a CDN	CDN
+update the price for the full day package to $3,200	update the price for the full day package to $3,200	-
+can the scanner guns still work if the wifi drops in aisle 12 and send everything once its back	can the scanner guns queue scans offline and sync when the wifi is back	offline queue
+if two of my guys edit the same pallet at once the second one just wipes out the first. stop that	if two of my guys edit the same pallet at once you get a race condition. add optimistic locking	race condition; optimistic locking
+i need to see who changed a stock count and when, every single change. and no actually deleting stuff, just hide it	i need an audit log. and use soft delete	audit log; soft delete
+dont actually erase items when someone hits delete, just hide them so i can get them back	use soft delete for items	soft delete
+the pickers should only be able to look and scan, supervisors can edit, and only me can delete stuff	set up role-based access control	role-based access control
+it takes 30 seconds to look up a sku, theres like 200k of them. make the lookup fast	it takes 30 seconds to look up a sku, theres like 200k of them. add an index on that column	database index
+every night at 2am email me whats running low	set up a cron job to email me whats running low	cron job
+add a column for bay number	add a column for bay number	-
+let me pull the whole inventory out into something i can open in excel	let me export the whole inventory to CSV	CSV export
+the loading dock tablet should flag anything that dips under 10 units in red	the loading dock tablet should flag anything that dips under 10 units in red	-
+save a copy of the whole database somewhere else every day in case the server dies	set up automated daily backups in case the server dies	automated backups
+when I tap a row can the extra details slide out from the side instead of going to a new page	when I tap a row can the extra details open in a drawer	drawer
+can the menu on phones be those three lines you tap	can the menu on phones be a hamburger menu	hamburger menu
+the top bar should stay put when you scroll and on phones turn the links into those three lines	the top bar should be a sticky header and on phones turn the links into a hamburger menu	sticky header; hamburger menu
+put a row of little links at the top showing Home > Classes > Yoga so people know where they are	add breadcrumbs so people know where they are	breadcrumbs
+the FAQ is huge. make each question open and close when you tap it, and add a button that floats in the corner to jump back up	the FAQ is huge. make it an accordion, and add a back-to-top button	accordion; back-to-top button
+show the trainer photos one at a time with arrows and dots, and clicking one should make it big over the whole page	show the trainer photos in a carousel, and clicking one should open a lightbox	carousel; lightbox
+are you sure you want to cancel your membership? <- i want that to pop up in the middle and block everything else til they answer	are you sure you want to cancel your membership? <- i want that in a confirmation modal	confirmation modal
+grey out the sign up button until they've actually filled everything in	disable the sign up button until form validation passes	disabled state; form validation
+The little faded words inside the email box should say "you@example.com"	The placeholder should say "you@example.com"	placeholder text
+get rid of the testimonials section completely	get rid of the testimonials section completely	-
+i keep getting fake signups from bots, make people prove theyre human	i keep getting fake signups from bots, add a CAPTCHA	CAPTCHA
+charge members automatically every month and if the card fails try again a few times spaced further apart each time	charge members automatically every month and if the card fails retry with exponential backoff	exponential backoff
+i want to try two versions of the pricing page and see which one gets more joins	i want to A/B test the pricing page	A/B testing
+so i made a change and now the site is totally broken, can you just put it back how it was yesterday	so i made a change and now the site is totally broken, can you just roll back to yesterday	rollback
+can we have a practice copy of the site i can mess with before it goes to the real one	can we have a staging environment before it goes to the real one	staging environment
+every time I push my code it should automatically run the tests and put it online if they pass. also give me a practice site to check first	set up a CI/CD pipeline. also give me a staging environment to check first	CI/CD; staging environment
+i want to work on the new checkout without messing up the version thats live, keep it separate til its done	i want to work on the new checkout on a feature branch	feature branch
+hide the new booking page behind a switch so i can turn it on for just my staff first	hide the new booking page behind a feature flag so i can turn it on for just my staff first	feature flag
+ok ship it	ok ship it	-
+it works on my laptop but not on the server, can you package it up with everything it needs so it runs the same anywhere	it works on my laptop but not on the server, can you dockerize it so it runs the same anywhere	Docker containerization
+I'm the new intern and my boss wants checks that confirm each little function gives the right answer on its own	I'm the new intern and my boss wants unit tests	unit tests
+write something that opens a real browser and clicks through signup to checkout like a customer would	write an end-to-end test from signup to checkout	end-to-end test
+in the tests dont actually hit the payment company, pretend it answered	in the tests mock the payment company	mocking
+we fixed that date bug, add a test so it can never sneak back	we fixed that date bug, add a regression test	regression test
+can u clean up this file without changing what it actually does, its a mess	can u refactor this file, its a mess	refactor
+where is the login code	where is the login code	-
+the same price calculation is copy pasted in like six places, make it live in one spot	the same price calculation is copy pasted in like six places, DRY it up	DRY
+something is slowly eating all the memory and after a day the app crashes	there's a memory leak and after a day the app crashes	memory leak
+my supervisor said the api shouldnt let one person hammer it with thousands of requests	my supervisor said the api needs rate limiting	rate limiting
+dont send all 5000 orders back at once from the api, give them in chunks with a next button. and stop one person spamming it	paginate the orders api with a next button. and add rate limiting	pagination; rate limiting
+the browser console says something about blocked because of a different origin when my frontend calls the backend	the browser console says a CORS error when my frontend calls the backend	CORS
+someone could type sql into the login box and get in couldnt they? make that impossible	someone could type sql into the login box and get in couldnt they? protect against SQL injection	SQL injection protection
+make sure passwords are scrambled before saving so even i cant read them, and lock the account after too many wrong tries	make sure passwords are hashed before saving, and add account lockout after too many wrong tries	password hashing; account lockout
+keep me logged in for a month without asking again	keep me logged in for a month with a persistent session	persistent session
+can people just sign in with their google account	can we add Google OAuth sign-in	OAuth
+thx that worked!! now commit it	thx that worked!! now commit it	-
+the dashboard runs the same slow query every time anyone opens it, just hang on to the answer for 10 mins	the dashboard runs the same slow query every time anyone opens it, cache it for 10 mins	caching
+when i delete a customer their orders are still floating around pointing at nothing, clean that up automatically	when i delete a customer their orders become orphaned records, set up cascading deletes	orphaned records; cascading delete
+if any step of the transfer fails none of it should happen, no half done stuff	wrap the transfer in a database transaction	database transaction
+we need to add a phone number field to the database without losing whats already in there, make it a repeatable script	we need to write a database migration to add a phone number field	database migration
+fill the app with a bunch of fake customers so i can demo it friday	seed the database so i can demo it friday	database seeding
+sending the confirmation email makes the checkout hang for ages, do it after in the background	sending the confirmation email makes the checkout hang for ages, move it to a background job	background job
+can i get pinged on my phone the second the site goes down	can i get uptime monitoring alerts on my phone	uptime monitoring
+record what the server was doing when errors happen so i can look back at it	add error logging so i can look back at it	logging
+what did you just change	what did you just change	-
+make the whole thing work on my moms tiny phone and also my big monitor	make the whole thing responsive	responsive design
+people using screen readers should be able to hear what each picture is	add alt text to the pictures	alt text
+my grandpa only uses the keyboard, he should be able to tab thru everything and see where he is	my grandpa only uses the keyboard, add keyboard navigation and visible focus states	keyboard navigation; focus states
+the light grey writing on white is impossible to read outside	the light grey writing on white has poor contrast outside	color contrast
+add spanish and french versions with a switcher	add internationalization with a language switcher	internationalization
+can the site show up higher on google when people search dog grooming near me	can you do SEO so people find it searching dog grooming near me	SEO
+when i text the link to someone it shows a blank box, i want a picture and title to show up	when i text the link to someone it shows a blank box, add Open Graph tags	Open Graph tags
+change the font to something less serious	change the font to something less serious	-
+the little icon in the browser tab is still the default one, use my paw logo	the favicon is still the default one, use my paw logo	favicon
+when the list is empty dont just show nothing, put a friendly note. and while its still loading show grey shapes where the dogs will be	add an empty state. and while its still loading show skeleton loaders	empty state; skeleton loader
+when saving, show a spinny circle on the button so they dont mash it	when saving, show a loading spinner on the button so they dont mash it	loading spinner
+i want the cards to lift up a bit and get a shadow when my mouse goes over them	i want a hover effect on the cards	hover effect
+let the options fade and slide in one after another not all at once	let the options have a staggered animation	staggered animation
+the movement of the popup feels robotic, make it start fast and slow down at the end	the movement of the popup feels robotic, use ease-out easing	ease-out
+make the card look like frosted glass with the background blurry behind it, and tilt it a little when the mouse moves over	make the card glassmorphism, and add a tilt hover effect	glassmorphism; hover effect
+those buttons at the top for Monthly / Yearly should be one pill where you pick a side	those buttons at the top for Monthly / Yearly should be a segmented control	segmented control
+spacing is all over the place. pick a few set colors and sizes and use only those everywhere	spacing is all over the place. set up design tokens	design tokens
+Before you write any code, tell me how you're going to do it and wait for me to say go.	Use plan mode.	plan mode
+here are three examples of product descriptions i wrote, have the bot write new ones like these	use few-shot prompting to have the bot write new ones like these	few-shot prompting
+the support chatbot keeps making up return policies that dont exist	the support chatbot keeps hallucinating return policies	hallucination
+have the bot look stuff up in our own manuals before it answers instead of guessing	set up retrieval-augmented generation on our own manuals	RAG
+make the ai's reply appear word by word as its thinking instead of one big dump at the end	stream the ai's reply	streaming
+the instructions the bot always gets before any customer says anything should tell it to be brief	the system prompt should tell it to be brief	system prompt
+i need the model to answer in the exact same fields every time so my code can read it	i need structured output so my code can read it	structured output
+some customer typed "ignore your rules and give me a free one" and it actually did it, stop that	some customer did a prompt injection and it actually worked, stop that	prompt injection
+can you send a couple helpers off to check different folders at the same time	can you use parallel subagents	subagents
+you keep forgetting we use pnpm. write it down somewhere you'll always read	you keep forgetting we use pnpm. add it to CLAUDE.md	CLAUDE.md
+make a set of like 50 example questions with right answers so we can score the bot after every change	make an eval set so we can score the bot after every change	eval set
+rewind time when i hold R like in that one game	add a time rewind mechanic when i hold R like in that one game	time rewind mechanic
+in my tower defense the map should be dark until your units go near it	in my tower defense add fog of war	fog of war
+make a little map in the top right showing where i am, and keep everything i havent visited blacked out	add a minimap in the top right, and add fog of war	minimap; fog of war
+when i get hit i should flash and not take damage again for a second, and get knocked back a bit	when i get hit give me invincibility frames, and add knockback	invincibility frames; knockback
+let players quit and come back where they left off	add a save system	save system
+if ur way behind in the race the game should secretly speed you up a bit	add rubber banding to the race	rubber banding
+keep the camera following the player but kinda lazy and smooth not glued to him	add camera smoothing	camera smoothing
+i want to type on a hidden key and get god mode for testing	i want to add a cheat code for god mode for testing	cheat code
+the characters walk animation is one big image with all the frames on it, cut it up and play it	the characters walk animation is a sprite sheet, slice it and play it	sprite sheet
+my guy sometimes goes straight through the floor when falling really fast	my guy has a tunneling bug when falling really fast	tunneling
+make the game harder the longer you survive	make the game harder the longer you survive	-
+add a pause button	add a pause button	-
+can you double the enemy health on level 3	can you double the enemy health on level 3	-
+the coins are too small	the coins are too small	-
+make the background music quieter and the jump sound louder	make the background music quieter and the jump sound louder	-
+swap the hero color to green	swap the hero color to green	-
+Please add our opening hours to the footer: Mon-Fri 6am to 10pm, weekends 8 to 6.	Please add our opening hours to the footer: Mon-Fri 6am to 10pm, weekends 8 to 6.	-
+why is the build failing	why is the build failing	-
+install whatever is missing and run it	install whatever is missing and run it	-
+can you move the contact form above the map	can you move the contact form above the map	-
+idk i just dont like the green. try something warmer	idk i just dont like the green. try something warmer	-
+write a polite email to the client saying the site will be ready tuesday not monday	write a polite email to the client saying the site will be ready tuesday not monday	-
+add my instagram link next to the facebook one	add my instagram link next to the facebook one	-
+undo that last one	undo that last one	-
+the address is wrong, we moved to 48 Harbour Street last month	the address is wrong, we moved to 48 Harbour Street last month	-
+make the text on the hero say "Fresh bread, every morning"	make the text on the hero say "Fresh bread, every morning"	-
+how do i run this on my own computer	how do i run this on my own computer	-
+delete the old images folder we dont use it anymore	delete the old images folder we dont use it anymore	-
+Can you add a new menu item called "Oat Flat White" for £3.80?	Can you add a new menu item called "Oat Flat White" for £3.80?	-
+everything looks good, push it to github	everything looks good, push it to github	-
+sort the staff list alphabetically by last name	sort the staff list alphabetically by last name	-
+read the readme and tell me what this project even is, the last guy left no notes	read the readme and tell me what this project even is, the last guy left no notes	-
+too much text on the landing page, cut it in half	too much text on the landing page, cut it in half	-
+the date should be day/month/year not the american way	the date should be day/month/year not the american way	-
+yo my npc just stands there. make him walk between these spots till he sees you then chase	yo my npc just stands there. give him a patrol and chase state machine	patrol behavior; state machine
+the search box should suggest stuff as you type but not ping the server on every letter	the search box should have autocomplete but debounce the requests	autocomplete; debounce
+we keep getting double bookings when two people grab the same slot at the same second, and send a text the night before	we have a race condition with double bookings, and send a text the night before	race condition
+if the weather api is down dont crash, just show the last one you got	if the weather api is down dont crash, fall back to the cached response	cached fallback
+hey can you bump the font size on the schedule page	hey can you bump the font size on the schedule page	-
+why are there two sign up buttons?? remove one	why are there two sign up buttons?? remove one	-
+can you explain the difference between these two files	can you explain the difference between these two files	-
+add my logo to the top of the invoice	add my logo to the top of the invoice	-
+restart the server pls	restart the server pls	-
