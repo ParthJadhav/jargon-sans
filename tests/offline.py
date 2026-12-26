@@ -59,6 +59,15 @@ def check(browser, output):
             assert page.input_value("#text") == button.get_attribute("title")
             assert page.text_content("#found b") == term
             assert page.text_content("#result") == expected
+    page.set_viewport_size({"width": 320, "height": 680})
+    for i, (term, _) in enumerate(examples):
+        page.locator("#words button").nth(i).click()
+        page.click('label:has(#mode-notes)')
+        assert page.text_content("#typed") == page.input_value("#text")
+        assert page.locator("#typed [data-term]").get_attribute("data-term") == term
+        assert page.eval_on_selector("#typed", "el => el.scrollWidth <= el.clientWidth + 1")
+    page.click('label:has(#mode-swap)')
+    page.set_viewport_size({"width": 1280, "height": 900})
     plain = "👩‍💻\tBug #42 — café e\u0301, 中文, नमस्ते, العربية\n\n"
     first = "add a little message in the corner that goes away"
     phrase = first + ". " + first + "."
